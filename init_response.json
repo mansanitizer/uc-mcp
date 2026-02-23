@@ -1,0 +1,4173 @@
+{
+  "layout": {
+    "id": "698e0df8ac7ac00025a0b3ea",
+    "type": "layouts/list",
+    "forceLayoutType": true,
+    "widgets": {
+      "default": [
+        {
+          "id": "location_selection_card_widget",
+          "type": "AdsWidgets/Primary/FullWidthCard",
+          "position": "position/fixed_top",
+          "subFlowId": "locationSelector"
+        },
+        {
+          "widgetId": "categoryScrollHeader",
+          "id": "categoryScrollHeader",
+          "type": "AdsWidgets/Primary/ScrollHeader",
+          "subFlowId": "cjCategoryPitch",
+          "position": "position/fixed_top",
+          "dependentWidgetId": "categoryPitchHeaderWithInstantBlock"
+        },
+        {
+          "widgetId": "categoryPitchHeading",
+          "id": "categoryPitchHeading",
+          "type": "AdsWidgets/Primary/FullWidthCard",
+          "subFlowId": "cjCategoryPitch",
+          "rowId": "info"
+        },
+        {
+          "widgetId": "categoryPitchHeadingSpacer",
+          "id": "categoryPitchHeadingSpacer",
+          "type": "AdsWidgets/Primary/Spacer",
+          "subFlowId": "cjCategoryPitch",
+          "rowId": "info"
+        },
+        {
+          "widgetId": "categoryPitchRating",
+          "id": "categoryPitchRating",
+          "type": "AdsWidgets/Primary/FullWidthCard",
+          "subFlowId": "cjCategoryPitch",
+          "rowId": "info"
+        },
+        {
+          "widgetId": "categoryPitchRatingBottomSpacer",
+          "id": "categoryPitchRatingBottomSpacer",
+          "type": "AdsWidgets/Primary/Spacer",
+          "subFlowId": "cjCategoryPitch",
+          "rowId": "info"
+        },
+        {
+          "widgetId": "categoryPitchBannerStrip",
+          "id": "categoryPitchBannerStrip",
+          "type": "AdsWidgets/Primary/FullWidthCard",
+          "subFlowId": "cjCategoryPitch",
+          "rowId": "info"
+        },
+        {
+          "widgetId": "categoryFullDivider",
+          "id": "categoryFullDivider",
+          "type": "BoltWidgets/VDLDivider",
+          "subFlowId": "cjCategoryPitch",
+          "rowId": "offersList"
+        },
+        {
+          "id": "TABS",
+          "type": "AdsWidgets/Primary/FullWidthCard",
+          "subFlowId": "globalCart"
+        },
+        {
+          "id": "shimmerCarousel1",
+          "type": "AdsWidgets/Primary/Carousel"
+        },
+        {
+          "id": "shimmerCarousel2",
+          "type": "AdsWidgets/Primary/MediaContainer"
+        },
+        {
+          "id": "shimmerSpacer0",
+          "type": "AdsWidgets/Primary/Spacer"
+        },
+        {
+          "id": "shimmerTextStack1",
+          "type": "AdsWidgets/Primary/ListBlock"
+        },
+        {
+          "id": "shimmerSpacer1",
+          "type": "AdsWidgets/Primary/Spacer"
+        },
+        {
+          "id": "shimmerTextStack2",
+          "type": "AdsWidgets/Primary/ListBlock"
+        },
+        {
+          "id": "shimmerSpacer2",
+          "type": "AdsWidgets/Primary/Spacer"
+        },
+        {
+          "id": "shimmerTextStack3",
+          "type": "AdsWidgets/Primary/ListBlock"
+        },
+        {
+          "id": "shimmerSpacer3",
+          "type": "AdsWidgets/Primary/Spacer"
+        },
+        {
+          "id": "shimmerTextStack4",
+          "type": "AdsWidgets/Primary/ListBlock"
+        },
+        {
+          "id": "24760_0",
+          "type": "AdsWidgets/Primary/FullWidthCard",
+          "subFlowId": "globalCart",
+          "separator": "thick_8"
+        },
+        {
+          "id": "24760_1",
+          "type": "AdsWidgets/Primary/FullWidthCard",
+          "subFlowId": "globalCart",
+          "separator": "thick_8"
+        },
+        {
+          "id": "24760_2",
+          "type": "AdsWidgets/Primary/MediaContainer",
+          "subFlowId": "packageDetail",
+          "separator": "thick_8"
+        },
+        {
+          "id": "24760_3",
+          "type": "AdsWidgets/Primary/MediaContainer",
+          "subFlowId": "packageDetail",
+          "separator": "thick_8"
+        },
+        {
+          "id": "24760_4",
+          "type": "AdsWidgets/Primary/MediaContainer",
+          "subFlowId": "packageDetail",
+          "separator": "thick_8"
+        },
+        {
+          "id": "24760_5",
+          "type": "AdsWidgets/Primary/MediaContainer",
+          "subFlowId": "packageDetail",
+          "separator": "thick_8"
+        },
+        {
+          "id": "24760_6",
+          "type": "BoltWidgets/Space",
+          "subFlowId": "globalCart"
+        },
+        {
+          "id": "24760_7",
+          "type": "BoltWidgets/Heading",
+          "subFlowId": "globalCart"
+        },
+        {
+          "id": "24760_8",
+          "type": "BoltWidgets/Accordian",
+          "subFlowId": "globalCart"
+        },
+        {
+          "id": "24760_9",
+          "type": "BoltWidgets/Space",
+          "subFlowId": "globalCart",
+          "separator": "thick_8"
+        },
+        {
+          "id": "25861_0",
+          "type": "AdsWidgets/Primary/FullWidthCard",
+          "subFlowId": "globalCart",
+          "separator": "thick_8"
+        },
+        {
+          "id": "25861_1",
+          "type": "AdsWidgets/Primary/FullWidthCard",
+          "subFlowId": "globalCart",
+          "separator": "thick_8"
+        },
+        {
+          "id": "25861_2",
+          "type": "AdsWidgets/Primary/MediaContainer",
+          "subFlowId": "packageDetail",
+          "separator": "thick_8"
+        },
+        {
+          "id": "25861_3",
+          "type": "AdsWidgets/Primary/MediaContainer",
+          "subFlowId": "packageDetail",
+          "separator": "thick_8"
+        },
+        {
+          "id": "25861_4",
+          "type": "AdsWidgets/Primary/MediaContainer",
+          "subFlowId": "packageDetail",
+          "separator": "thick_8"
+        },
+        {
+          "id": "25861_5",
+          "type": "AdsWidgets/Primary/MediaContainer",
+          "subFlowId": "packageDetail",
+          "separator": "thick_8"
+        },
+        {
+          "id": "25861_6",
+          "type": "BoltWidgets/Space",
+          "subFlowId": "globalCart"
+        },
+        {
+          "id": "25861_7",
+          "type": "BoltWidgets/Heading",
+          "subFlowId": "globalCart"
+        },
+        {
+          "id": "25861_8",
+          "type": "BoltWidgets/Accordian",
+          "subFlowId": "globalCart"
+        },
+        {
+          "id": "25861_9",
+          "type": "BoltWidgets/Space",
+          "subFlowId": "globalCart",
+          "separator": "thick_8"
+        },
+        {
+          "id": "categoryPricingFooterADS",
+          "type": "AdsWidgets/Primary/ActionBar",
+          "subFlowId": "cjCategoryCart",
+          "position": "position/fixed_bottom"
+        },
+        {
+          "id": "24752_0",
+          "type": "AdsWidgets/Primary/FullWidthCard",
+          "subFlowId": "globalCart"
+        },
+        {
+          "id": "calendarSection",
+          "type": "AdsWidgets/Primary/FullWidthCard",
+          "subFlowId": "calendarSlots",
+          "separator": "thick_8"
+        },
+        {
+          "id": "24752_1",
+          "type": "AdsWidgets/Primary/MediaContainer",
+          "subFlowId": "packageDetail",
+          "separator": "thick_8"
+        },
+        {
+          "id": "24752_2",
+          "type": "AdsWidgets/Primary/MediaContainer",
+          "subFlowId": "packageDetail",
+          "separator": "thick_8"
+        },
+        {
+          "id": "24752_3",
+          "type": "AdsWidgets/Primary/MediaContainer",
+          "subFlowId": "packageDetail",
+          "separator": "thick_8"
+        },
+        {
+          "id": "24752_4",
+          "type": "AdsWidgets/Primary/MediaContainer",
+          "subFlowId": "packageDetail",
+          "separator": "thick_8"
+        },
+        {
+          "id": "24752_5",
+          "type": "AdsWidgets/Primary/MediaContainer",
+          "subFlowId": "packageDetail",
+          "separator": "thick_8"
+        },
+        {
+          "id": "24752_6",
+          "type": "BoltWidgets/Space",
+          "subFlowId": "globalCart"
+        },
+        {
+          "id": "24752_7",
+          "type": "BoltWidgets/Heading",
+          "subFlowId": "globalCart"
+        },
+        {
+          "id": "24752_8",
+          "type": "BoltWidgets/Accordian",
+          "subFlowId": "globalCart"
+        },
+        {
+          "id": "24752_9",
+          "type": "BoltWidgets/Space",
+          "subFlowId": "globalCart",
+          "separator": "thick_8"
+        },
+        {
+          "id": "calendarBannerStrip",
+          "type": "AdsWidgets/Primary/BannerStrip",
+          "subFlowId": "calendarView",
+          "position": "position/fixed_bottom"
+        },
+        {
+          "id": "categoryPricingFooterADS",
+          "type": "AdsWidgets/Primary/ActionBar",
+          "subFlowId": "cjCategoryCart",
+          "position": "position/fixed_bottom"
+        },
+        {
+          "id": "REVIEW_LAZY_LOADER",
+          "type": "Loader/LazyLoader",
+          "subFlowId": "packageDetail"
+        },
+        {
+          "id": "ratingBlock0",
+          "type": "BoltWidgets/RatingBlock",
+          "rowId": "categoryRatings",
+          "subFlowId": "packageDetail"
+        },
+        {
+          "id": "sectionDivider3",
+          "type": "AdsWidgets/Primary/VDLDivider",
+          "subFlowId": "packageDetail"
+        },
+        {
+          "id": "reviews2",
+          "type": "AdsWidgets/Primary/FullWidthCard",
+          "subFlowId": "packageDetail"
+        },
+        {
+          "id": "reviewBlock3",
+          "type": "BoltWidgets/ReviewBlock",
+          "sectionId": "reviewBlock",
+          "repeat": true,
+          "rowId": "skuCardList",
+          "subFlowId": "packageDetail"
+        },
+        {
+          "id": "noReviews4",
+          "type": "AdsWidgets/Primary/FullWidthCard",
+          "subFlowId": "packageDetail"
+        },
+        {
+          "id": "loadMore5",
+          "type": "AdsWidgets/Primary/FullWidthCard",
+          "subFlowId": "packageDetail"
+        }
+      ]
+    },
+    "sections": {
+      "reviewBlock": [
+        {
+          "id": "reviewBlock",
+          "type": "AdsWidgets/Primary/ReviewBlock"
+        },
+        {
+          "id": "fwcRefId",
+          "type": "AdsWidgets/Primary/FullWidthCard"
+        },
+        {
+          "id": "fwcReviewSource",
+          "type": "AdsWidgets/Primary/FullWidthCard"
+        },
+        {
+          "id": "fwcReviewHeadingBlock",
+          "type": "AdsWidgets/Primary/FullWidthCard"
+        },
+        {
+          "id": "fwcDescription",
+          "type": "AdsWidgets/Primary/FullWidthCard"
+        },
+        {
+          "id": "fwcMediaStack",
+          "type": "AdsWidgets/Primary/FullWidthCard"
+        },
+        {
+          "id": "fwcServicesBooked",
+          "type": "AdsWidgets/Primary/FullWidthCard"
+        },
+        {
+          "id": "reviewDivider",
+          "type": "AdsWidgets/Primary/VDLDivider"
+        }
+      ]
+    }
+  },
+  "dataStore": {
+    "location_selection_card_widget": {
+      "widgetState": "invisible",
+      "background": {
+        "border": {
+          "bottom": {
+            "borderStyle": "solid",
+            "borderColor": "grey-30",
+            "borderRadius": "corner-sharp",
+            "borderWidth": 1,
+            "borderPosition": "outset"
+          }
+        }
+      },
+      "items": [
+        {
+          "id": "location_list_block_tkjn",
+          "type": "list",
+          "data": {
+            "alignment": "center",
+            "leftItem": {
+              "id": "left-location",
+              "type": "AdsWidgets/Primary/ImageContainer",
+              "props": {
+                "mediaContainerType": "1:1",
+                "image": {
+                  "remoteSrc": {
+                    "s3_path": "/images/growth/home-screen/1770716912095-61a75e.jpeg",
+                    "base_url": "https://res.cloudinary.com/urbanclap/image/upload",
+                    "low_res": "/t_low_res_category",
+                    "medium_res": "/t_medium_res_category",
+                    "high_res": "/t_high_res_category"
+                  }
+                },
+                "size": "small",
+                "border": {
+                  "borderRadius": "corner-base"
+                }
+              }
+            },
+            "textStack": {
+              "items": [
+                {
+                  "type": "description",
+                  "data": {
+                    "textType": "body-sb",
+                    "text": "13th H Main Rd, HAL 2nd Stage, Doopanahalli",
+                    "textColor": "black",
+                    "numberOfLines": 1
+                  }
+                }
+              ]
+            },
+            "rightItem": {
+              "id": "Change",
+              "type": "AdsWidgets/Primary/Button",
+              "props": {
+                "buttonType": "small-tertiary-purple",
+                "buttonText": "Change",
+                "buttonWidth": "content",
+                "state": "default",
+                "onButtonPress": {
+                  "type": "LocationSelector/OpenLocationSelectorBottomsheet",
+                  "data": {}
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "categoryScrollHeader": {
+      "leftIcon": {
+        "svgName": "ic_arrow_left",
+        "tapAction": {
+          "type": "BACK_PRESSED",
+          "data": {}
+        }
+      },
+      "adsTextStack": {
+        "items": [
+          {
+            "type": "heading",
+            "data": {
+              "text": "InstaHelp",
+              "numberOfLines": 1
+            }
+          },
+          {
+            "type": "tag_stack",
+            "data": {
+              "tags": [
+                {
+                  "text": "Pro arrives in 14 mins",
+                  "textType": "tiny-sb",
+                  "color": "positive",
+                  "textColor": "positive-60",
+                  "svgIcon": "ic_instant"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "rightButtonStack": {
+        "ctas": [
+          {
+            "state": "default",
+            "buttonType": "small-secondary-round-black-icon-default",
+            "iconName": "ic_share",
+            "accessible": true,
+            "accessibilityLabel": "Share this cart with your friends",
+            "disableAccessibility": false,
+            "onButtonPress": {
+              "type": "CART_SHARE_CLICKED",
+              "data": {
+                "linkToShare": "https://www.urbancompany.com/journey/cart?category=insta_maids&city=city_bangalore_v2&uc_new_flow=true"
+              },
+              "event": {
+                "city_key": "city_bangalore_v2",
+                "category_key": "insta_maids",
+                "event_type": "button",
+                "event_name": "clicked_share_button_cart_page",
+                "event_page": "staticPage",
+                "event_section": "header",
+                "event_action": "clicked",
+                "common": {
+                  "client": "server_v2"
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    "categoryPitchHeading": {
+      "verticalPadding": "value-0",
+      "horizontalPadding": "value-16",
+      "items": [
+        {
+          "id": "heading",
+          "type": "heading",
+          "data": {
+            "headingBlockType": "no-media",
+            "verticalAlign": "vertical_align/top",
+            "adsTextStack": {
+              "items": [
+                {
+                  "type": "heading",
+                  "data": {
+                    "text": "InstaHelp",
+                    "textColor": "black",
+                    "textType": "heading-h2",
+                    "accessibilityOverride": "heading-h1"
+                  }
+                }
+              ],
+              "accessible": true,
+              "accessibilityLabel": "InstaHelp",
+              "disableAccessibility": false
+            }
+          }
+        }
+      ],
+      "event": {
+        "view": {
+          "event_type": "view",
+          "event_name": "viewed_category_badge",
+          "event_page": "category_landing",
+          "event_section": "category_info_card",
+          "event_action": "viewed",
+          "event_key_1": "page_id",
+          "event_value_1": null,
+          "event_template_position": "1",
+          "event_item_position": "0"
+        },
+        "common": {
+          "client": "server_v2"
+        }
+      }
+    },
+    "categoryPitchHeadingSpacer": {
+      "spaceType": "space-xs"
+    },
+    "categoryPitchRating": {
+      "items": [
+        {
+          "id": "list1",
+          "type": "list",
+          "data": {
+            "leftItemSpacerType": "space-xs",
+            "textStack": {
+              "items": [
+                {
+                  "type": "label_value",
+                  "data": {
+                    "labelTextIsDotted": true,
+                    "labelText": "4.71 (3.4 M bookings)",
+                    "valueText": " ",
+                    "textStyle": "small-reg",
+                    "labelColor": "black",
+                    "onLabelPress": {
+                      "type": "Cart/RatingReview",
+                      "data": {
+                        "category": "insta_maids",
+                        "country": "IND",
+                        "location": {
+                          "lat": 12.96535990012173,
+                          "lng": 77.64026933897144
+                        },
+                        "eventSourceScreen": "category",
+                        "eventSourceData": {
+                          "city": "city_bangalore_v2",
+                          "category": "insta_maids"
+                        }
+                      },
+                      "event": {
+                        "city_key": "city_bangalore_v2",
+                        "category_key": "insta_maids",
+                        "event_type": "button",
+                        "event_name": "clicked_category_reviews",
+                        "event_page": "category_landing",
+                        "event_section": "category_info_card",
+                        "event_action": "clicked",
+                        "common": {
+                          "client": "server_v2"
+                        }
+                      }
+                    }
+                  }
+                }
+              ]
+            },
+            "leftItem": {
+              "id": "icon",
+              "type": "AdsWidgets/Primary/SvgIcon",
+              "props": {
+                "svgName": "ic_star_filled",
+                "size": "icon-medium",
+                "color": "black",
+                "accessible": false,
+                "disableAccessibility": true
+              }
+            },
+            "alignment": "center"
+          }
+        }
+      ],
+      "verticalPadding": "value-0",
+      "horizontalPadding": "value-16",
+      "itemSpacing": "value-8",
+      "event": {
+        "view": {
+          "event_type": "view",
+          "event_name": "viewed_category_badge",
+          "event_page": "category_landing",
+          "event_section": "category_info_card",
+          "event_action": "viewed",
+          "event_key_1": "page_id",
+          "event_value_1": null,
+          "event_template_position": "3",
+          "event_item_position": "0"
+        },
+        "common": {
+          "client": "server_v2"
+        }
+      }
+    },
+    "categoryPitchRatingBottomSpacer": {
+      "spaceType": "space-base"
+    },
+    "categoryFullDivider": {
+      "dividerType": "full"
+    },
+    "headerData": {
+      "showHeader": false,
+      "isFluidHeaderEnabled": false,
+      "cityName": "Bangalore",
+      "cityKey": "city_bangalore_v2",
+      "searchBarData": {
+        "categoryName": "InstaHelp",
+        "splId": "6519",
+        "location": {
+          "longitude": 77.64026933897144,
+          "latitude": 12.96535990012173
+        },
+        "categoryKey": "insta_maids"
+      },
+      "categoryKey": "insta_maids",
+      "userId": "59252dedd8bcf00c55a36891"
+    },
+    "TABS": {
+      "items": [
+        {
+          "id": "AdsWidgets/Primary/TabCOmponent_3340a5fb-718b-4bd7-98d8-cbcd0319f62e",
+          "type": "tabComponent",
+          "data": {
+            "tabType": "pill-style",
+            "tabs": [
+              {
+                "textType": "small-sb",
+                "textValue": "In 14 mins",
+                "icon": {
+                  "svgName": "ic_lightning"
+                },
+                "secondaryText": "",
+                "selectedBgColor": "green-60",
+                "textColor": "white",
+                "tapAction": {
+                  "type": "Cart/TabChanged",
+                  "data": {
+                    "tabKey": "Instant_24724"
+                  },
+                  "event": {
+                    "event_type": "button",
+                    "event_name": "selected_product_segment",
+                    "event_section": "product_segment_top_bar",
+                    "event_action": "clicked",
+                    "event_key_1": "product_segment",
+                    "event_value_1": "Instant",
+                    "event_item_position": "0"
+                  }
+                }
+              },
+              {
+                "textType": "small-sb",
+                "textValue": "Later",
+                "selectedBgColor": "black",
+                "textColor": "white",
+                "tapAction": {
+                  "type": "Cart/TabChanged",
+                  "data": {
+                    "tabKey": "Later_24726",
+                    "showShimmer": true,
+                    "clearPackages": true,
+                    "replaceExistingPackages": true,
+                    "packages": [
+                      {
+                        "quantity": 0,
+                        "purpose": null,
+                        "id": "64420",
+                        "variants": [
+                          {
+                            "id": "664be40c9a6e17cd1b14876045dee787",
+                            "quantity": 0
+                          }
+                        ],
+                        "categoryKey": "insta_maids"
+                      }
+                    ]
+                  },
+                  "event": {
+                    "event_type": "button",
+                    "event_name": "selected_product_segment",
+                    "event_section": "product_segment_top_bar",
+                    "event_action": "clicked",
+                    "event_key_1": "product_segment",
+                    "event_value_1": "Later",
+                    "event_item_position": "1"
+                  }
+                }
+              },
+              {
+                "textType": "small-sb",
+                "textValue": "Multi-day",
+                "selectedBgColor": "black",
+                "textColor": "white",
+                "tapAction": {
+                  "type": "Cart/TabChanged",
+                  "data": {
+                    "tabKey": "Multiday_24725",
+                    "showShimmer": true,
+                    "clearPackages": true,
+                    "replaceExistingPackages": true,
+                    "packages": [
+                      {
+                        "quantity": 0,
+                        "purpose": null,
+                        "id": "64420",
+                        "variants": [
+                          {
+                            "id": "664be40c9a6e17cd1b14876045dee787",
+                            "quantity": 0
+                          }
+                        ],
+                        "categoryKey": "insta_maids"
+                      }
+                    ]
+                  },
+                  "event": {
+                    "event_type": "button",
+                    "event_name": "selected_product_segment",
+                    "event_section": "product_segment_top_bar",
+                    "event_action": "clicked",
+                    "event_key_1": "product_segment",
+                    "event_value_1": "Multi-day",
+                    "event_item_position": "2"
+                  }
+                }
+              }
+            ],
+            "initialSelectedTabIndex": 0,
+            "backgroundColor": "grey-10"
+          }
+        }
+      ],
+      "topPadding": "value-24",
+      "itemSpacing": "value-8",
+      "bottomPadding": "value-24"
+    },
+    "commonInfo": {
+      "cityKey": "city_bangalore_v2",
+      "location": {
+        "lat": 12.96535990012173,
+        "lng": 77.64026933897144
+      }
+    },
+    "shimmerCarousel1": {
+      "widgetState": "invisible",
+      "spaceType": "space-base"
+    },
+    "shimmerCarousel2": {
+      "widgetState": "invisible",
+      "spaceType": "space-base"
+    },
+    "shimmerTextStack1": {
+      "widgetState": "invisible",
+      "spaceType": "space-base"
+    },
+    "shimmerTextStack2": {
+      "widgetState": "invisible",
+      "spaceType": "space-base"
+    },
+    "shimmerTextStack3": {
+      "widgetState": "invisible",
+      "spaceType": "space-base"
+    },
+    "shimmerTextStack4": {
+      "widgetState": "invisible",
+      "spaceType": "space-base"
+    },
+    "shimmerSpacer0": {
+      "widgetState": "invisible",
+      "spaceType": "space-nil"
+    },
+    "shimmerSpacer1": {
+      "widgetState": "invisible",
+      "spaceType": "space-nil"
+    },
+    "shimmerSpacer2": {
+      "widgetState": "invisible",
+      "spaceType": "space-nil"
+    },
+    "shimmerSpacer3": {
+      "widgetState": "invisible",
+      "spaceType": "space-nil"
+    },
+    "calendarSection": {
+      "widgetState": "invisible",
+      "items": [
+        {
+          "id": "selectDaysHeading",
+          "type": "heading",
+          "data": {
+            "headingBlockType": "start-media",
+            "adsTextStack": {
+              "items": [
+                {
+                  "type": "heading",
+                  "data": {
+                    "text": "Select days",
+                    "textColor": "grey-30",
+                    "textType": "heading-h4"
+                  }
+                }
+              ]
+            },
+            "mediaContent": {
+              "id": "media_content_1",
+              "type": "AdsWidgets/Primary/ImageContainer",
+              "props": {
+                "mediaContainerType": "1:1",
+                "image": {
+                  "remoteSrc": {
+                    "s3_path": "/images/growth/luminosity/1765270961234-b388b6.jpeg",
+                    "base_url": "https://res.cloudinary.com/urbanclap/image/upload",
+                    "low_res": "/t_low_res_category",
+                    "medium_res": "/t_medium_res_category",
+                    "high_res": "/t_high_res_category"
+                  }
+                },
+                "size": "x-small"
+              }
+            }
+          }
+        }
+      ],
+      "verticalPadding": "value-24",
+      "horizontalPadding": "value-16",
+      "itemSpacing": "value-16",
+      "background": {
+        "bgColor": "white"
+      }
+    },
+    "calendarBannerStrip": {
+      "widgetState": "invisible",
+      "stripColor": "highlight",
+      "iconName": "ic_info_circle",
+      "content": "",
+      "minDaysSelectionThreshold": 0,
+      "additionalContent": "Select at least {{minDays}} days"
+    },
+    "categoryPricingFooterADS": {
+      "widgetState": "invisible",
+      "accessible": false,
+      "disableAccessibility": false,
+      "textContext": {
+        "items": [
+          {
+            "type": "heading",
+            "data": {
+              "type": "body-sb",
+              "text": "₹99 { `₹245 ` <textType:small-st;colorToken:grey-70/> }",
+              "textType": "heading-h4"
+            }
+          }
+        ]
+      },
+      "bodyCta": {
+        "ctas": [
+          {
+            "buttonType": "big-primary",
+            "buttonText": "View Cart",
+            "buttonWidth": "container",
+            "state": "default",
+            "accessible": true,
+            "accessibilityLabel": "Total price is ₹99, proceed to checkout",
+            "disableAccessibility": false,
+            "onButtonPress": {
+              "type": "Cart/ProceedClicked",
+              "data": {
+                "categoryKey": "insta_maids",
+                "categoryName": "InstaHelp",
+                "draftOrderId": "6994240ff29d5b0027e0e1dc",
+                "groupId": null,
+                "proceedType": "nextGroup",
+                "shouldReloadOnNavigationReturn": true
+              },
+              "event": {
+                "event_type": "button",
+                "event_name": "selected_proceed",
+                "event_page": "category_landing",
+                "event_action": "clicked",
+                "event_key_1": "pre_request_id",
+                "event_value_1": "6994240ff29d5b0027e0e1dc"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "24760_0": {
+      "items": [
+        {
+          "id": "AdsWidgets/Primary/Carousel_0",
+          "type": "carousel",
+          "data": {
+            "background": {
+              "bgColor": "white"
+            },
+            "itemVisiblePercent": 1,
+            "showControls": true,
+            "items": [
+              {
+                "refId": "variant_664be40c9a6e17cd1b14876045dee787"
+              },
+              {
+                "refId": "variant_92377fb5d3015b35529bcbd0cf8180a7"
+              },
+              {
+                "refId": "variant_edb4fbe089b329496722e5bbfd9bca49"
+              }
+            ],
+            "refs": {
+              "variant_664be40c9a6e17cd1b14876045dee787": {
+                "type": "AdsWidgets/Primary/CompactAddOnCard",
+                "props": {
+                  "price": {
+                    "textValue": "",
+                    "textType": "body-reg"
+                  },
+                  "stepper": {
+                    "stepperType": "button",
+                    "buttonStateProps": {
+                      "text": {
+                        "textType": "small-reg",
+                        "textValue": "Book",
+                        "textColor": "interaction-50"
+                      },
+                      "tapAction": {
+                        "type": "Cart/BookCartItem",
+                        "data": {
+                          "openNextGroup": true,
+                          "updates": {
+                            "type": "package",
+                            "data": {
+                              "packages": [
+                                {
+                                  "id": 64420,
+                                  "quantity": 1,
+                                  "variantOptions": [
+                                    {
+                                      "optionKey": "664be40c9a6e17cd1b14876045dee787",
+                                      "lineItemName": "1 hour",
+                                      "variants": [
+                                        {
+                                          "variantId": 40615,
+                                          "quantity": 1
+                                        }
+                                      ],
+                                      "quantity": 1
+                                    }
+                                  ],
+                                  "variants": [
+                                    {
+                                      "id": 40615,
+                                      "quantity": 1,
+                                      "duration": 60
+                                    }
+                                  ],
+                                  "categoryKey": "insta_maids",
+                                  "purpose": "instant"
+                                }
+                              ],
+                              "replaceExistingPackages": true
+                            }
+                          }
+                        },
+                        "event": {
+                          "category_key": "insta_maids",
+                          "event_type": "clicked",
+                          "event_name": "added_product",
+                          "event_page": "cart_page",
+                          "event_action": "clicked",
+                          "event_key_1": "product_details",
+                          "event_key_2": "layoutId",
+                          "event_value_1": "{\"id\":\"64420\",\"totalCost\":\"₹99\",\"quantity\":1,\"items\":[{\"id\":\"40615\",\"quantity\":1,\"duration\":60}],\"variantOptions\":{\"optionKey\":\"664be40c9a6e17cd1b14876045dee787\",\"variants\":[{\"id\":\"40615\",\"quantity\":1,\"duration\":60}],\"quantity\":1}}"
+                        }
+                      },
+                      "disabled": false
+                    }
+                  },
+                  "textStack": {
+                    "items": [
+                      {
+                        "type": "description",
+                        "data": {
+                          "text": "1 hour",
+                          "textColor": "black",
+                          "textType": "body-sb"
+                        }
+                      },
+                      {
+                        "type": "description",
+                        "data": {
+                          "text": "{ `₹99` <textType:small-sb;colorToken:black/> } { `₹245` <textType:small-st;colorToken:grey-60/> }"
+                        }
+                      },
+                      {
+                        "type": "tag_stack",
+                        "data": {
+                          "tags": [
+                            {
+                              "text": "60% OFF",
+                              "textType": "small-para-uppercase",
+                              "textColor": "grey-70",
+                              "tagType": "default",
+                              "color": "positive",
+                              "svgIcon": "ic_tag_solid"
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  },
+                  "event": {
+                    "view": {
+                      "category_key": "insta_maids",
+                      "event_type": "view",
+                      "event_name": "viewed_variant_card",
+                      "event_page": "product_details",
+                      "event_section": "variants_list",
+                      "event_action": "viewed",
+                      "event_key_1": "package_id",
+                      "event_key_2": "variant_id",
+                      "event_key_3": "variant_options",
+                      "event_value_1": "64420",
+                      "event_value_2": "[{\"id\":\"40615\",\"quantity\":1,\"duration\":60}]",
+                      "event_value_3": "{\"optionKey\":\"664be40c9a6e17cd1b14876045dee787\",\"variants\":[{\"id\":\"40615\",\"quantity\":1,\"duration\":60}],\"quantity\":1}"
+                    },
+                    "common": {
+                      "client": "server_v2"
+                    }
+                  }
+                }
+              },
+              "variant_92377fb5d3015b35529bcbd0cf8180a7": {
+                "type": "AdsWidgets/Primary/CompactAddOnCard",
+                "props": {
+                  "price": {
+                    "textValue": "",
+                    "textType": "body-reg"
+                  },
+                  "stepper": {
+                    "stepperType": "button",
+                    "buttonStateProps": {
+                      "text": {
+                        "textType": "small-reg",
+                        "textValue": "Book",
+                        "textColor": "interaction-50"
+                      },
+                      "tapAction": {
+                        "type": "Cart/BookCartItem",
+                        "data": {
+                          "openNextGroup": true,
+                          "updates": {
+                            "type": "package",
+                            "data": {
+                              "packages": [
+                                {
+                                  "id": 64420,
+                                  "quantity": 1,
+                                  "variantOptions": [
+                                    {
+                                      "optionKey": "92377fb5d3015b35529bcbd0cf8180a7",
+                                      "lineItemName": "1.5 hours",
+                                      "variants": [
+                                        {
+                                          "variantId": 40616,
+                                          "quantity": 1
+                                        }
+                                      ],
+                                      "quantity": 1
+                                    }
+                                  ],
+                                  "variants": [
+                                    {
+                                      "id": 40616,
+                                      "quantity": 1,
+                                      "duration": 90
+                                    }
+                                  ],
+                                  "categoryKey": "insta_maids",
+                                  "purpose": "instant"
+                                }
+                              ],
+                              "replaceExistingPackages": true
+                            }
+                          }
+                        },
+                        "event": {
+                          "category_key": "insta_maids",
+                          "event_type": "clicked",
+                          "event_name": "added_product",
+                          "event_page": "cart_page",
+                          "event_action": "clicked",
+                          "event_key_1": "product_details",
+                          "event_key_2": "layoutId",
+                          "event_value_1": "{\"id\":\"64420\",\"totalCost\":\"₹149\",\"quantity\":1,\"items\":[{\"id\":\"40616\",\"quantity\":1,\"duration\":90}],\"variantOptions\":{\"optionKey\":\"92377fb5d3015b35529bcbd0cf8180a7\",\"variants\":[{\"id\":\"40616\",\"quantity\":1,\"duration\":90}],\"quantity\":1}}"
+                        }
+                      },
+                      "disabled": false
+                    }
+                  },
+                  "textStack": {
+                    "items": [
+                      {
+                        "type": "description",
+                        "data": {
+                          "text": "1.5 hours",
+                          "textColor": "black",
+                          "textType": "body-sb"
+                        }
+                      },
+                      {
+                        "type": "description",
+                        "data": {
+                          "text": "{ `₹149` <textType:small-sb;colorToken:black/> } { `₹369` <textType:small-st;colorToken:grey-60/> }"
+                        }
+                      },
+                      {
+                        "type": "tag_stack",
+                        "data": {
+                          "tags": [
+                            {
+                              "text": "60% OFF",
+                              "textType": "small-para-uppercase",
+                              "textColor": "grey-70",
+                              "tagType": "default",
+                              "color": "positive",
+                              "svgIcon": "ic_tag_solid"
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  },
+                  "event": {
+                    "view": {
+                      "category_key": "insta_maids",
+                      "event_type": "view",
+                      "event_name": "viewed_variant_card",
+                      "event_page": "product_details",
+                      "event_section": "variants_list",
+                      "event_action": "viewed",
+                      "event_key_1": "package_id",
+                      "event_key_2": "variant_id",
+                      "event_key_3": "variant_options",
+                      "event_value_1": "64420",
+                      "event_value_2": "[{\"id\":\"40616\",\"quantity\":1,\"duration\":90}]",
+                      "event_value_3": "{\"optionKey\":\"92377fb5d3015b35529bcbd0cf8180a7\",\"variants\":[{\"id\":\"40616\",\"quantity\":1,\"duration\":90}],\"quantity\":1}"
+                    },
+                    "common": {
+                      "client": "server_v2"
+                    }
+                  }
+                }
+              },
+              "variant_edb4fbe089b329496722e5bbfd9bca49": {
+                "type": "AdsWidgets/Primary/CompactAddOnCard",
+                "props": {
+                  "price": {
+                    "textValue": "",
+                    "textType": "body-reg"
+                  },
+                  "stepper": {
+                    "stepperType": "button",
+                    "buttonStateProps": {
+                      "text": {
+                        "textType": "small-reg",
+                        "textValue": "Book",
+                        "textColor": "interaction-50"
+                      },
+                      "tapAction": {
+                        "type": "Cart/BookCartItem",
+                        "data": {
+                          "openNextGroup": true,
+                          "updates": {
+                            "type": "package",
+                            "data": {
+                              "packages": [
+                                {
+                                  "id": 64420,
+                                  "quantity": 1,
+                                  "variantOptions": [
+                                    {
+                                      "optionKey": "edb4fbe089b329496722e5bbfd9bca49",
+                                      "lineItemName": "2 hours",
+                                      "variants": [
+                                        {
+                                          "variantId": 40617,
+                                          "quantity": 1
+                                        }
+                                      ],
+                                      "quantity": 1
+                                    }
+                                  ],
+                                  "variants": [
+                                    {
+                                      "id": 40617,
+                                      "quantity": 1,
+                                      "duration": 120
+                                    }
+                                  ],
+                                  "categoryKey": "insta_maids",
+                                  "purpose": "instant"
+                                }
+                              ],
+                              "replaceExistingPackages": true
+                            }
+                          }
+                        },
+                        "event": {
+                          "category_key": "insta_maids",
+                          "event_type": "clicked",
+                          "event_name": "added_product",
+                          "event_page": "cart_page",
+                          "event_action": "clicked",
+                          "event_key_1": "product_details",
+                          "event_key_2": "layoutId",
+                          "event_value_1": "{\"id\":\"64420\",\"totalCost\":\"₹224\",\"quantity\":1,\"items\":[{\"id\":\"40617\",\"quantity\":1,\"duration\":120}],\"variantOptions\":{\"optionKey\":\"edb4fbe089b329496722e5bbfd9bca49\",\"variants\":[{\"id\":\"40617\",\"quantity\":1,\"duration\":120}],\"quantity\":1}}"
+                        }
+                      },
+                      "disabled": false
+                    }
+                  },
+                  "textStack": {
+                    "items": [
+                      {
+                        "type": "description",
+                        "data": {
+                          "text": "2 hours",
+                          "textColor": "black",
+                          "textType": "body-sb"
+                        }
+                      },
+                      {
+                        "type": "description",
+                        "data": {
+                          "text": "{ `₹224` <textType:small-sb;colorToken:black/> } { `₹555` <textType:small-st;colorToken:grey-60/> }"
+                        }
+                      },
+                      {
+                        "type": "tag_stack",
+                        "data": {
+                          "tags": [
+                            {
+                              "text": "60% OFF",
+                              "textType": "small-para-uppercase",
+                              "textColor": "grey-70",
+                              "tagType": "default",
+                              "color": "positive",
+                              "svgIcon": "ic_tag_solid"
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  },
+                  "event": {
+                    "view": {
+                      "category_key": "insta_maids",
+                      "event_type": "view",
+                      "event_name": "viewed_variant_card",
+                      "event_page": "product_details",
+                      "event_section": "variants_list",
+                      "event_action": "viewed",
+                      "event_key_1": "package_id",
+                      "event_key_2": "variant_id",
+                      "event_key_3": "variant_options",
+                      "event_value_1": "64420",
+                      "event_value_2": "[{\"id\":\"40617\",\"quantity\":1,\"duration\":120}]",
+                      "event_value_3": "{\"optionKey\":\"edb4fbe089b329496722e5bbfd9bca49\",\"variants\":[{\"id\":\"40617\",\"quantity\":1,\"duration\":120}],\"quantity\":1}"
+                    },
+                    "common": {
+                      "client": "server_v2"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "topPadding": "value-0",
+      "widgetState": "visible"
+    },
+    "24760_1": {
+      "items": [
+        {
+          "id": "dynamicBanner",
+          "type": "dynamicBanner",
+          "data": {
+            "widgetState": "visible",
+            "bgColor": "grey-10",
+            "backgroundMedia": {
+              "mediaContainerType": "full-width",
+              "media": {
+                "id": "background-image",
+                "type": "AdsWidgets/Secondary/NativeImage",
+                "props": {
+                  "remoteSrc": {
+                    "s3_path": "/images/growth/home-screen/1767873648176-151c39.jpeg",
+                    "base_url": "https://res.cloudinary.com/urbanclap/image/upload",
+                    "low_res": "/t_low_res_category",
+                    "medium_res": "/t_medium_res_category",
+                    "high_res": "/t_high_res_category"
+                  }
+                }
+              }
+            },
+            "topLeftBadge": {
+              "tagType": "default",
+              "color": "white",
+              "text": "EXTRA 73% OFF",
+              "textType": "small-para-uppercase",
+              "bgColor": "positive-60",
+              "borderTopLeftRadius": "corner-sharp",
+              "borderTopRightRadius": "corner-sharp"
+            },
+            "leftContentTextStack": {
+              "items": [
+                {
+                  "type": "heading",
+                  "data": {
+                    "text": "3-visits pack at { `₹245` <textType:large-st;colorToken:grey-30/> } ₹66/visit",
+                    "textType": "heading-h4",
+                    "textColor": "white"
+                  }
+                },
+                {
+                  "type": "caption",
+                  "data": {
+                    "text": "Valid till 1 month",
+                    "textColor": "grey-30"
+                  }
+                },
+                {
+                  "type": "space",
+                  "data": {
+                    "spaceType": "space-xxxs"
+                  }
+                },
+                {
+                  "type": "button_stack",
+                  "data": {
+                    "ctas": [
+                      {
+                        "buttonType": "small-secondary-black",
+                        "buttonWidth": "content",
+                        "buttonText": "Book now",
+                        "onButtonPress": {}
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            "showBorder": true,
+            "tapAction": {
+              "type": "Cart/BookCartItem",
+              "data": {
+                "openNextGroup": true,
+                "updates": {
+                  "type": "package",
+                  "data": {
+                    "packages": [
+                      {
+                        "id": 64413,
+                        "quantity": 1,
+                        "variantOptions": [
+                          {
+                            "optionKey": "664be40c9a6e17cd1b14876045dee787",
+                            "variants": [
+                              {
+                                "variantId": 40615,
+                                "quantity": 1
+                              }
+                            ],
+                            "quantity": 1
+                          }
+                        ],
+                        "variants": [
+                          {
+                            "id": 40615,
+                            "quantity": 1
+                          }
+                        ],
+                        "planOptions": [
+                          {
+                            "optionKey": "96f3f551ea96d3c3c7237dcaf7a14b61",
+                            "planIds": [
+                              "698eccbd35877500242deaef"
+                            ]
+                          }
+                        ],
+                        "categoryKey": "insta_maids",
+                        "purpose": null
+                      }
+                    ],
+                    "replaceExistingPackages": true
+                  }
+                }
+              },
+              "event": {
+                "category_key": "insta_maids",
+                "event_type": "clicked",
+                "event_name": "added_product",
+                "event_page": "cart_page",
+                "event_action": "clicked",
+                "event_key_1": "product_details",
+                "event_key_2": "layoutId",
+                "event_value_1": "{\"id\":\"64413\",\"totalCost\":\"₹198\",\"quantity\":1,\"items\":[{\"id\":\"40615\",\"quantity\":1}],\"variantOptions\":[{\"optionKey\":\"664be40c9a6e17cd1b14876045dee787\",\"variants\":[{\"id\":\"40615\",\"quantity\":1}],\"quantity\":1}],\"bundlePackage\":true}"
+              }
+            },
+            "event": {
+              "view": {
+                "event_type": "view",
+                "event_name": "viewed_product_card",
+                "event_page": "category_landing",
+                "event_section": "product_list",
+                "event_action": "viewed",
+                "event_key_1": "package_id",
+                "event_key_2": "product_segment",
+                "event_key_3": "quantity",
+                "event_value_1": "64413"
+              },
+              "common": {
+                "client": "server_v2"
+              }
+            }
+          }
+        }
+      ],
+      "widgetState": "visible"
+    },
+    "24760_2": {
+      "mediaContainerType": "free-flow",
+      "aspectRatio": 0.7317073170731707,
+      "width": 64,
+      "media": {
+        "id": "image",
+        "type": "AdsWidgets/Secondary/NativeImage",
+        "props": {
+          "remoteSrcExternal": {
+            "url": "https://s3-ap-southeast-1.amazonaws.com/urbanclap-prod/images/supply/customer-app-supply/1761285773597-070798.jpeg"
+          },
+          "scaleType": "FIT_XY",
+          "loadingStrategy": "REMOTE",
+          "imgDescription": "Package Description"
+        }
+      },
+      "tapAction": {
+        "type": "OPEN_PAGE",
+        "data": {
+          "pageId": "insta_maid",
+          "categoryKey": "insta_maids"
+        }
+      },
+      "event": {
+        "view": {
+          "category_key": "insta_maids",
+          "event_type": "view",
+          "event_name": "viewed_image_strip",
+          "event_page": "product_details",
+          "event_section": "image_strip",
+          "event_action": "viewed",
+          "event_key_1": "package_id",
+          "event_value_1": "64420"
+        },
+        "common": {
+          "client": "server_v2"
+        }
+      },
+      "widgetState": "visible"
+    },
+    "24760_3": {
+      "mediaContainerType": "free-flow",
+      "aspectRatio": 0.7758620689655172,
+      "width": 64,
+      "media": {
+        "id": "image",
+        "type": "AdsWidgets/Secondary/NativeImage",
+        "props": {
+          "remoteSrcExternal": {
+            "url": "https://s3-ap-southeast-1.amazonaws.com/urbanclap-prod/images/supply/customer-app-supply/1760114685064-f159a8.jpeg"
+          },
+          "scaleType": "FIT_XY",
+          "loadingStrategy": "REMOTE",
+          "imgDescription": "Package Description"
+        }
+      },
+      "event": {
+        "view": {
+          "category_key": "insta_maids",
+          "event_type": "view",
+          "event_name": "viewed_image_strip",
+          "event_page": "product_details",
+          "event_section": "image_strip",
+          "event_action": "viewed",
+          "event_key_1": "package_id",
+          "event_value_1": "64420"
+        },
+        "common": {
+          "client": "server_v2"
+        }
+      },
+      "widgetState": "visible"
+    },
+    "24760_4": {
+      "mediaContainerType": "free-flow",
+      "aspectRatio": 1.7647058823529411,
+      "width": 64,
+      "media": {
+        "id": "image",
+        "type": "AdsWidgets/Secondary/NativeImage",
+        "props": {
+          "remoteSrcExternal": {
+            "url": "https://s3-ap-southeast-1.amazonaws.com/urbanclap-prod/images/supply/customer-app-supply/1760114687904-9c6bc8.jpeg"
+          },
+          "scaleType": "FIT_XY",
+          "loadingStrategy": "REMOTE",
+          "imgDescription": "Package Description"
+        }
+      },
+      "event": {
+        "view": {
+          "category_key": "insta_maids",
+          "event_type": "view",
+          "event_name": "viewed_image_strip",
+          "event_page": "product_details",
+          "event_section": "image_strip",
+          "event_action": "viewed",
+          "event_key_1": "package_id",
+          "event_value_1": "64420"
+        },
+        "common": {
+          "client": "server_v2"
+        }
+      },
+      "widgetState": "visible"
+    },
+    "24760_5": {
+      "mediaContainerType": "free-flow",
+      "aspectRatio": 3,
+      "width": 64,
+      "media": {
+        "id": "image",
+        "type": "AdsWidgets/Secondary/NativeImage",
+        "props": {
+          "remoteSrcExternal": {
+            "url": "https://s3-ap-southeast-1.amazonaws.com/urbanclap-prod/images/supply/customer-app-supply/1760114695110-820171.jpeg"
+          },
+          "scaleType": "FIT_XY",
+          "loadingStrategy": "REMOTE",
+          "imgDescription": "Package Description"
+        }
+      },
+      "event": {
+        "view": {
+          "category_key": "insta_maids",
+          "event_type": "view",
+          "event_name": "viewed_image_strip",
+          "event_page": "product_details",
+          "event_section": "image_strip",
+          "event_action": "viewed",
+          "event_key_1": "package_id",
+          "event_value_1": "64420"
+        },
+        "common": {
+          "client": "server_v2"
+        }
+      },
+      "widgetState": "visible"
+    },
+    "24760_6": {
+      "spaceType": "space-xs",
+      "widgetState": "visible"
+    },
+    "24760_7": {
+      "heading": {
+        "textType": "big-b",
+        "textValue": "Frequently asked questions"
+      },
+      "headingType": "no-image",
+      "event": {
+        "view": {
+          "category_key": "insta_maids",
+          "event_type": "view",
+          "event_name": "viewed_faqs",
+          "event_page": "product_details",
+          "event_section": "faqs_list",
+          "event_action": "viewed",
+          "event_key_1": "package_id",
+          "event_value_1": "64420"
+        },
+        "common": {
+          "client": "server_v2"
+        }
+      },
+      "widgetState": "visible"
+    },
+    "24760_8": {
+      "list": [
+        {
+          "head": {
+            "textColor": "black",
+            "textValue": "Is the professional trained and verified?",
+            "textType": "body-reg"
+          },
+          "body": {
+            "textType": "body-para-reg",
+            "textValue": "Yes, all professionals are background-verified and trained by Urban Company for quality service and safety",
+            "textColor": "grey-70"
+          },
+          "isDivider": false,
+          "onToggle": {
+            "type": "action/no_operation_action",
+            "data": {},
+            "event": {
+              "category_key": "insta_maids",
+              "event_type": "button",
+              "event_name": "selected_faq",
+              "event_page": "product_details",
+              "event_section": "faqs_list",
+              "event_action": "clicked",
+              "event_key_1": "package_id",
+              "event_key_2": "faq_question",
+              "event_value_1": "64420",
+              "event_value_2": "Is the professional trained and verified?",
+              "event_item_position": "0"
+            }
+          }
+        },
+        {
+          "head": {
+            "textColor": "black",
+            "textValue": "Will the professional bring cleaning supplies?",
+            "textType": "body-reg"
+          },
+          "body": {
+            "textType": "body-para-reg",
+            "textValue": "No, the professional will use your cleaning materials. Please keep essentials like a broom, mop, and detergent ready",
+            "textColor": "grey-70"
+          },
+          "isDivider": false,
+          "onToggle": {
+            "type": "action/no_operation_action",
+            "data": {},
+            "event": {
+              "category_key": "insta_maids",
+              "event_type": "button",
+              "event_name": "selected_faq",
+              "event_page": "product_details",
+              "event_section": "faqs_list",
+              "event_action": "clicked",
+              "event_key_1": "package_id",
+              "event_key_2": "faq_question",
+              "event_value_1": "64420",
+              "event_value_2": "Will the professional bring cleaning supplies?",
+              "event_item_position": "1"
+            }
+          }
+        },
+        {
+          "head": {
+            "textColor": "black",
+            "textValue": "What if the cleaning isn’t complete within the selected time?",
+            "textType": "body-reg"
+          },
+          "body": {
+            "textType": "body-para-reg",
+            "textValue": "You can extend the job from your application (subject to availability).",
+            "textColor": "grey-70"
+          },
+          "isDivider": false,
+          "onToggle": {
+            "type": "action/no_operation_action",
+            "data": {},
+            "event": {
+              "category_key": "insta_maids",
+              "event_type": "button",
+              "event_name": "selected_faq",
+              "event_page": "product_details",
+              "event_section": "faqs_list",
+              "event_action": "clicked",
+              "event_key_1": "package_id",
+              "event_key_2": "faq_question",
+              "event_value_1": "64420",
+              "event_value_2": "What if the cleaning isn’t complete within the selected time?",
+              "event_item_position": "2"
+            }
+          }
+        },
+        {
+          "head": {
+            "textColor": "black",
+            "textValue": "Can I request the same professional for my booking?",
+            "textType": "body-reg"
+          },
+          "body": {
+            "textType": "body-para-reg",
+            "textValue": "Yes. When booking a recurring service, you can select the same professional for future visits.",
+            "textColor": "grey-70"
+          },
+          "isDivider": false,
+          "onToggle": {
+            "type": "action/no_operation_action",
+            "data": {},
+            "event": {
+              "category_key": "insta_maids",
+              "event_type": "button",
+              "event_name": "selected_faq",
+              "event_page": "product_details",
+              "event_section": "faqs_list",
+              "event_action": "clicked",
+              "event_key_1": "package_id",
+              "event_key_2": "faq_question",
+              "event_value_1": "64420",
+              "event_value_2": "Can I request the same professional for my booking?",
+              "event_item_position": "3"
+            }
+          }
+        },
+        {
+          "head": {
+            "textColor": "black",
+            "textValue": "Can I schedule the service instead of booking instantly?",
+            "textType": "body-reg"
+          },
+          "body": {
+            "textType": "body-para-reg",
+            "textValue": "Yes, you can use the ‘Schedule for Later’ option in the app to book a professional at your preferred time within the day.",
+            "textColor": "grey-70"
+          },
+          "isDivider": false,
+          "onToggle": {
+            "type": "action/no_operation_action",
+            "data": {},
+            "event": {
+              "category_key": "insta_maids",
+              "event_type": "button",
+              "event_name": "selected_faq",
+              "event_page": "product_details",
+              "event_section": "faqs_list",
+              "event_action": "clicked",
+              "event_key_1": "package_id",
+              "event_key_2": "faq_question",
+              "event_value_1": "64420",
+              "event_value_2": "Can I schedule the service instead of booking instantly?",
+              "event_item_position": "4"
+            }
+          }
+        }
+      ],
+      "trailingIcon": {
+        "svgName": "ic_chevron_right",
+        "svgColorToken": "grey-60"
+      },
+      "horizontalPadding": "value-16",
+      "isAnimationEnabled": false,
+      "widgetState": "visible"
+    },
+    "24760_9": {
+      "spaceType": "space-xs",
+      "widgetState": "visible"
+    },
+    "25861_0": {
+      "items": [
+        {
+          "id": "AdsWidgets/Primary/Carousel_0",
+          "type": "carousel",
+          "data": {
+            "background": {
+              "bgColor": "white"
+            },
+            "itemVisiblePercent": 1,
+            "showControls": true,
+            "items": [
+              {
+                "refId": "variant_664be40c9a6e17cd1b14876045dee787"
+              },
+              {
+                "refId": "variant_92377fb5d3015b35529bcbd0cf8180a7"
+              },
+              {
+                "refId": "variant_edb4fbe089b329496722e5bbfd9bca49"
+              }
+            ],
+            "refs": {
+              "variant_664be40c9a6e17cd1b14876045dee787": {
+                "type": "AdsWidgets/Primary/CompactAddOnCard",
+                "props": {
+                  "price": {
+                    "textValue": "",
+                    "textType": "body-reg"
+                  },
+                  "stepper": {
+                    "stepperType": "toggle",
+                    "showLoader": true,
+                    "customToggleState": "off",
+                    "toggleAction": {
+                      "type": "Cart/BookCartItem",
+                      "data": {
+                        "openNextGroup": false,
+                        "updates": {
+                          "type": "package",
+                          "data": {
+                            "packages": [
+                              {
+                                "id": 64502,
+                                "quantity": 1,
+                                "variantOptions": [
+                                  {
+                                    "optionKey": "664be40c9a6e17cd1b14876045dee787",
+                                    "lineItemName": "1 hour",
+                                    "variants": [
+                                      {
+                                        "variantId": 40615,
+                                        "quantity": 1
+                                      }
+                                    ],
+                                    "quantity": 1
+                                  }
+                                ],
+                                "variants": [
+                                  {
+                                    "id": 40615,
+                                    "quantity": 1,
+                                    "duration": 60
+                                  }
+                                ],
+                                "categoryKey": "insta_maids",
+                                "purpose": null
+                              }
+                            ],
+                            "replaceExistingPackages": true
+                          }
+                        }
+                      },
+                      "event": {
+                        "category_key": "insta_maids",
+                        "event_type": "clicked",
+                        "event_name": "added_product",
+                        "event_page": "cart_page",
+                        "event_action": "clicked",
+                        "event_key_1": "product_details",
+                        "event_key_2": "layoutId",
+                        "event_value_1": "{\"id\":\"64502\",\"totalCost\":\"₹99\",\"quantity\":1,\"items\":[{\"id\":\"40615\",\"quantity\":1,\"duration\":60}],\"variantOptions\":{\"optionKey\":\"664be40c9a6e17cd1b14876045dee787\",\"variants\":[{\"id\":\"40615\",\"quantity\":1,\"duration\":60}],\"quantity\":1}}"
+                      }
+                    }
+                  },
+                  "textStack": {
+                    "items": [
+                      {
+                        "type": "description",
+                        "data": {
+                          "text": "1 hour",
+                          "textColor": "black",
+                          "textType": "body-sb"
+                        }
+                      },
+                      {
+                        "type": "description",
+                        "data": {
+                          "text": "{ `₹99` <textType:small-sb;colorToken:black/> } { `₹245` <textType:small-st;colorToken:grey-60/> }"
+                        }
+                      },
+                      {
+                        "type": "tag_stack",
+                        "data": {
+                          "tags": [
+                            {
+                              "text": "60% OFF",
+                              "textType": "small-para-uppercase",
+                              "textColor": "grey-70",
+                              "tagType": "default",
+                              "color": "positive",
+                              "svgIcon": "ic_tag_solid"
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  },
+                  "event": {
+                    "view": {
+                      "category_key": "insta_maids",
+                      "event_type": "view",
+                      "event_name": "viewed_variant_card",
+                      "event_page": "product_details",
+                      "event_section": "variants_list",
+                      "event_action": "viewed",
+                      "event_key_1": "package_id",
+                      "event_key_2": "variant_id",
+                      "event_key_3": "variant_options",
+                      "event_value_1": "64502",
+                      "event_value_2": "[{\"id\":\"40615\",\"quantity\":1,\"duration\":60}]",
+                      "event_value_3": "{\"optionKey\":\"664be40c9a6e17cd1b14876045dee787\",\"variants\":[{\"id\":\"40615\",\"quantity\":1,\"duration\":60}],\"quantity\":1}"
+                    },
+                    "common": {
+                      "client": "server_v2"
+                    }
+                  }
+                }
+              },
+              "variant_92377fb5d3015b35529bcbd0cf8180a7": {
+                "type": "AdsWidgets/Primary/CompactAddOnCard",
+                "props": {
+                  "price": {
+                    "textValue": "",
+                    "textType": "body-reg"
+                  },
+                  "stepper": {
+                    "stepperType": "toggle",
+                    "showLoader": true,
+                    "customToggleState": "off",
+                    "toggleAction": {
+                      "type": "Cart/BookCartItem",
+                      "data": {
+                        "openNextGroup": false,
+                        "updates": {
+                          "type": "package",
+                          "data": {
+                            "packages": [
+                              {
+                                "id": 64502,
+                                "quantity": 1,
+                                "variantOptions": [
+                                  {
+                                    "optionKey": "92377fb5d3015b35529bcbd0cf8180a7",
+                                    "lineItemName": "1.5 hours",
+                                    "variants": [
+                                      {
+                                        "variantId": 40616,
+                                        "quantity": 1
+                                      }
+                                    ],
+                                    "quantity": 1
+                                  }
+                                ],
+                                "variants": [
+                                  {
+                                    "id": 40616,
+                                    "quantity": 1,
+                                    "duration": 90
+                                  }
+                                ],
+                                "categoryKey": "insta_maids",
+                                "purpose": null
+                              }
+                            ],
+                            "replaceExistingPackages": true
+                          }
+                        }
+                      },
+                      "event": {
+                        "category_key": "insta_maids",
+                        "event_type": "clicked",
+                        "event_name": "added_product",
+                        "event_page": "cart_page",
+                        "event_action": "clicked",
+                        "event_key_1": "product_details",
+                        "event_key_2": "layoutId",
+                        "event_value_1": "{\"id\":\"64502\",\"totalCost\":\"₹149\",\"quantity\":1,\"items\":[{\"id\":\"40616\",\"quantity\":1,\"duration\":90}],\"variantOptions\":{\"optionKey\":\"92377fb5d3015b35529bcbd0cf8180a7\",\"variants\":[{\"id\":\"40616\",\"quantity\":1,\"duration\":90}],\"quantity\":1}}"
+                      }
+                    }
+                  },
+                  "textStack": {
+                    "items": [
+                      {
+                        "type": "description",
+                        "data": {
+                          "text": "1.5 hours",
+                          "textColor": "black",
+                          "textType": "body-sb"
+                        }
+                      },
+                      {
+                        "type": "description",
+                        "data": {
+                          "text": "{ `₹149` <textType:small-sb;colorToken:black/> } { `₹369` <textType:small-st;colorToken:grey-60/> }"
+                        }
+                      },
+                      {
+                        "type": "tag_stack",
+                        "data": {
+                          "tags": [
+                            {
+                              "text": "60% OFF",
+                              "textType": "small-para-uppercase",
+                              "textColor": "grey-70",
+                              "tagType": "default",
+                              "color": "positive",
+                              "svgIcon": "ic_tag_solid"
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  },
+                  "event": {
+                    "view": {
+                      "category_key": "insta_maids",
+                      "event_type": "view",
+                      "event_name": "viewed_variant_card",
+                      "event_page": "product_details",
+                      "event_section": "variants_list",
+                      "event_action": "viewed",
+                      "event_key_1": "package_id",
+                      "event_key_2": "variant_id",
+                      "event_key_3": "variant_options",
+                      "event_value_1": "64502",
+                      "event_value_2": "[{\"id\":\"40616\",\"quantity\":1,\"duration\":90}]",
+                      "event_value_3": "{\"optionKey\":\"92377fb5d3015b35529bcbd0cf8180a7\",\"variants\":[{\"id\":\"40616\",\"quantity\":1,\"duration\":90}],\"quantity\":1}"
+                    },
+                    "common": {
+                      "client": "server_v2"
+                    }
+                  }
+                }
+              },
+              "variant_edb4fbe089b329496722e5bbfd9bca49": {
+                "type": "AdsWidgets/Primary/CompactAddOnCard",
+                "props": {
+                  "price": {
+                    "textValue": "",
+                    "textType": "body-reg"
+                  },
+                  "stepper": {
+                    "stepperType": "toggle",
+                    "showLoader": true,
+                    "customToggleState": "off",
+                    "toggleAction": {
+                      "type": "Cart/BookCartItem",
+                      "data": {
+                        "openNextGroup": false,
+                        "updates": {
+                          "type": "package",
+                          "data": {
+                            "packages": [
+                              {
+                                "id": 64502,
+                                "quantity": 1,
+                                "variantOptions": [
+                                  {
+                                    "optionKey": "edb4fbe089b329496722e5bbfd9bca49",
+                                    "lineItemName": "2 hours",
+                                    "variants": [
+                                      {
+                                        "variantId": 40617,
+                                        "quantity": 1
+                                      }
+                                    ],
+                                    "quantity": 1
+                                  }
+                                ],
+                                "variants": [
+                                  {
+                                    "id": 40617,
+                                    "quantity": 1,
+                                    "duration": 120
+                                  }
+                                ],
+                                "categoryKey": "insta_maids",
+                                "purpose": null
+                              }
+                            ],
+                            "replaceExistingPackages": true
+                          }
+                        }
+                      },
+                      "event": {
+                        "category_key": "insta_maids",
+                        "event_type": "clicked",
+                        "event_name": "added_product",
+                        "event_page": "cart_page",
+                        "event_action": "clicked",
+                        "event_key_1": "product_details",
+                        "event_key_2": "layoutId",
+                        "event_value_1": "{\"id\":\"64502\",\"totalCost\":\"₹224\",\"quantity\":1,\"items\":[{\"id\":\"40617\",\"quantity\":1,\"duration\":120}],\"variantOptions\":{\"optionKey\":\"edb4fbe089b329496722e5bbfd9bca49\",\"variants\":[{\"id\":\"40617\",\"quantity\":1,\"duration\":120}],\"quantity\":1}}"
+                      }
+                    }
+                  },
+                  "textStack": {
+                    "items": [
+                      {
+                        "type": "description",
+                        "data": {
+                          "text": "2 hours",
+                          "textColor": "black",
+                          "textType": "body-sb"
+                        }
+                      },
+                      {
+                        "type": "description",
+                        "data": {
+                          "text": "{ `₹224` <textType:small-sb;colorToken:black/> } { `₹555` <textType:small-st;colorToken:grey-60/> }"
+                        }
+                      },
+                      {
+                        "type": "tag_stack",
+                        "data": {
+                          "tags": [
+                            {
+                              "text": "60% OFF",
+                              "textType": "small-para-uppercase",
+                              "textColor": "grey-70",
+                              "tagType": "default",
+                              "color": "positive",
+                              "svgIcon": "ic_tag_solid"
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  },
+                  "event": {
+                    "view": {
+                      "category_key": "insta_maids",
+                      "event_type": "view",
+                      "event_name": "viewed_variant_card",
+                      "event_page": "product_details",
+                      "event_section": "variants_list",
+                      "event_action": "viewed",
+                      "event_key_1": "package_id",
+                      "event_key_2": "variant_id",
+                      "event_key_3": "variant_options",
+                      "event_value_1": "64502",
+                      "event_value_2": "[{\"id\":\"40617\",\"quantity\":1,\"duration\":120}]",
+                      "event_value_3": "{\"optionKey\":\"edb4fbe089b329496722e5bbfd9bca49\",\"variants\":[{\"id\":\"40617\",\"quantity\":1,\"duration\":120}],\"quantity\":1}"
+                    },
+                    "common": {
+                      "client": "server_v2"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "AdsWidgets/Primary/ListBlock_1",
+          "type": "list",
+          "data": {
+            "leftItem": {
+              "id": "leftItem",
+              "type": "AdsWidgets/Primary/ImageContainer",
+              "props": {
+                "mediaContainerType": "1:1",
+                "size": "medium",
+                "image": {
+                  "remoteSrc": {
+                    "s3_path": "/images/supply/customer-app-supply/1764853676134-e3ecf4.jpeg",
+                    "base_url": "https://res.cloudinary.com/urbanclap/image/upload",
+                    "low_res": "/t_low_res_category",
+                    "medium_res": "/t_medium_res_category",
+                    "high_res": "/t_high_res_category"
+                  }
+                }
+              }
+            },
+            "textStack": {
+              "items": [
+                {
+                  "id": "text_stack",
+                  "type": "description",
+                  "data": {
+                    "text": "You can select your preferred time slot & professional on the next step",
+                    "textType": "body-reg",
+                    "textColor": "grey-70"
+                  }
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "topPadding": "value-0",
+      "bottomPadding": "value-24",
+      "widgetState": "invisible"
+    },
+    "25861_1": {
+      "items": [
+        {
+          "id": "dynamicBanner",
+          "type": "dynamicBanner",
+          "data": {
+            "widgetState": "visible",
+            "bgColor": "grey-10",
+            "backgroundMedia": {
+              "mediaContainerType": "full-width",
+              "media": {
+                "id": "background-image",
+                "type": "AdsWidgets/Secondary/NativeImage",
+                "props": {
+                  "remoteSrc": {
+                    "s3_path": "/images/growth/home-screen/1767873648176-151c39.jpeg",
+                    "base_url": "https://res.cloudinary.com/urbanclap/image/upload",
+                    "low_res": "/t_low_res_category",
+                    "medium_res": "/t_medium_res_category",
+                    "high_res": "/t_high_res_category"
+                  }
+                }
+              }
+            },
+            "topLeftBadge": {
+              "tagType": "default",
+              "color": "white",
+              "text": "EXTRA 73% OFF",
+              "textType": "small-para-uppercase",
+              "bgColor": "positive-60",
+              "borderTopLeftRadius": "corner-sharp",
+              "borderTopRightRadius": "corner-sharp"
+            },
+            "leftContentTextStack": {
+              "items": [
+                {
+                  "type": "heading",
+                  "data": {
+                    "text": "3-visits pack at { `₹245` <textType:large-st;colorToken:grey-30/> } ₹66/visit",
+                    "textType": "heading-h4",
+                    "textColor": "white"
+                  }
+                },
+                {
+                  "type": "caption",
+                  "data": {
+                    "text": "Valid till 1 month",
+                    "textColor": "grey-30"
+                  }
+                },
+                {
+                  "type": "space",
+                  "data": {
+                    "spaceType": "space-xxxs"
+                  }
+                },
+                {
+                  "type": "button_stack",
+                  "data": {
+                    "ctas": [
+                      {
+                        "buttonType": "small-secondary-black",
+                        "buttonWidth": "content",
+                        "buttonText": "Book now",
+                        "onButtonPress": {}
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            "showBorder": true,
+            "tapAction": {
+              "type": "Cart/BookCartItem",
+              "data": {
+                "openNextGroup": true,
+                "updates": {
+                  "type": "package",
+                  "data": {
+                    "packages": [
+                      {
+                        "id": 64413,
+                        "quantity": 1,
+                        "variantOptions": [
+                          {
+                            "optionKey": "664be40c9a6e17cd1b14876045dee787",
+                            "variants": [
+                              {
+                                "variantId": 40615,
+                                "quantity": 1
+                              }
+                            ],
+                            "quantity": 1
+                          }
+                        ],
+                        "variants": [
+                          {
+                            "id": 40615,
+                            "quantity": 1
+                          }
+                        ],
+                        "planOptions": [
+                          {
+                            "optionKey": "96f3f551ea96d3c3c7237dcaf7a14b61",
+                            "planIds": [
+                              "698eccbd35877500242deaef"
+                            ]
+                          }
+                        ],
+                        "categoryKey": "insta_maids",
+                        "purpose": null
+                      }
+                    ],
+                    "replaceExistingPackages": true
+                  }
+                }
+              },
+              "event": {
+                "category_key": "insta_maids",
+                "event_type": "clicked",
+                "event_name": "added_product",
+                "event_page": "cart_page",
+                "event_action": "clicked",
+                "event_key_1": "product_details",
+                "event_key_2": "layoutId",
+                "event_value_1": "{\"id\":\"64413\",\"totalCost\":\"₹198\",\"quantity\":1,\"items\":[{\"id\":\"40615\",\"quantity\":1}],\"variantOptions\":[{\"optionKey\":\"664be40c9a6e17cd1b14876045dee787\",\"variants\":[{\"id\":\"40615\",\"quantity\":1}],\"quantity\":1}],\"bundlePackage\":true}"
+              }
+            },
+            "event": {
+              "view": {
+                "event_type": "view",
+                "event_name": "viewed_product_card",
+                "event_page": "category_landing",
+                "event_section": "product_list",
+                "event_action": "viewed",
+                "event_key_1": "package_id",
+                "event_key_2": "product_segment",
+                "event_key_3": "quantity",
+                "event_value_1": "64413"
+              },
+              "common": {
+                "client": "server_v2"
+              }
+            }
+          }
+        }
+      ],
+      "widgetState": "invisible"
+    },
+    "25861_2": {
+      "mediaContainerType": "free-flow",
+      "aspectRatio": 0.7317073170731707,
+      "width": 64,
+      "media": {
+        "id": "image",
+        "type": "AdsWidgets/Secondary/NativeImage",
+        "props": {
+          "remoteSrcExternal": {
+            "url": "https://s3-ap-southeast-1.amazonaws.com/urbanclap-prod/images/supply/customer-app-supply/1761285773597-070798.jpeg"
+          },
+          "scaleType": "FIT_XY",
+          "loadingStrategy": "REMOTE",
+          "imgDescription": "Package Description"
+        }
+      },
+      "tapAction": {
+        "type": "OPEN_PAGE",
+        "data": {
+          "pageId": "insta_maid",
+          "categoryKey": "insta_maids"
+        }
+      },
+      "event": {
+        "view": {
+          "category_key": "insta_maids",
+          "event_type": "view",
+          "event_name": "viewed_image_strip",
+          "event_page": "product_details",
+          "event_section": "image_strip",
+          "event_action": "viewed",
+          "event_key_1": "package_id",
+          "event_value_1": "52401"
+        },
+        "common": {
+          "client": "server_v2"
+        }
+      },
+      "widgetState": "invisible"
+    },
+    "25861_3": {
+      "mediaContainerType": "free-flow",
+      "aspectRatio": 0.7758620689655172,
+      "width": 64,
+      "media": {
+        "id": "image",
+        "type": "AdsWidgets/Secondary/NativeImage",
+        "props": {
+          "remoteSrcExternal": {
+            "url": "https://s3-ap-southeast-1.amazonaws.com/urbanclap-prod/images/supply/customer-app-supply/1760114685064-f159a8.jpeg"
+          },
+          "scaleType": "FIT_XY",
+          "loadingStrategy": "REMOTE",
+          "imgDescription": "Package Description"
+        }
+      },
+      "event": {
+        "view": {
+          "category_key": "insta_maids",
+          "event_type": "view",
+          "event_name": "viewed_image_strip",
+          "event_page": "product_details",
+          "event_section": "image_strip",
+          "event_action": "viewed",
+          "event_key_1": "package_id",
+          "event_value_1": "52401"
+        },
+        "common": {
+          "client": "server_v2"
+        }
+      },
+      "widgetState": "invisible"
+    },
+    "25861_4": {
+      "mediaContainerType": "free-flow",
+      "aspectRatio": 1.7647058823529411,
+      "width": 64,
+      "media": {
+        "id": "image",
+        "type": "AdsWidgets/Secondary/NativeImage",
+        "props": {
+          "remoteSrcExternal": {
+            "url": "https://s3-ap-southeast-1.amazonaws.com/urbanclap-prod/images/supply/customer-app-supply/1760114687904-9c6bc8.jpeg"
+          },
+          "scaleType": "FIT_XY",
+          "loadingStrategy": "REMOTE",
+          "imgDescription": "Package Description"
+        }
+      },
+      "event": {
+        "view": {
+          "category_key": "insta_maids",
+          "event_type": "view",
+          "event_name": "viewed_image_strip",
+          "event_page": "product_details",
+          "event_section": "image_strip",
+          "event_action": "viewed",
+          "event_key_1": "package_id",
+          "event_value_1": "52401"
+        },
+        "common": {
+          "client": "server_v2"
+        }
+      },
+      "widgetState": "invisible"
+    },
+    "25861_5": {
+      "mediaContainerType": "free-flow",
+      "aspectRatio": 3,
+      "width": 64,
+      "media": {
+        "id": "image",
+        "type": "AdsWidgets/Secondary/NativeImage",
+        "props": {
+          "remoteSrcExternal": {
+            "url": "https://s3-ap-southeast-1.amazonaws.com/urbanclap-prod/images/supply/customer-app-supply/1760114695110-820171.jpeg"
+          },
+          "scaleType": "FIT_XY",
+          "loadingStrategy": "REMOTE",
+          "imgDescription": "Package Description"
+        }
+      },
+      "event": {
+        "view": {
+          "category_key": "insta_maids",
+          "event_type": "view",
+          "event_name": "viewed_image_strip",
+          "event_page": "product_details",
+          "event_section": "image_strip",
+          "event_action": "viewed",
+          "event_key_1": "package_id",
+          "event_value_1": "52401"
+        },
+        "common": {
+          "client": "server_v2"
+        }
+      },
+      "widgetState": "invisible"
+    },
+    "25861_6": {
+      "spaceType": "space-xs",
+      "widgetState": "invisible"
+    },
+    "25861_7": {
+      "heading": {
+        "textType": "big-b",
+        "textValue": "Frequently asked questions"
+      },
+      "headingType": "no-image",
+      "event": {
+        "view": {
+          "category_key": "insta_maids",
+          "event_type": "view",
+          "event_name": "viewed_faqs",
+          "event_page": "product_details",
+          "event_section": "faqs_list",
+          "event_action": "viewed",
+          "event_key_1": "package_id",
+          "event_value_1": "52401"
+        },
+        "common": {
+          "client": "server_v2"
+        }
+      },
+      "widgetState": "invisible"
+    },
+    "25861_8": {
+      "list": [
+        {
+          "head": {
+            "textColor": "black",
+            "textValue": "Is the professional trained and verified?",
+            "textType": "body-reg"
+          },
+          "body": {
+            "textType": "body-para-reg",
+            "textValue": "Yes, all professionals are background-verified and trained by Urban Company for quality service and safety",
+            "textColor": "grey-70"
+          },
+          "isDivider": false,
+          "onToggle": {
+            "type": "action/no_operation_action",
+            "data": {},
+            "event": {
+              "category_key": "insta_maids",
+              "event_type": "button",
+              "event_name": "selected_faq",
+              "event_page": "product_details",
+              "event_section": "faqs_list",
+              "event_action": "clicked",
+              "event_key_1": "package_id",
+              "event_key_2": "faq_question",
+              "event_value_1": "52401",
+              "event_value_2": "Is the professional trained and verified?",
+              "event_item_position": "0"
+            }
+          }
+        },
+        {
+          "head": {
+            "textColor": "black",
+            "textValue": "Will the professional bring cleaning supplies?",
+            "textType": "body-reg"
+          },
+          "body": {
+            "textType": "body-para-reg",
+            "textValue": "No, the professional will use your cleaning materials. Please keep essentials like a broom, mop, and detergent ready",
+            "textColor": "grey-70"
+          },
+          "isDivider": false,
+          "onToggle": {
+            "type": "action/no_operation_action",
+            "data": {},
+            "event": {
+              "category_key": "insta_maids",
+              "event_type": "button",
+              "event_name": "selected_faq",
+              "event_page": "product_details",
+              "event_section": "faqs_list",
+              "event_action": "clicked",
+              "event_key_1": "package_id",
+              "event_key_2": "faq_question",
+              "event_value_1": "52401",
+              "event_value_2": "Will the professional bring cleaning supplies?",
+              "event_item_position": "1"
+            }
+          }
+        },
+        {
+          "head": {
+            "textColor": "black",
+            "textValue": "What if the cleaning isn’t complete within the selected time?",
+            "textType": "body-reg"
+          },
+          "body": {
+            "textType": "body-para-reg",
+            "textValue": "You can extend the job from your application (subject to availability).",
+            "textColor": "grey-70"
+          },
+          "isDivider": false,
+          "onToggle": {
+            "type": "action/no_operation_action",
+            "data": {},
+            "event": {
+              "category_key": "insta_maids",
+              "event_type": "button",
+              "event_name": "selected_faq",
+              "event_page": "product_details",
+              "event_section": "faqs_list",
+              "event_action": "clicked",
+              "event_key_1": "package_id",
+              "event_key_2": "faq_question",
+              "event_value_1": "52401",
+              "event_value_2": "What if the cleaning isn’t complete within the selected time?",
+              "event_item_position": "2"
+            }
+          }
+        },
+        {
+          "head": {
+            "textColor": "black",
+            "textValue": "Can I request the same professional for my booking?",
+            "textType": "body-reg"
+          },
+          "body": {
+            "textType": "body-para-reg",
+            "textValue": "Yes. When booking a recurring service, you can select the same professional for future visits.",
+            "textColor": "grey-70"
+          },
+          "isDivider": false,
+          "onToggle": {
+            "type": "action/no_operation_action",
+            "data": {},
+            "event": {
+              "category_key": "insta_maids",
+              "event_type": "button",
+              "event_name": "selected_faq",
+              "event_page": "product_details",
+              "event_section": "faqs_list",
+              "event_action": "clicked",
+              "event_key_1": "package_id",
+              "event_key_2": "faq_question",
+              "event_value_1": "52401",
+              "event_value_2": "Can I request the same professional for my booking?",
+              "event_item_position": "3"
+            }
+          }
+        },
+        {
+          "head": {
+            "textColor": "black",
+            "textValue": "Can I schedule the service instead of booking instantly?",
+            "textType": "body-reg"
+          },
+          "body": {
+            "textType": "body-para-reg",
+            "textValue": "Yes, you can use the ‘Schedule for Later’ option in the app to book a professional at your preferred time within the day.",
+            "textColor": "grey-70"
+          },
+          "isDivider": false,
+          "onToggle": {
+            "type": "action/no_operation_action",
+            "data": {},
+            "event": {
+              "category_key": "insta_maids",
+              "event_type": "button",
+              "event_name": "selected_faq",
+              "event_page": "product_details",
+              "event_section": "faqs_list",
+              "event_action": "clicked",
+              "event_key_1": "package_id",
+              "event_key_2": "faq_question",
+              "event_value_1": "52401",
+              "event_value_2": "Can I schedule the service instead of booking instantly?",
+              "event_item_position": "4"
+            }
+          }
+        }
+      ],
+      "trailingIcon": {
+        "svgName": "ic_chevron_right",
+        "svgColorToken": "grey-60"
+      },
+      "horizontalPadding": "value-16",
+      "isAnimationEnabled": false,
+      "widgetState": "invisible"
+    },
+    "25861_9": {
+      "spaceType": "space-xs",
+      "widgetState": "invisible"
+    },
+    "packageUpdateShimmerWidgetIds": [
+      "calendarSection",
+      "calendarBannerStrip",
+      "categoryPricingFooterADS"
+    ],
+    "24752_0": {
+      "items": [
+        {
+          "id": "AdsWidgets/Primary/ListBlock_0",
+          "type": "list",
+          "data": {
+            "leftItem": {
+              "id": "leftItem",
+              "type": "AdsWidgets/Primary/ImageContainer",
+              "props": {
+                "mediaContainerType": "1:1",
+                "image": {
+                  "remoteSrc": {
+                    "s3_path": "/images/growth/luminosity/1765270968121-a9e005.jpeg",
+                    "base_url": "https://res.cloudinary.com/urbanclap/image/upload",
+                    "low_res": "/t_low_res_category",
+                    "medium_res": "/t_medium_res_category",
+                    "high_res": "/t_high_res_category"
+                  }
+                },
+                "size": "x-small"
+              }
+            },
+            "textStack": {
+              "items": [
+                {
+                  "type": "cutom_text",
+                  "data": {
+                    "textValue": "Service Duration",
+                    "textColor": "black",
+                    "textType": "body-sb"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "AdsWidgets/Primary/Carousel_1",
+          "type": "carousel",
+          "data": {
+            "background": {
+              "bgColor": "white"
+            },
+            "itemVisiblePercent": 1,
+            "showControls": true,
+            "items": [
+              {
+                "refId": "variant_664be40c9a6e17cd1b14876045dee787"
+              },
+              {
+                "refId": "variant_92377fb5d3015b35529bcbd0cf8180a7"
+              },
+              {
+                "refId": "variant_edb4fbe089b329496722e5bbfd9bca49"
+              }
+            ],
+            "refs": {
+              "variant_664be40c9a6e17cd1b14876045dee787": {
+                "type": "AdsWidgets/Primary/Card",
+                "props": {
+                  "items": [
+                    {
+                      "type": "textStack",
+                      "data": {
+                        "items": [
+                          {
+                            "type": "description",
+                            "data": {
+                              "text": "1 hour",
+                              "textColor": "black",
+                              "textType": "body-sb"
+                            }
+                          },
+                          {
+                            "type": "description",
+                            "data": {
+                              "text": "{ `₹99` <textType:small-sb;colorToken:black/> } { `₹245` <textType:small-st;colorToken:grey-60/> }"
+                            }
+                          },
+                          {
+                            "type": "tag_stack",
+                            "data": {
+                              "tags": [
+                                {
+                                  "text": "60% OFF",
+                                  "textType": "small-para-uppercase",
+                                  "textColor": "grey-70",
+                                  "tagType": "default",
+                                  "color": "positive",
+                                  "svgIcon": "ic_tag_solid"
+                                }
+                              ]
+                            }
+                          }
+                        ]
+                      }
+                    }
+                  ],
+                  "background": {
+                    "bgColor": "white",
+                    "border": {
+                      "borderStyle": "solid",
+                      "borderRadius": "corner-base",
+                      "top": {
+                        "borderColor": "grey-30",
+                        "borderWidth": 1
+                      },
+                      "left": {
+                        "borderColor": "grey-30",
+                        "borderWidth": 1
+                      },
+                      "right": {
+                        "borderColor": "grey-30",
+                        "borderWidth": 1
+                      },
+                      "bottom": {
+                        "borderColor": "grey-30",
+                        "borderWidth": 1
+                      }
+                    },
+                    "tapAction": {
+                      "type": "Cart/BookCartItem",
+                      "data": {
+                        "openNextGroup": false,
+                        "updates": {
+                          "type": "package",
+                          "data": {
+                            "packages": [
+                              {
+                                "id": 64417,
+                                "quantity": 1,
+                                "variantOptions": [
+                                  {
+                                    "optionKey": "664be40c9a6e17cd1b14876045dee787",
+                                    "variants": [
+                                      {
+                                        "variantId": 40615,
+                                        "quantity": 1
+                                      }
+                                    ],
+                                    "quantity": 1
+                                  }
+                                ],
+                                "variants": [
+                                  {
+                                    "id": 40615,
+                                    "quantity": 1
+                                  }
+                                ],
+                                "categoryKey": "insta_maids",
+                                "purpose": "multi_booking",
+                                "multiBookingPlanId": "696a23512c02602700c1b687"
+                              }
+                            ],
+                            "replaceExistingPackages": true
+                          }
+                        },
+                        "updateCardUIDetails": {
+                          "pathToCard": "24752_0.items[1].data.refs",
+                          "selectedVariant": "variant_664be40c9a6e17cd1b14876045dee787",
+                          "updatedStyle": {
+                            "selectedBgColor": "interaction-10",
+                            "unselectedBgColor": "white",
+                            "selectedBorderColor": "interaction-50",
+                            "unselectedBorderColor": "grey-30"
+                          }
+                        }
+                      },
+                      "event": {
+                        "category_key": "insta_maids",
+                        "event_type": "clicked",
+                        "event_name": "added_product",
+                        "event_page": "cart_page",
+                        "event_action": "clicked",
+                        "event_key_1": "product_details",
+                        "event_key_2": "layoutId",
+                        "event_value_1": "{\"id\":\"64417\",\"totalCost\":\"₹99\",\"quantity\":1,\"items\":[{\"id\":40615,\"quantity\":1}],\"variantOptions\":{\"optionKey\":\"664be40c9a6e17cd1b14876045dee787\",\"variants\":[{\"id\":40615,\"quantity\":1}],\"quantity\":1}}"
+                      }
+                    }
+                  },
+                  "fixedWidth": "value-144",
+                  "padding": "value-12",
+                  "event": {
+                    "view": {
+                      "category_key": "insta_maids",
+                      "event_type": "view",
+                      "event_name": "viewed_variant_card",
+                      "event_page": "product_details",
+                      "event_section": "variants_list",
+                      "event_action": "viewed",
+                      "event_key_1": "package_id",
+                      "event_key_2": "variant_id",
+                      "event_key_3": "variant_options",
+                      "event_value_1": "64417",
+                      "event_value_2": "[{\"id\":\"40615\",\"quantity\":1,\"duration\":60}]",
+                      "event_value_3": "{\"optionKey\":\"664be40c9a6e17cd1b14876045dee787\",\"variants\":[{\"id\":\"40615\",\"quantity\":1,\"duration\":60}],\"quantity\":1}"
+                    },
+                    "common": {
+                      "client": "server_v2"
+                    }
+                  }
+                }
+              },
+              "variant_92377fb5d3015b35529bcbd0cf8180a7": {
+                "type": "AdsWidgets/Primary/Card",
+                "props": {
+                  "items": [
+                    {
+                      "type": "textStack",
+                      "data": {
+                        "items": [
+                          {
+                            "type": "description",
+                            "data": {
+                              "text": "1.5 hours",
+                              "textColor": "black",
+                              "textType": "body-sb"
+                            }
+                          },
+                          {
+                            "type": "description",
+                            "data": {
+                              "text": "{ `₹149` <textType:small-sb;colorToken:black/> } { `₹369` <textType:small-st;colorToken:grey-60/> }"
+                            }
+                          },
+                          {
+                            "type": "tag_stack",
+                            "data": {
+                              "tags": [
+                                {
+                                  "text": "60% OFF",
+                                  "textType": "small-para-uppercase",
+                                  "textColor": "grey-70",
+                                  "tagType": "default",
+                                  "color": "positive",
+                                  "svgIcon": "ic_tag_solid"
+                                }
+                              ]
+                            }
+                          }
+                        ]
+                      }
+                    }
+                  ],
+                  "background": {
+                    "bgColor": "white",
+                    "border": {
+                      "borderStyle": "solid",
+                      "borderRadius": "corner-base",
+                      "top": {
+                        "borderColor": "grey-30",
+                        "borderWidth": 1
+                      },
+                      "left": {
+                        "borderColor": "grey-30",
+                        "borderWidth": 1
+                      },
+                      "right": {
+                        "borderColor": "grey-30",
+                        "borderWidth": 1
+                      },
+                      "bottom": {
+                        "borderColor": "grey-30",
+                        "borderWidth": 1
+                      }
+                    },
+                    "tapAction": {
+                      "type": "Cart/BookCartItem",
+                      "data": {
+                        "openNextGroup": false,
+                        "updates": {
+                          "type": "package",
+                          "data": {
+                            "packages": [
+                              {
+                                "id": 64417,
+                                "quantity": 1,
+                                "variantOptions": [
+                                  {
+                                    "optionKey": "92377fb5d3015b35529bcbd0cf8180a7",
+                                    "variants": [
+                                      {
+                                        "variantId": 40616,
+                                        "quantity": 1
+                                      }
+                                    ],
+                                    "quantity": 1
+                                  }
+                                ],
+                                "variants": [
+                                  {
+                                    "id": 40616,
+                                    "quantity": 1
+                                  }
+                                ],
+                                "categoryKey": "insta_maids",
+                                "purpose": "multi_booking",
+                                "multiBookingPlanId": "696a23512c02602700c1b687"
+                              }
+                            ],
+                            "replaceExistingPackages": true
+                          }
+                        },
+                        "updateCardUIDetails": {
+                          "pathToCard": "24752_0.items[1].data.refs",
+                          "selectedVariant": "variant_92377fb5d3015b35529bcbd0cf8180a7",
+                          "updatedStyle": {
+                            "selectedBgColor": "interaction-10",
+                            "unselectedBgColor": "white",
+                            "selectedBorderColor": "interaction-50",
+                            "unselectedBorderColor": "grey-30"
+                          }
+                        }
+                      },
+                      "event": {
+                        "category_key": "insta_maids",
+                        "event_type": "clicked",
+                        "event_name": "added_product",
+                        "event_page": "cart_page",
+                        "event_action": "clicked",
+                        "event_key_1": "product_details",
+                        "event_key_2": "layoutId",
+                        "event_value_1": "{\"id\":\"64417\",\"totalCost\":\"₹149\",\"quantity\":1,\"items\":[{\"id\":40616,\"quantity\":1}],\"variantOptions\":{\"optionKey\":\"92377fb5d3015b35529bcbd0cf8180a7\",\"variants\":[{\"id\":40616,\"quantity\":1}],\"quantity\":1}}"
+                      }
+                    }
+                  },
+                  "fixedWidth": "value-144",
+                  "padding": "value-12",
+                  "event": {
+                    "view": {
+                      "category_key": "insta_maids",
+                      "event_type": "view",
+                      "event_name": "viewed_variant_card",
+                      "event_page": "product_details",
+                      "event_section": "variants_list",
+                      "event_action": "viewed",
+                      "event_key_1": "package_id",
+                      "event_key_2": "variant_id",
+                      "event_key_3": "variant_options",
+                      "event_value_1": "64417",
+                      "event_value_2": "[{\"id\":\"40616\",\"quantity\":1,\"duration\":90}]",
+                      "event_value_3": "{\"optionKey\":\"92377fb5d3015b35529bcbd0cf8180a7\",\"variants\":[{\"id\":\"40616\",\"quantity\":1,\"duration\":90}],\"quantity\":1}"
+                    },
+                    "common": {
+                      "client": "server_v2"
+                    }
+                  }
+                }
+              },
+              "variant_edb4fbe089b329496722e5bbfd9bca49": {
+                "type": "AdsWidgets/Primary/Card",
+                "props": {
+                  "items": [
+                    {
+                      "type": "textStack",
+                      "data": {
+                        "items": [
+                          {
+                            "type": "description",
+                            "data": {
+                              "text": "2 hours",
+                              "textColor": "black",
+                              "textType": "body-sb"
+                            }
+                          },
+                          {
+                            "type": "description",
+                            "data": {
+                              "text": "{ `₹224` <textType:small-sb;colorToken:black/> } { `₹555` <textType:small-st;colorToken:grey-60/> }"
+                            }
+                          },
+                          {
+                            "type": "tag_stack",
+                            "data": {
+                              "tags": [
+                                {
+                                  "text": "60% OFF",
+                                  "textType": "small-para-uppercase",
+                                  "textColor": "grey-70",
+                                  "tagType": "default",
+                                  "color": "positive",
+                                  "svgIcon": "ic_tag_solid"
+                                }
+                              ]
+                            }
+                          }
+                        ]
+                      }
+                    }
+                  ],
+                  "background": {
+                    "bgColor": "white",
+                    "border": {
+                      "borderStyle": "solid",
+                      "borderRadius": "corner-base",
+                      "top": {
+                        "borderColor": "grey-30",
+                        "borderWidth": 1
+                      },
+                      "left": {
+                        "borderColor": "grey-30",
+                        "borderWidth": 1
+                      },
+                      "right": {
+                        "borderColor": "grey-30",
+                        "borderWidth": 1
+                      },
+                      "bottom": {
+                        "borderColor": "grey-30",
+                        "borderWidth": 1
+                      }
+                    },
+                    "tapAction": {
+                      "type": "Cart/BookCartItem",
+                      "data": {
+                        "openNextGroup": false,
+                        "updates": {
+                          "type": "package",
+                          "data": {
+                            "packages": [
+                              {
+                                "id": 64417,
+                                "quantity": 1,
+                                "variantOptions": [
+                                  {
+                                    "optionKey": "edb4fbe089b329496722e5bbfd9bca49",
+                                    "variants": [
+                                      {
+                                        "variantId": 40617,
+                                        "quantity": 1
+                                      }
+                                    ],
+                                    "quantity": 1
+                                  }
+                                ],
+                                "variants": [
+                                  {
+                                    "id": 40617,
+                                    "quantity": 1
+                                  }
+                                ],
+                                "categoryKey": "insta_maids",
+                                "purpose": "multi_booking",
+                                "multiBookingPlanId": "696a23512c02602700c1b687"
+                              }
+                            ],
+                            "replaceExistingPackages": true
+                          }
+                        },
+                        "updateCardUIDetails": {
+                          "pathToCard": "24752_0.items[1].data.refs",
+                          "selectedVariant": "variant_edb4fbe089b329496722e5bbfd9bca49",
+                          "updatedStyle": {
+                            "selectedBgColor": "interaction-10",
+                            "unselectedBgColor": "white",
+                            "selectedBorderColor": "interaction-50",
+                            "unselectedBorderColor": "grey-30"
+                          }
+                        }
+                      },
+                      "event": {
+                        "category_key": "insta_maids",
+                        "event_type": "clicked",
+                        "event_name": "added_product",
+                        "event_page": "cart_page",
+                        "event_action": "clicked",
+                        "event_key_1": "product_details",
+                        "event_key_2": "layoutId",
+                        "event_value_1": "{\"id\":\"64417\",\"totalCost\":\"₹224\",\"quantity\":1,\"items\":[{\"id\":40617,\"quantity\":1}],\"variantOptions\":{\"optionKey\":\"edb4fbe089b329496722e5bbfd9bca49\",\"variants\":[{\"id\":40617,\"quantity\":1}],\"quantity\":1}}"
+                      }
+                    }
+                  },
+                  "fixedWidth": "value-144",
+                  "padding": "value-12",
+                  "event": {
+                    "view": {
+                      "category_key": "insta_maids",
+                      "event_type": "view",
+                      "event_name": "viewed_variant_card",
+                      "event_page": "product_details",
+                      "event_section": "variants_list",
+                      "event_action": "viewed",
+                      "event_key_1": "package_id",
+                      "event_key_2": "variant_id",
+                      "event_key_3": "variant_options",
+                      "event_value_1": "64417",
+                      "event_value_2": "[{\"id\":\"40617\",\"quantity\":1,\"duration\":120}]",
+                      "event_value_3": "{\"optionKey\":\"edb4fbe089b329496722e5bbfd9bca49\",\"variants\":[{\"id\":\"40617\",\"quantity\":1,\"duration\":120}],\"quantity\":1}"
+                    },
+                    "common": {
+                      "client": "server_v2"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "AdsWidgets/Primary/Spacer_2",
+          "type": "spacer",
+          "data": {
+            "spaceType": "space-xxxs"
+          }
+        },
+        {
+          "id": "AdsWidgets/Primary/VDLDivider_3",
+          "type": "divider",
+          "data": {
+            "dividerType": "full"
+          }
+        }
+      ],
+      "topPadding": "value-0",
+      "bottomPadding": "value-8",
+      "widgetState": "invisible"
+    },
+    "24752_1": {
+      "mediaContainerType": "free-flow",
+      "aspectRatio": 0.8450704225352113,
+      "width": 64,
+      "media": {
+        "id": "image",
+        "type": "AdsWidgets/Secondary/NativeImage",
+        "props": {
+          "remoteSrcExternal": {
+            "url": "https://s3-ap-southeast-1.amazonaws.com/urbanclap-prod/images/supply/customer-app-supply/1769066370428-f7f43e.jpeg"
+          },
+          "scaleType": "FIT_XY",
+          "loadingStrategy": "REMOTE",
+          "imgDescription": "Package Description"
+        }
+      },
+      "event": {
+        "view": {
+          "category_key": "insta_maids",
+          "event_type": "view",
+          "event_name": "viewed_image_strip",
+          "event_page": "product_details",
+          "event_section": "image_strip",
+          "event_action": "viewed",
+          "event_key_1": "package_id",
+          "event_value_1": "64417"
+        },
+        "common": {
+          "client": "server_v2"
+        }
+      },
+      "widgetState": "invisible"
+    },
+    "24752_2": {
+      "mediaContainerType": "free-flow",
+      "aspectRatio": 0.7317073170731707,
+      "width": 64,
+      "media": {
+        "id": "image",
+        "type": "AdsWidgets/Secondary/NativeImage",
+        "props": {
+          "remoteSrcExternal": {
+            "url": "https://s3-ap-southeast-1.amazonaws.com/urbanclap-prod/images/supply/customer-app-supply/1761285773597-070798.jpeg"
+          },
+          "scaleType": "FIT_XY",
+          "loadingStrategy": "REMOTE",
+          "imgDescription": "Package Description"
+        }
+      },
+      "tapAction": {
+        "type": "OPEN_PAGE",
+        "data": {
+          "pageId": "insta_maid",
+          "categoryKey": "insta_maids"
+        }
+      },
+      "event": {
+        "view": {
+          "category_key": "insta_maids",
+          "event_type": "view",
+          "event_name": "viewed_image_strip",
+          "event_page": "product_details",
+          "event_section": "image_strip",
+          "event_action": "viewed",
+          "event_key_1": "package_id",
+          "event_value_1": "64417"
+        },
+        "common": {
+          "client": "server_v2"
+        }
+      },
+      "widgetState": "invisible"
+    },
+    "24752_3": {
+      "mediaContainerType": "free-flow",
+      "aspectRatio": 0.7758620689655172,
+      "width": 64,
+      "media": {
+        "id": "image",
+        "type": "AdsWidgets/Secondary/NativeImage",
+        "props": {
+          "remoteSrcExternal": {
+            "url": "https://s3-ap-southeast-1.amazonaws.com/urbanclap-prod/images/supply/customer-app-supply/1760114685064-f159a8.jpeg"
+          },
+          "scaleType": "FIT_XY",
+          "loadingStrategy": "REMOTE",
+          "imgDescription": "Package Description"
+        }
+      },
+      "event": {
+        "view": {
+          "category_key": "insta_maids",
+          "event_type": "view",
+          "event_name": "viewed_image_strip",
+          "event_page": "product_details",
+          "event_section": "image_strip",
+          "event_action": "viewed",
+          "event_key_1": "package_id",
+          "event_value_1": "64417"
+        },
+        "common": {
+          "client": "server_v2"
+        }
+      },
+      "widgetState": "invisible"
+    },
+    "24752_4": {
+      "mediaContainerType": "free-flow",
+      "aspectRatio": 1.7647058823529411,
+      "width": 64,
+      "media": {
+        "id": "image",
+        "type": "AdsWidgets/Secondary/NativeImage",
+        "props": {
+          "remoteSrcExternal": {
+            "url": "https://s3-ap-southeast-1.amazonaws.com/urbanclap-prod/images/supply/customer-app-supply/1760114687904-9c6bc8.jpeg"
+          },
+          "scaleType": "FIT_XY",
+          "loadingStrategy": "REMOTE",
+          "imgDescription": "Package Description"
+        }
+      },
+      "event": {
+        "view": {
+          "category_key": "insta_maids",
+          "event_type": "view",
+          "event_name": "viewed_image_strip",
+          "event_page": "product_details",
+          "event_section": "image_strip",
+          "event_action": "viewed",
+          "event_key_1": "package_id",
+          "event_value_1": "64417"
+        },
+        "common": {
+          "client": "server_v2"
+        }
+      },
+      "widgetState": "invisible"
+    },
+    "24752_5": {
+      "mediaContainerType": "free-flow",
+      "aspectRatio": 3,
+      "width": 64,
+      "media": {
+        "id": "image",
+        "type": "AdsWidgets/Secondary/NativeImage",
+        "props": {
+          "remoteSrcExternal": {
+            "url": "https://s3-ap-southeast-1.amazonaws.com/urbanclap-prod/images/supply/customer-app-supply/1760114695110-820171.jpeg"
+          },
+          "scaleType": "FIT_XY",
+          "loadingStrategy": "REMOTE",
+          "imgDescription": "Package Description"
+        }
+      },
+      "event": {
+        "view": {
+          "category_key": "insta_maids",
+          "event_type": "view",
+          "event_name": "viewed_image_strip",
+          "event_page": "product_details",
+          "event_section": "image_strip",
+          "event_action": "viewed",
+          "event_key_1": "package_id",
+          "event_value_1": "64417"
+        },
+        "common": {
+          "client": "server_v2"
+        }
+      },
+      "widgetState": "invisible"
+    },
+    "24752_6": {
+      "spaceType": "space-xs",
+      "widgetState": "invisible"
+    },
+    "24752_7": {
+      "heading": {
+        "textType": "big-b",
+        "textValue": "Frequently asked questions"
+      },
+      "headingType": "no-image",
+      "event": {
+        "view": {
+          "category_key": "insta_maids",
+          "event_type": "view",
+          "event_name": "viewed_faqs",
+          "event_page": "product_details",
+          "event_section": "faqs_list",
+          "event_action": "viewed",
+          "event_key_1": "package_id",
+          "event_value_1": "64417"
+        },
+        "common": {
+          "client": "server_v2"
+        }
+      },
+      "widgetState": "invisible"
+    },
+    "24752_8": {
+      "list": [
+        {
+          "head": {
+            "textColor": "black",
+            "textValue": "Is the professional trained and verified?",
+            "textType": "body-reg"
+          },
+          "body": {
+            "textType": "body-para-reg",
+            "textValue": "Yes, all professionals are background-verified and trained by Urban Company for quality service and safety",
+            "textColor": "grey-70"
+          },
+          "isDivider": false,
+          "onToggle": {
+            "type": "action/no_operation_action",
+            "data": {},
+            "event": {
+              "category_key": "insta_maids",
+              "event_type": "button",
+              "event_name": "selected_faq",
+              "event_page": "product_details",
+              "event_section": "faqs_list",
+              "event_action": "clicked",
+              "event_key_1": "package_id",
+              "event_key_2": "faq_question",
+              "event_value_1": "64417",
+              "event_value_2": "Is the professional trained and verified?",
+              "event_item_position": "0"
+            }
+          }
+        },
+        {
+          "head": {
+            "textColor": "black",
+            "textValue": "Will the professional bring cleaning supplies?",
+            "textType": "body-reg"
+          },
+          "body": {
+            "textType": "body-para-reg",
+            "textValue": "No, the professional will use your cleaning materials. Please keep essentials like a broom, mop, and detergent ready",
+            "textColor": "grey-70"
+          },
+          "isDivider": false,
+          "onToggle": {
+            "type": "action/no_operation_action",
+            "data": {},
+            "event": {
+              "category_key": "insta_maids",
+              "event_type": "button",
+              "event_name": "selected_faq",
+              "event_page": "product_details",
+              "event_section": "faqs_list",
+              "event_action": "clicked",
+              "event_key_1": "package_id",
+              "event_key_2": "faq_question",
+              "event_value_1": "64417",
+              "event_value_2": "Will the professional bring cleaning supplies?",
+              "event_item_position": "1"
+            }
+          }
+        },
+        {
+          "head": {
+            "textColor": "black",
+            "textValue": "What if the cleaning isn’t complete within the selected time?",
+            "textType": "body-reg"
+          },
+          "body": {
+            "textType": "body-para-reg",
+            "textValue": "You can extend the job from your application (subject to availability).",
+            "textColor": "grey-70"
+          },
+          "isDivider": false,
+          "onToggle": {
+            "type": "action/no_operation_action",
+            "data": {},
+            "event": {
+              "category_key": "insta_maids",
+              "event_type": "button",
+              "event_name": "selected_faq",
+              "event_page": "product_details",
+              "event_section": "faqs_list",
+              "event_action": "clicked",
+              "event_key_1": "package_id",
+              "event_key_2": "faq_question",
+              "event_value_1": "64417",
+              "event_value_2": "What if the cleaning isn’t complete within the selected time?",
+              "event_item_position": "2"
+            }
+          }
+        },
+        {
+          "head": {
+            "textColor": "black",
+            "textValue": "Can I request the same professional for my booking?",
+            "textType": "body-reg"
+          },
+          "body": {
+            "textType": "body-para-reg",
+            "textValue": "Yes. When booking a recurring service, you can select the same professional for future visits.",
+            "textColor": "grey-70"
+          },
+          "isDivider": false,
+          "onToggle": {
+            "type": "action/no_operation_action",
+            "data": {},
+            "event": {
+              "category_key": "insta_maids",
+              "event_type": "button",
+              "event_name": "selected_faq",
+              "event_page": "product_details",
+              "event_section": "faqs_list",
+              "event_action": "clicked",
+              "event_key_1": "package_id",
+              "event_key_2": "faq_question",
+              "event_value_1": "64417",
+              "event_value_2": "Can I request the same professional for my booking?",
+              "event_item_position": "3"
+            }
+          }
+        },
+        {
+          "head": {
+            "textColor": "black",
+            "textValue": "Can I schedule the service instead of booking instantly?",
+            "textType": "body-reg"
+          },
+          "body": {
+            "textType": "body-para-reg",
+            "textValue": "Yes, you can use the ‘Schedule for Later’ option in the app to book a professional at your preferred time within the day.",
+            "textColor": "grey-70"
+          },
+          "isDivider": false,
+          "onToggle": {
+            "type": "action/no_operation_action",
+            "data": {},
+            "event": {
+              "category_key": "insta_maids",
+              "event_type": "button",
+              "event_name": "selected_faq",
+              "event_page": "product_details",
+              "event_section": "faqs_list",
+              "event_action": "clicked",
+              "event_key_1": "package_id",
+              "event_key_2": "faq_question",
+              "event_value_1": "64417",
+              "event_value_2": "Can I schedule the service instead of booking instantly?",
+              "event_item_position": "4"
+            }
+          }
+        }
+      ],
+      "trailingIcon": {
+        "svgName": "ic_chevron_right",
+        "svgColorToken": "grey-60"
+      },
+      "horizontalPadding": "value-16",
+      "isAnimationEnabled": false,
+      "widgetState": "invisible"
+    },
+    "24752_9": {
+      "spaceType": "space-xs",
+      "widgetState": "invisible"
+    },
+    "tabContentMapping": {
+      "Instant_24724": [
+        "24760_0",
+        "24760_1",
+        "24760_2",
+        "24760_3",
+        "24760_4",
+        "24760_5",
+        "24760_6",
+        "24760_7",
+        "24760_8",
+        "24760_9"
+      ],
+      "Later_24726": [
+        "25861_0",
+        "25861_1",
+        "25861_2",
+        "25861_3",
+        "25861_4",
+        "25861_5",
+        "25861_6",
+        "25861_7",
+        "25861_8",
+        "25861_9",
+        "categoryPricingFooterADS"
+      ],
+      "Multiday_24725": [
+        "24752_0",
+        "calendarSection",
+        "24752_1",
+        "24752_2",
+        "24752_3",
+        "24752_4",
+        "24752_5",
+        "24752_6",
+        "24752_7",
+        "24752_8",
+        "24752_9",
+        "calendarBannerStrip",
+        "categoryPricingFooterADS"
+      ]
+    },
+    "shimmerWidgetIds": [
+      "shimmerCarousel1",
+      "shimmerCarousel2",
+      "shimmerSpacer0",
+      "shimmerTextStack1",
+      "shimmerSpacer1",
+      "shimmerTextStack2",
+      "shimmerSpacer2",
+      "shimmerTextStack3",
+      "shimmerSpacer3",
+      "shimmerTextStack4"
+    ],
+    "previousTabKey": "Instant_24724",
+    "REVIEW_LAZY_LOADER": {
+      "loading": false,
+      "triggerBehaviour": "pageLoad",
+      "loader": {
+        "type": "AdsWidgets/Primary/RatingBlock",
+        "id": "rating_review_shimmer",
+        "props": {
+          "widgetState": "invisible"
+        }
+      },
+      "loaderAction": {
+        "type": "action/network_call",
+        "data": {
+          "route": "/v2/growth/customerJourney/getRatingsAndReviews",
+          "params": {
+            "category": "insta_maids",
+            "country": "IND",
+            "variants": [
+              40615,
+              40616,
+              40617
+            ],
+            "location": {
+              "lat": 12.96535990012173,
+              "lng": 77.64026933897144
+            },
+            "eventSourceScreen": "VIEW_DETAILS",
+            "eventSourceData": {
+              "packageId": "64420",
+              "city": "city_bangalore_v2",
+              "category": "insta_maids"
+            }
+          }
+        }
+      }
+    },
+    "fjMetaData": {
+      "subflows": [
+        {
+          "id": "6994240ff29d5b0027e0e1dc_location_LOCATION_SELECTION_CARD",
+          "type": "location",
+          "input": {
+            "uiStrategy": "LOCATION_SELECTION_CARD",
+            "widgetIds": [
+              "698e0df8ac7ac00025a0b2d8"
+            ],
+            "inputCategoryKey": "insta_maids"
+          },
+          "commonMetaData": {
+            "device": {
+              "id": "v-1771317077",
+              "os": "web",
+              "version": "web_v4.273.58",
+              "rnBundleVersion": "599"
+            },
+            "location": {
+              "city": "city_bangalore_v2",
+              "placeId": "ChIJ57Ni7BwUrjsRA2Lchct3nYk",
+              "latLong": [
+                12.96535990012173,
+                77.64026933897144
+              ],
+              "clusterId": null
+            },
+            "applicationSource": "customer",
+            "customer": {
+              "id": "59252dedd8bcf00c55a36891",
+              "gender": "male",
+              "segment": "repeat_in_category"
+            },
+            "fjId": "6994240ff29d5b0027e0e1dc"
+          },
+          "uiStrategy": "LOCATION_SELECTION_CARD",
+          "metaData": {
+            "specificMetaData": {
+              "uiStrategy": "LOCATION_SELECTION_CARD",
+              "widgetIds": [
+                "698e0df8ac7ac00025a0b2d8"
+              ],
+              "inputCategoryKey": "insta_maids"
+            },
+            "commonMetaData": {
+              "device": {
+                "id": "v-1771317077",
+                "os": "web",
+                "version": "web_v4.273.58",
+                "rnBundleVersion": "599"
+              },
+              "location": {
+                "city": "city_bangalore_v2",
+                "placeId": "ChIJ57Ni7BwUrjsRA2Lchct3nYk",
+                "latLong": [
+                  12.96535990012173,
+                  77.64026933897144
+                ],
+                "clusterId": null
+              },
+              "applicationSource": "customer",
+              "customer": {
+                "id": "59252dedd8bcf00c55a36891",
+                "gender": "male",
+                "segment": "repeat_in_category"
+              },
+              "fjId": "6994240ff29d5b0027e0e1dc"
+            }
+          }
+        },
+        {
+          "id": "6994240ff29d5b0027e0e1dc_listing_quickCheckoutPackageListView",
+          "type": "listing",
+          "input": {
+            "uiStrategy": "quickCheckoutPackageListView",
+            "widgetIds": [
+              "698e0df8ac7ac00025a0b2d9",
+              "698e0df8ac7ac00025a0b2da",
+              "698e0df8ac7ac00025a0b2db",
+              "698e0df8ac7ac00025a0b2dc",
+              "698e0df8ac7ac00025a0b2dd",
+              "698e0df8ac7ac00025a0b2de",
+              "698e0df8ac7ac00025a0b2df",
+              "698e0df8ac7ac00025a0b2e0",
+              "698e0df8ac7ac00025a0b2e1",
+              "698e0df8ac7ac00025a0b2e2"
+            ],
+            "inputCategoryKey": "insta_maids"
+          },
+          "commonMetaData": {
+            "device": {
+              "id": "v-1771317077",
+              "os": "web",
+              "version": "web_v4.273.58",
+              "rnBundleVersion": "599"
+            },
+            "location": {
+              "city": "city_bangalore_v2",
+              "placeId": "ChIJ57Ni7BwUrjsRA2Lchct3nYk",
+              "latLong": [
+                12.96535990012173,
+                77.64026933897144
+              ],
+              "clusterId": null
+            },
+            "applicationSource": "customer",
+            "customer": {
+              "id": "59252dedd8bcf00c55a36891",
+              "gender": "male",
+              "segment": "repeat_in_category"
+            },
+            "fjId": "6994240ff29d5b0027e0e1dc"
+          },
+          "uiStrategy": "quickCheckoutPackageListView",
+          "metaData": {
+            "specificMetaData": {
+              "uiStrategy": "quickCheckoutPackageListView",
+              "widgetIds": [
+                "698e0df8ac7ac00025a0b2d9",
+                "698e0df8ac7ac00025a0b2da",
+                "698e0df8ac7ac00025a0b2db",
+                "698e0df8ac7ac00025a0b2dc",
+                "698e0df8ac7ac00025a0b2dd",
+                "698e0df8ac7ac00025a0b2de",
+                "698e0df8ac7ac00025a0b2df",
+                "698e0df8ac7ac00025a0b2e0",
+                "698e0df8ac7ac00025a0b2e1",
+                "698e0df8ac7ac00025a0b2e2"
+              ],
+              "inputCategoryKey": "insta_maids"
+            },
+            "commonMetaData": {
+              "device": {
+                "id": "v-1771317077",
+                "os": "web",
+                "version": "web_v4.273.58",
+                "rnBundleVersion": "599"
+              },
+              "location": {
+                "city": "city_bangalore_v2",
+                "placeId": "ChIJ57Ni7BwUrjsRA2Lchct3nYk",
+                "latLong": [
+                  12.96535990012173,
+                  77.64026933897144
+                ],
+                "clusterId": null
+              },
+              "applicationSource": "customer",
+              "customer": {
+                "id": "59252dedd8bcf00c55a36891",
+                "gender": "male",
+                "segment": "repeat_in_category"
+              },
+              "fjId": "6994240ff29d5b0027e0e1dc"
+            }
+          }
+        },
+        {
+          "id": "6994240ff29d5b0027e0e1dc_cart_packageSectionsTabView",
+          "type": "cart",
+          "input": {
+            "uiStrategy": "packageSectionsTabView",
+            "widgetIds": [
+              "698e0df8ac7ac00025a0b2e3"
+            ],
+            "inputCategoryKey": "insta_maids"
+          },
+          "commonMetaData": {
+            "device": {
+              "id": "v-1771317077",
+              "os": "web",
+              "version": "web_v4.273.58",
+              "rnBundleVersion": "599"
+            },
+            "location": {
+              "city": "city_bangalore_v2",
+              "placeId": "ChIJ57Ni7BwUrjsRA2Lchct3nYk",
+              "latLong": [
+                12.96535990012173,
+                77.64026933897144
+              ],
+              "clusterId": null
+            },
+            "applicationSource": "customer",
+            "customer": {
+              "id": "59252dedd8bcf00c55a36891",
+              "gender": "male",
+              "segment": "repeat_in_category"
+            },
+            "fjId": "6994240ff29d5b0027e0e1dc"
+          },
+          "uiStrategy": "packageSectionsTabView",
+          "metaData": {
+            "specificMetaData": {
+              "uiStrategy": "packageSectionsTabView",
+              "widgetIds": [
+                "698e0df8ac7ac00025a0b2e3"
+              ],
+              "inputCategoryKey": "insta_maids"
+            },
+            "commonMetaData": {
+              "device": {
+                "id": "v-1771317077",
+                "os": "web",
+                "version": "web_v4.273.58",
+                "rnBundleVersion": "599"
+              },
+              "location": {
+                "city": "city_bangalore_v2",
+                "placeId": "ChIJ57Ni7BwUrjsRA2Lchct3nYk",
+                "latLong": [
+                  12.96535990012173,
+                  77.64026933897144
+                ],
+                "clusterId": null
+              },
+              "applicationSource": "customer",
+              "customer": {
+                "id": "59252dedd8bcf00c55a36891",
+                "gender": "male",
+                "segment": "repeat_in_category"
+              },
+              "fjId": "6994240ff29d5b0027e0e1dc"
+            }
+          }
+        },
+        {
+          "id": "6994240ff29d5b0027e0e1dc_calendar_packageListView",
+          "type": "calendar",
+          "input": {
+            "uiStrategy": "packageListView",
+            "widgetIds": [
+              "698e0df8ac7ac00025a0b2e4"
+            ],
+            "inputCategoryKey": "insta_maids"
+          },
+          "commonMetaData": {
+            "device": {
+              "id": "v-1771317077",
+              "os": "web",
+              "version": "web_v4.273.58",
+              "rnBundleVersion": "599"
+            },
+            "location": {
+              "city": "city_bangalore_v2",
+              "placeId": "ChIJ57Ni7BwUrjsRA2Lchct3nYk",
+              "latLong": [
+                12.96535990012173,
+                77.64026933897144
+              ],
+              "clusterId": null
+            },
+            "applicationSource": "customer",
+            "customer": {
+              "id": "59252dedd8bcf00c55a36891",
+              "gender": "male",
+              "segment": "repeat_in_category"
+            },
+            "fjId": "6994240ff29d5b0027e0e1dc"
+          },
+          "uiStrategy": "packageListView",
+          "metaData": {
+            "specificMetaData": {
+              "uiStrategy": "packageListView",
+              "widgetIds": [
+                "698e0df8ac7ac00025a0b2e4"
+              ],
+              "inputCategoryKey": "insta_maids"
+            },
+            "commonMetaData": {
+              "device": {
+                "id": "v-1771317077",
+                "os": "web",
+                "version": "web_v4.273.58",
+                "rnBundleVersion": "599"
+              },
+              "location": {
+                "city": "city_bangalore_v2",
+                "placeId": "ChIJ57Ni7BwUrjsRA2Lchct3nYk",
+                "latLong": [
+                  12.96535990012173,
+                  77.64026933897144
+                ],
+                "clusterId": null
+              },
+              "applicationSource": "customer",
+              "customer": {
+                "id": "59252dedd8bcf00c55a36891",
+                "gender": "male",
+                "segment": "repeat_in_category"
+              },
+              "fjId": "6994240ff29d5b0027e0e1dc"
+            }
+          }
+        },
+        {
+          "id": "6994240ff29d5b0027e0e1dc_pricing_multibooking_footer",
+          "type": "pricing",
+          "input": {
+            "uiStrategy": "multibooking_footer",
+            "widgetIds": [
+              "698e0df8ac7ac00025a0b2e5"
+            ],
+            "inputCategoryKey": "insta_maids"
+          },
+          "commonMetaData": {
+            "device": {
+              "id": "v-1771317077",
+              "os": "web",
+              "version": "web_v4.273.58",
+              "rnBundleVersion": "599"
+            },
+            "location": {
+              "city": "city_bangalore_v2",
+              "placeId": "ChIJ57Ni7BwUrjsRA2Lchct3nYk",
+              "latLong": [
+                12.96535990012173,
+                77.64026933897144
+              ],
+              "clusterId": null
+            },
+            "applicationSource": "customer",
+            "customer": {
+              "id": "59252dedd8bcf00c55a36891",
+              "gender": "male",
+              "segment": "repeat_in_category"
+            },
+            "fjId": "6994240ff29d5b0027e0e1dc"
+          },
+          "uiStrategy": "multibooking_footer",
+          "metaData": {
+            "specificMetaData": {
+              "uiStrategy": "multibooking_footer",
+              "widgetIds": [
+                "698e0df8ac7ac00025a0b2e5"
+              ],
+              "inputCategoryKey": "insta_maids"
+            },
+            "commonMetaData": {
+              "device": {
+                "id": "v-1771317077",
+                "os": "web",
+                "version": "web_v4.273.58",
+                "rnBundleVersion": "599"
+              },
+              "location": {
+                "city": "city_bangalore_v2",
+                "placeId": "ChIJ57Ni7BwUrjsRA2Lchct3nYk",
+                "latLong": [
+                  12.96535990012173,
+                  77.64026933897144
+                ],
+                "clusterId": null
+              },
+              "applicationSource": "customer",
+              "customer": {
+                "id": "59252dedd8bcf00c55a36891",
+                "gender": "male",
+                "segment": "repeat_in_category"
+              },
+              "fjId": "6994240ff29d5b0027e0e1dc"
+            }
+          }
+        }
+      ]
+    },
+    "groupId": "698e0df8ac7ac00025a0b3ea",
+    "groupName": "categoryPage",
+    "shouldUseEventsToUpdateSharedState": true,
+    "698e0df8ac7ac00025a0b3ea": {
+      "exhaustiveInitialRender": true,
+      "backgroundColor": "white",
+      "position/absolute_top": {
+        "showDivider": false,
+        "showShadow": false
+      }
+    },
+    "currentGroupMetaData": {
+      "inputCategoryKey": "insta_maids"
+    }
+  },
+  "journeyConfig": {
+    "id": "6994240ff29d5b0027e0e1dc",
+    "sessionData": {
+      "draftOrderId": "6994240ff29d5b0027e0e1dc",
+      "groupId": "698e0df8ac7ac00025a0b3ea",
+      "items": [
+        {
+          "id": 64420,
+          "quantity": 1,
+          "variantOptions": [
+            {
+              "optionKey": "664be40c9a6e17cd1b14876045dee787",
+              "lineItemName": "1 hour",
+              "variants": [
+                {
+                  "variantId": 40615,
+                  "quantity": 1
+                }
+              ],
+              "quantity": 1
+            }
+          ],
+          "variants": [
+            {
+              "id": 40615,
+              "quantity": 1,
+              "duration": 60
+            }
+          ],
+          "purpose": "instant"
+        }
+      ],
+      "currencySymbol": "₹",
+      "userSegment": "repeat_in_category",
+      "gender": "male",
+      "revenue": null,
+      "gsv": null,
+      "subscription": {
+        "planId": null
+      },
+      "source": "customerApplications",
+      "useCase": "bookingJourney",
+      "countryKey": "IND",
+      "useLoginv2Flow": false,
+      "isFjEnabled": true,
+      "categoryKey": "insta_maids",
+      "categoryContexts": [
+        {
+          "categoryKey": "insta_maids",
+          "userSegment": "repeat_in_category",
+          "revenue": null,
+          "gsv": null,
+          "items": [
+            {
+              "id": 64420,
+              "quantity": 1,
+              "variantOptions": [
+                {
+                  "optionKey": "664be40c9a6e17cd1b14876045dee787",
+                  "lineItemName": "1 hour",
+                  "variants": [
+                    {
+                      "variantId": 40615,
+                      "quantity": 1
+                    }
+                  ],
+                  "quantity": 1
+                }
+              ],
+              "variants": [
+                {
+                  "id": 40615,
+                  "quantity": 1,
+                  "duration": 60
+                }
+              ],
+              "purpose": "instant"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "event": {
+    "load": {
+      "event_type": "page",
+      "event_name": "viewed_category_landing",
+      "event_page": "category_landing",
+      "event_action": "viewed",
+      "event_key_1": "latlong",
+      "event_key_2": "listingKey",
+      "event_value_1": "12.96535990012173, 77.64026933897144}"
+    },
+    "common": {
+      "city_key": "city_bangalore_v2",
+      "category_key": "insta_maids",
+      "client": "server_v2"
+    }
+  },
+  "isSkuCompressionEnabled": false
+}

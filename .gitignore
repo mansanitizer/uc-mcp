@@ -1,0 +1,11 @@
+node_modules
+.env
+auth_state.json
+cookies.json
+*.png
+*.txt
+*.html
+*.pid
+debug_dumps
+screenshots_flow
+package-lock.json

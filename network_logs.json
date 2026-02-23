@@ -1,0 +1,544 @@
+[
+  {
+    "url": "https://www.urbanclap.com/api/v2/frontend-platform-gateway/monitor/media/log",
+    "method": "OPTIONS"
+  },
+  {
+    "url": "https://www.urbanclap.com/api/v2/frontend-platform-gateway/monitor/media/log",
+    "method": "OPTIONS"
+  },
+  {
+    "url": "https://www.urbanclap.com/api/v2/platform-gateway/monitoring/getSampleRateOfFEMetrics",
+    "method": "OPTIONS"
+  },
+  {
+    "url": "https://www.urbanclap.com/api/v2/growth/customerJourney/initiateSeoJourney",
+    "method": "OPTIONS"
+  },
+  {
+    "url": "https://www.urbanclap.com/api/v2/frontend-platform-gateway/monitor/media/log",
+    "method": "POST",
+    "postData": "{\"logs\":[{\"dpr\":2,\"type\":\"image\",\"url\":\"https://res.cloudinary.com/urbanclap/image/upload/t_high_res_category/w_56,dpr_2,fl_progressive:steep,q_auto:low,f_auto,c_limit/images/growth/home-screen/1679292077307-6143d7.jpeg\",\"width\":56,\"bucketWidth\":56,\"widgetId\":\"unknownWidgetId\",\"height\":56,\"metaData\":{\"route\":\"\",\"routeId\":\"customerRequestJourney\",\"isModal\":false}},{\"dpr\":2,\"type\":\"image\",\"url\":\"https://res.cloudinary.com/urbanclap/image/upload/t_high_res_category/w_56,dpr_2,fl_progressive:steep,q_auto:low,f_auto,c_limit/images/growth/home-screen/1681711961404-75dfec.jpeg\",\"width\":56,\"bucketWidth\":56,\"widgetId\":\"unknownWidgetId\",\"height\":56,\"metaData\":{\"route\":\"\",\"routeId\":\"customerRequestJourney\",\"isModal\":false}},{\"dpr\":2,\"type\":\"image\",\"url\":\"https://res.cloudinary.com/urbanclap/image/upl"
+  },
+  {
+    "url": "https://www.urbanclap.com/api/v2/frontend-platform-gateway/monitor/media/log",
+    "method": "POST",
+    "postData": "{\"logs\":[{\"dpr\":2,\"type\":\"image\",\"url\":\"https://res.cloudinary.com/urbanclap/image/upload/t_high_res_template/w_72,dpr_2,fl_progressive:steep,q_auto:low,f_auto,c_limit/images/growth/luminosity/1728894431534-81764c.jpeg\",\"width\":72,\"bucketWidth\":72,\"widgetId\":\"unknownWidgetId\",\"height\":72,\"metaData\":{\"route\":\"\",\"routeId\":\"customerRequestJourney\",\"isModal\":false}},{\"dpr\":2,\"type\":\"image\",\"url\":\"https://res.cloudinary.com/urbanclap/image/upload/t_high_res_template/w_72,dpr_2,fl_progressive:steep,q_auto:low,f_auto,c_limit/images/growth/luminosity/1728894557273-831ed8.jpeg\",\"width\":72,\"bucketWidth\":72,\"widgetId\":\"unknownWidgetId\",\"height\":72,\"metaData\":{\"route\":\"\",\"routeId\":\"customerRequestJourney\",\"isModal\":false}},{\"dpr\":2,\"type\":\"image\",\"url\":\"https://res.cloudinary.com/urbanclap/image/uploa"
+  },
+  {
+    "url": "https://www.urbanclap.com/api/v2/platform-gateway/monitoring/getSampleRateOfFEMetrics",
+    "method": "POST",
+    "postData": "{\"city_key\":null,\"appName\":\"customer-app-react-native\"}"
+  },
+  {
+    "url": "https://www.urbanclap.com/api/v2/growth/customerJourney/initiateSeoJourney",
+    "method": "POST",
+    "postData": "{\"city_key\":null,\"url\":\"https://www.urbancompany.com/JWK\",\"utmContext\":{\"utmCampaign\":null,\"utmContent\":null,\"utmMedium\":null,\"utmSource\":\"direct\",\"utmTerm\":null,\"userLanding\":\"listing\",\"userNew\":0}}"
+  },
+  {
+    "url": "https://www.urbanclap.com/api/v2/frontend-platform-gateway/monitor/media/log",
+    "method": "POST",
+    "postData": "{\"logs\":[{\"dpr\":2,\"type\":\"image\",\"url\":\"https://res.cloudinary.com/urbanclap/image/upload/t_high_res_category/w_108,dpr_2,fl_progressive:steep,q_auto:low,f_auto,c_limit/images/supply/partner-training/1628575858610-5b0ae4.png\",\"width\":108,\"bucketWidth\":108,\"widgetId\":\"ucHeaderLogo\",\"height\":36,\"metaData\":{\"route\":\"\",\"routeId\":\"homescreen\",\"isModal\":false}},{\"dpr\":2,\"type\":\"image\",\"url\":\"https://res.cloudinary.com/urbanclap/image/upload/t_high_res_category/w_56,dpr_2,fl_progressive:steep,q_auto:low,f_auto,c_limit/images/supply/customer-app-supply/1771308635267-27aaf0.jpeg\",\"width\":56,\"bucketWidth\":56,\"widgetId\":\"unknownWidgetId\",\"height\":56,\"metaData\":{\"route\":\"\",\"routeId\":\"homescreen\",\"isModal\":false}},{\"dpr\":2,\"type\":\"image\",\"url\":\"https://res.cloudinary.com/urbanclap/image/upload/t_high_r"
+  },
+  {
+    "url": "https://www.urbanclap.com/api/v2/frontend-platform-gateway/monitor/media/log",
+    "method": "POST",
+    "postData": "{\"logs\":[{\"dpr\":2,\"type\":\"image\",\"url\":\"https://res.cloudinary.com/urbanclap/image/upload/t_high_res_template/w_394,dpr_2,fl_progressive:steep,q_auto:low,f_auto,c_limit/images/growth/home-screen/1711428163831-860972.jpeg\",\"width\":394,\"bucketWidth\":394,\"widgetId\":\"img\",\"height\":222,\"metaData\":{\"route\":\"\",\"routeId\":\"homescreen\",\"isModal\":false}},{\"dpr\":2,\"type\":\"image\",\"url\":\"https://res.cloudinary.com/urbanclap/image/upload/t_high_res_template/w_233,dpr_2,fl_progressive:steep,q_auto:low,f_auto,c_limit/images/growth/luminosity/1653227410328-5bcbe0.png\",\"width\":233,\"bucketWidth\":233,\"widgetId\":\"image\",\"height\":233,\"metaData\":{\"route\":\"\",\"routeId\":\"homescreen\",\"isModal\":false}},{\"dpr\":2,\"type\":\"image\",\"url\":\"https://res.cloudinary.com/urbanclap/image/upload/t_high_res_template/w_233,dpr_2,fl_p"
+  },
+  {
+    "url": "https://www.urbanclap.com/api/v2/frontend-platform-gateway/monitor/media/log",
+    "method": "POST",
+    "postData": "{\"logs\":[{\"dpr\":2,\"type\":\"image\",\"url\":\"https://res.cloudinary.com/urbanclap/image/upload/t_high_res_template/w_1232,dpr_2,fl_progressive:steep,q_auto:low,f_auto,c_limit/images/growth/luminosity/1736922795409-bece35.jpeg\",\"width\":1232,\"bucketWidth\":1232,\"widgetId\":\"spotlight_image\",\"height\":0,\"metaData\":{\"route\":\"\",\"routeId\":\"homescreen\",\"isModal\":false}},{\"dpr\":2,\"type\":\"image\",\"url\":\"https://res.cloudinary.com/urbanclap/image/upload/t_high_res_template/w_1232,dpr_2,fl_progressive:steep,q_auto:low,f_auto,c_limit/images/supply/customer-app-supply/1770917636084-2f1b21.jpeg\",\"width\":1232,\"bucketWidth\":1232,\"widgetId\":\"spotlight_image\",\"height\":0,\"metaData\":{\"route\":\"\",\"routeId\":\"homescreen\",\"isModal\":false}},{\"dpr\":2,\"type\":\"image\",\"url\":\"https://res.cloudinary.com/urbanclap/image/upload/t_h"
+  },
+  {
+    "url": "https://www.urbanclap.com/api/v2/platform-gateway/monitoring/getSampleRateOfFEMetrics",
+    "method": "POST",
+    "postData": "{\"city_key\":null,\"appName\":\"customer-app-react-native\"}"
+  },
+  {
+    "url": "https://www.urbanclap.com/api/v2/marketplace/booking/getHsWidgetReloadStatus",
+    "method": "POST",
+    "postData": "{\"city_key\":null,\"transactionId\":\"\"}"
+  },
+  {
+    "url": "https://www.urbanclap.com/api/v2/growth/customerHomescreen/getDiscoveryScreen",
+    "method": "POST",
+    "postData": "{\"city_key\":null,\"cityKey\":\"city_bangalore_v2\",\"customerId\":\"\",\"seoURL\":\"https://www.urbancompany.com/bangalore\",\"countryKey\":\"IND\",\"locationDetails\":{\"lat\":12.96535990012173,\"long\":77.64026933897144},\"placeId\":\"ChIJ57Ni7BwUrjsRA2Lchct3nYk\",\"addressId\":\"65f685434938760026ac1aa6\",\"address\":\"13/1 Shree Nilaya, Third Floor\",\"homescreenAddress\":{\"ucAddress\":{\"_id\":\"65f685434938760026ac1aa6\",\"name\":\"Home\"},\"placeId\":\"ChIJ57Ni7BwUrjsRA2Lchct3nYk\",\"address\":\"13/1 Shree Nilaya, Third Floor\",\"formattedAddress\":\"13th H Main Rd, HAL 2nd Stage, Doopanahalli, Indiranagar, Bengaluru, Karnataka 560008, India\"},\"discoveryPage\":\"homescreen\",\"visibleBottomTabs\":[]}"
+  },
+  {
+    "url": "https://www.urbanclap.com/api/v2/frontend-platform-gateway/monitor/media/log",
+    "method": "OPTIONS"
+  },
+  {
+    "url": "https://www.urbanclap.com/api/v2/frontend-platform-gateway/monitor/media/log",
+    "method": "OPTIONS"
+  },
+  {
+    "url": "https://www.urbanclap.com/api/v2/frontend-platform-gateway/monitor/media/log",
+    "method": "OPTIONS"
+  },
+  {
+    "url": "https://www.urbanclap.com/api/v2/platform-gateway/monitoring/getSampleRateOfFEMetrics",
+    "method": "OPTIONS"
+  },
+  {
+    "url": "https://www.urbanclap.com/api/v2/marketplace/booking/getHsWidgetReloadStatus",
+    "method": "OPTIONS"
+  },
+  {
+    "url": "https://www.urbanclap.com/api/v2/growth/customerHomescreen/getDiscoveryScreen",
+    "method": "OPTIONS"
+  },
+  {
+    "url": "https://www.urbanclap.com/api/v2/frontend-platform-gateway/monitor/media/log",
+    "method": "POST",
+    "postData": "{\"logs\":[{\"dpr\":2,\"type\":\"image\",\"url\":\"https://res.cloudinary.com/urbanclap/image/upload/t_high_res_template/w_233,dpr_2,fl_progressive:steep,q_auto:low,f_auto,c_limit/images/growth/luminosity/1714126049955-ab66a9.jpeg\",\"width\":233,\"bucketWidth\":233,\"widgetId\":\"image\",\"height\":233,\"metaData\":{\"route\":\"\",\"routeId\":\"homescreen\",\"isModal\":false}},{\"dpr\":2,\"type\":\"image\",\"url\":\"https://res.cloudinary.com/urbanclap/image/upload/t_high_res_template/w_233,dpr_2,fl_progressive:steep,q_auto:low,f_auto,c_limit/images/supply/customer-app-supply/1753182999021-cc89e9.jpeg\",\"width\":233,\"bucketWidth\":233,\"widgetId\":\"image\",\"height\":233,\"metaData\":{\"route\":\"\",\"routeId\":\"homescreen\",\"isModal\":false}},{\"dpr\":2,\"type\":\"image\",\"url\":\"https://res.cloudinary.com/urbanclap/image/upload/t_high_res_template/w_233"
+  },
+  {
+    "url": "https://analytics.tiktok.com/api/v2/pixel",
+    "method": "POST",
+    "postData": "{\"event\":\"LandingPageView\",\"event_id\":\"\",\"message_id\":\"messageId-1771358276602-3149835536502-CMT0RVJC77U72P15M690\",\"is_onsite\":false,\"timestamp\":\"2026-02-17T19:57:56.602Z\",\"context\":{\"ad\":{\"sdk_env\":\"external\",\"jsb_status\":2},\"device\":{\"platform\":\"pc\"},\"user\":{\"anonymous_id\":\"01KHPJWJZDM1MFQP1HKRV89J9N_.tt.1\"},\"pixel\":{\"code\":\"CMT0RVJC77U72P15M690\",\"runtime\":\"1\"},\"page\":{\"url\":\"https://www.urbancompany.com/bangalore\",\"referrer\":\"\",\"load_progress\":\"2\"},\"library\":{\"name\":\"pixel.js\",\"version\":\"2.2.1\"},\"session_id\":\"f3b8366a-0c3a-11f1-969a-02001701eb89::vpp9oQYZ4T35ZFh5Ag_M-CMT0RVJC77U72P15M690\",\"pageview_id\":\"f3b8366a-0c3a-11f1-969a-02001701eb89-6Lm9K.0.0::f3b825eb-0c3a-11f1-969a-02001701eb89-CMT0RVJC77U72P15M690\",\"variation_id\":\"default\",\"csid\":\"1771358276598::H5uy17VcX-UWH4tzxwVk\",\"page_csi"
+  },
+  {
+    "url": "https://analytics.tiktok.com/api/v2/pixel",
+    "method": "POST",
+    "postData": "{\"event\":\"Pageview\",\"event_id\":\"\",\"message_id\":\"messageId-1771358276600-4094675348660-CMT0RVJC77U72P15M690\",\"is_onsite\":false,\"timestamp\":\"2026-02-17T19:57:56.600Z\",\"context\":{\"ad\":{\"sdk_env\":\"external\",\"jsb_status\":2},\"device\":{\"platform\":\"pc\"},\"user\":{\"anonymous_id\":\"01KHPJWJZDM1MFQP1HKRV89J9N_.tt.1\"},\"pixel\":{\"code\":\"CMT0RVJC77U72P15M690\",\"runtime\":\"1\"},\"page\":{\"url\":\"https://www.urbancompany.com/bangalore\",\"referrer\":\"\",\"load_progress\":\"2\"},\"library\":{\"name\":\"pixel.js\",\"version\":\"2.2.1\"},\"session_id\":\"f3b8366a-0c3a-11f1-969a-02001701eb89::vpp9oQYZ4T35ZFh5Ag_M-CMT0RVJC77U72P15M690\",\"pageview_id\":\"f3b8366a-0c3a-11f1-969a-02001701eb89-6Lm9K.0.0::f3b825eb-0c3a-11f1-969a-02001701eb89-CMT0RVJC77U72P15M690\",\"variation_id\":\"default\",\"csid\":\"1771358276598::H5uy17VcX-UWH4tzxwVk\",\"page_csid\":\"177"
+  },
+  {
+    "url": "https://www.urbanclap.com/api/v2/marketplace/booking/getHomescreenRequestStateWidget",
+    "method": "OPTIONS"
+  },
+  {
+    "url": "https://www.urbanclap.com/api/v2/growth/customerJourney/getPersistentCartIconData",
+    "method": "OPTIONS"
+  },
+  {
+    "url": "https://www.urbanclap.com/api/v2/marketplace/booking/getHomescreenRequestStateWidget",
+    "method": "POST",
+    "postData": "{\"city_key\":null,\"cityKey\":\"city_bangalore_v2\"}"
+  },
+  {
+    "url": "https://www.urbanclap.com/api/v2/growth/customerJourney/getPersistentCartIconData",
+    "method": "POST",
+    "postData": "{\"city_key\":null,\"locationDetails\":{\"cityKey\":\"city_bangalore_v2\",\"placeId\":\"ChIJ57Ni7BwUrjsRA2Lchct3nYk\",\"coordinates\":{\"lat\":12.96535990012173,\"long\":77.64026933897144}}}"
+  },
+  {
+    "url": "https://www.urbanclap.com/api/v2/marketplace/booking/getHomescreenRequestStateWidget",
+    "method": "POST",
+    "postData": "{\"city_key\":null,\"cityKey\":\"city_bangalore_v2\"}"
+  },
+  {
+    "url": "https://www.urbanclap.com/api/v2/marketplace/booking/getHomescreenRequestStateWidget",
+    "method": "OPTIONS"
+  },
+  {
+    "url": "https://www.urbanclap.com/api/v2/growth/search/discoverySearch",
+    "method": "POST",
+    "postData": "{\"city_key\":null,\"location\":{\"longitude\":77.64026933897144,\"latitude\":12.96535990012173},\"cityKey\":\"city_bangalore_v2\",\"searchToken\":\"\",\"source\":\"homescreen\",\"sourceMetadata\":{\"pageName\":\"homescreen\"},\"recentSearches\":[]}"
+  },
+  {
+    "url": "https://www.urbanclap.com/api/v2/growth/search/discoverySearch",
+    "method": "OPTIONS"
+  },
+  {
+    "url": "https://analytics.tiktok.com/api/v2/pixel/act",
+    "method": "POST",
+    "postData": "{\"event_id\":\"\",\"message_id\":\"messageId-1771358276844-9019184137283\",\"is_onsite\":false,\"timestamp\":\"2026-02-17T19:57:56.844Z\",\"context\":{\"ad\":{\"sdk_env\":\"external\",\"jsb_status\":2},\"device\":{\"platform\":\"pc\"},\"user\":{\"anonymous_id\":\"01KHPJWJZDM1MFQP1HKRV89J9N_.tt.1\"},\"pixel\":{\"code\":\"CMT0RVJC77U72P15M690\",\"runtime\":\"1\",\"codes\":\"CMT0RVJC77U72P15M690\"},\"page\":{\"url\":\"https://www.urbancompany.com/bangalore\",\"referrer\":\"\",\"load_progress\":\"2\"},\"library\":{\"name\":\"pixel.js\",\"version\":\"2.2.1\"},\"session_id\":\"f3b8366a-0c3a-11f1-969a-02001701eb89::vpp9oQYZ4T35ZFh5Ag_M\",\"pageview_id\":\"f3b8366a-0c3a-11f1-969a-02001701eb89-6Lm9K.0.0::f3b825eb-0c3a-11f1-969a-02001701eb89\",\"variation_id\":\"default\",\"userAgent\":\"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0"
+  },
+  {
+    "url": "https://analytics.tiktok.com/api/v2/pixel",
+    "method": "POST",
+    "postData": "{\"event\":\"EngagedSession\",\"event_id\":\"\",\"message_id\":\"messageId-1771358286664-9935914650641-CMT0RVJC77U72P15M690\",\"is_onsite\":false,\"timestamp\":\"2026-02-17T19:58:06.664Z\",\"context\":{\"ad\":{\"sdk_env\":\"external\",\"jsb_status\":2},\"device\":{\"platform\":\"pc\"},\"user\":{\"anonymous_id\":\"01KHPJWJZDM1MFQP1HKRV89J9N_.tt.1\"},\"pixel\":{\"code\":\"CMT0RVJC77U72P15M690\",\"runtime\":\"1\"},\"page\":{\"url\":\"https://www.urbancompany.com/bangalore\",\"referrer\":\"\",\"load_progress\":\"2\"},\"library\":{\"name\":\"pixel.js\",\"version\":\"2.2.1\"},\"session_id\":\"f3b8366a-0c3a-11f1-969a-02001701eb89::vpp9oQYZ4T35ZFh5Ag_M-CMT0RVJC77U72P15M690\",\"pageview_id\":\"f3b8366a-0c3a-11f1-969a-02001701eb89-6Lm9K.0.0::f3b825eb-0c3a-11f1-969a-02001701eb89-CMT0RVJC77U72P15M690\",\"variation_id\":\"default\",\"csid\":\"1771358276598::H5uy17VcX-UWH4tzxwVk\",\"page_csid"
+  },
+  {
+    "url": "https://analytics.tiktok.com/api/v2/pixel",
+    "method": "POST",
+    "postData": "{\"event\":\"Pageview\",\"event_id\":\"\",\"message_id\":\"messageId-1771358287339-2846915573736-CMT0RVJC77U72P15M690\",\"is_onsite\":false,\"timestamp\":\"2026-02-17T19:58:07.339Z\",\"context\":{\"ad\":{\"sdk_env\":\"external\",\"jsb_status\":2},\"device\":{\"platform\":\"pc\"},\"user\":{\"anonymous_id\":\"01KHPJWJZDM1MFQP1HKRV89J9N_.tt.1\"},\"pixel\":{\"code\":\"CMT0RVJC77U72P15M690\",\"runtime\":\"1\"},\"page\":{\"url\":\"https://www.urbancompany.com/cart?city=city_bangalore_v2&category=insta_maids\",\"referrer\":\"https://www.urbancompany.com/bangalore\",\"load_progress\":\"2\"},\"library\":{\"name\":\"pixel.js\",\"version\":\"2.2.1\"},\"session_id\":\"f3b8366a-0c3a-11f1-969a-02001701eb89::vpp9oQYZ4T35ZFh5Ag_M-CMT0RVJC77U72P15M690\",\"pageview_id\":\"f3b8366a-0c3a-11f1-969a-02001701eb89-6Lm9K.0.1::f3b825eb-0c3a-11f1-969a-02001701eb89-CMT0RVJC77U72P15M690\",\"variatio"
+  },
+  {
+    "url": "https://www.urbanclap.com/api/v2/growth/customerJourney/initiateJourney",
+    "method": "POST",
+    "postData": "{\"city_key\":null,\"userId\":\"\",\"cityKey\":\"city_bangalore_v2\",\"countryKey\":\"IND\",\"dataPoints\":{\"coordinates\":{\"lat\":12.96535990012173,\"lng\":77.64026933897144},\"homescreenAddress\":{\"addressId\":\"65f685434938760026ac1aa6\"},\"placeId\":\"ChIJ57Ni7BwUrjsRA2Lchct3nYk\"},\"dimensions\":{\"cityKey\":\"city_bangalore_v2\",\"coordinates\":{\"lat\":12.96535990012173,\"lng\":77.64026933897144},\"location\":{\"lat\":12.96535990012173,\"long\":77.64026933897144},\"categoryKey\":\"insta_maids\"},\"triggerSource\":{\"details\":{},\"type\":\"category\"},\"userSegment\":\"repeat\",\"userGender\":\"male\",\"firstFoldAnimations\":[\"ucplusheader.listBlock.leftItem.props.lottieProps\"],\"addressBackground\":{\"bgColor\":\"purple-60\",\"secondaryBgColor\":\"white\"},\"primaryFilterVisibility\":true,\"numberOfFirstFoldImages_homescreen\":9,\"deeplinkParams\":{},\"screenUrl\":\"/"
+  },
+  {
+    "url": "https://www.urbanclap.com/api/v2/growth/customerJourney/initiateJourney",
+    "method": "OPTIONS"
+  },
+  {
+    "url": "https://www.urbanclap.com/api/v2/growth/search/discoverySearch",
+    "method": "POST",
+    "postData": "{\"city_key\":null,\"location\":{\"longitude\":77.64026933897144,\"latitude\":12.96535990012173},\"cityKey\":\"city_bangalore_v2\",\"searchToken\":\"\",\"source\":\"cart\",\"splId\":\"6519\",\"categoryKey\":\"insta_maids\",\"recentSearches\":[]}"
+  },
+  {
+    "url": "https://www.urbanclap.com/api/v2/growth/search/discoverySearch",
+    "method": "OPTIONS"
+  },
+  {
+    "url": "https://analytics.tiktok.com/api/v2/pixel/inter",
+    "method": "POST",
+    "postData": "{\"event_id\":\"\",\"message_id\":\"messageId-1771358296664-1169364422886\",\"is_onsite\":false,\"timestamp\":\"2026-02-17T19:58:16.665Z\",\"context\":{\"ad\":{\"sdk_env\":\"external\",\"jsb_status\":2},\"device\":{\"platform\":\"pc\"},\"user\":{\"anonymous_id\":\"01KHPJWJZDM1MFQP1HKRV89J9N_.tt.1\"},\"pixel\":{\"code\":\"CMT0RVJC77U72P15M690\",\"runtime\":\"1\",\"codes\":\"CMT0RVJC77U72P15M690\"},\"page\":{\"url\":\"https://www.urbancompany.com/cart?city=city_bangalore_v2&category=insta_maids\",\"referrer\":\"https://www.urbancompany.com/bangalore\",\"load_progress\":\"2\"},\"library\":{\"name\":\"pixel.js\",\"version\":\"2.2.1\"},\"session_id\":\"f3b8366a-0c3a-11f1-969a-02001701eb89::vpp9oQYZ4T35ZFh5Ag_M\",\"pageview_id\":\"f3b8366a-0c3a-11f1-969a-02001701eb89-6Lm9K.0.1::f3b825eb-0c3a-11f1-969a-02001701eb89\",\"variation_id\":\"default\",\"userAgent\":\"Mozilla/5.0 (Macintosh"
+  },
+  {
+    "url": "https://analytics.tiktok.com/api/v2/pixel/act",
+    "method": "POST",
+    "postData": "{\"event_id\":\"\",\"message_id\":\"messageId-1771358311222-7091529388711\",\"is_onsite\":false,\"timestamp\":\"2026-02-17T19:58:31.222Z\",\"context\":{\"ad\":{\"sdk_env\":\"external\",\"jsb_status\":2},\"device\":{\"platform\":\"pc\"},\"user\":{\"anonymous_id\":\"01KHPJWJZDM1MFQP1HKRV89J9N_.tt.1\"},\"pixel\":{\"code\":\"CMT0RVJC77U72P15M690\",\"runtime\":\"1\",\"codes\":\"CMT0RVJC77U72P15M690\"},\"page\":{\"url\":\"https://www.urbancompany.com/cart?city=city_bangalore_v2&category=insta_maids\",\"referrer\":\"https://www.urbancompany.com/bangalore\",\"load_progress\":\"2\"},\"library\":{\"name\":\"pixel.js\",\"version\":\"2.2.1\"},\"session_id\":\"f3b8366a-0c3a-11f1-969a-02001701eb89::vpp9oQYZ4T35ZFh5Ag_M\",\"pageview_id\":\"f3b8366a-0c3a-11f1-969a-02001701eb89-6Lm9K.0.1::f3b825eb-0c3a-11f1-969a-02001701eb89\",\"variation_id\":\"default\",\"userAgent\":\"Mozilla/5.0 (Macintosh"
+  },
+  {
+    "url": "https://analytics.tiktok.com/api/v2/pixel",
+    "method": "POST",
+    "postData": "{\"event\":\"Pageview\",\"event_id\":\"\",\"message_id\":\"messageId-1771358312710-2704465033795-CMT0RVJC77U72P15M690\",\"is_onsite\":false,\"timestamp\":\"2026-02-17T19:58:32.710Z\",\"context\":{\"ad\":{\"sdk_env\":\"external\",\"jsb_status\":2},\"device\":{\"platform\":\"pc\"},\"user\":{\"anonymous_id\":\"01KHPJWJZDM1MFQP1HKRV89J9N_.tt.1\"},\"pixel\":{\"code\":\"CMT0RVJC77U72P15M690\",\"runtime\":\"1\"},\"page\":{\"url\":\"https://www.urbancompany.com/cart?city=city_bangalore_v2&category=insta_maids&screen=tam_tamctj\",\"referrer\":\"https://www.urbancompany.com/cart?city=city_bangalore_v2&category=insta_maids\",\"load_progress\":\"2\"},\"library\":{\"name\":\"pixel.js\",\"version\":\"2.2.1\"},\"session_id\":\"f3b8366a-0c3a-11f1-969a-02001701eb89::vpp9oQYZ4T35ZFh5Ag_M-CMT0RVJC77U72P15M690\",\"pageview_id\":\"f3b8366a-0c3a-11f1-969a-02001701eb89-6Lm9K.0.2::f3b825eb-0c"
+  },
+  {
+    "url": "https://www.urbanclap.com/api/v2/growth/qna/getPackageViewDetailsScreen",
+    "method": "POST",
+    "postData": "{\"city_key\":null,\"userId\":\"\",\"cityKey\":\"city_bangalore_v2\",\"countryKey\":\"IND\",\"packageId\":64420,\"variantId\":40615,\"isAutomatedViewDetailsEnabled\":false,\"metaData\":{\"isPlanAttachedWithPackage\":false,\"isDefaultPkgBundlePitchEnabled\":false},\"categoryKey\":\"insta_maids\",\"location\":{\"lat\":12.96535990012173,\"lng\":77.64026933897144},\"placeId\":\"ChIJ57Ni7BwUrjsRA2Lchct3nYk\",\"draftOrderId\":\"6994240ff29d5b0027e0e1dc\",\"recommendedPackage\":null}"
+  },
+  {
+    "url": "https://www.urbanclap.com/api/v2/growth/qna/getPackageViewDetailsScreen",
+    "method": "OPTIONS"
+  },
+  {
+    "url": "https://www.urbanclap.com/api/v2/growth/customerJourney/getRatingsAndReviews",
+    "method": "POST",
+    "postData": "{\"city_key\":null,\"category\":\"insta_maids\",\"country\":\"IND\",\"variants\":[40615,40616,40617],\"location\":{\"lat\":12.96535990012173,\"lng\":77.64026933897144},\"eventSourceScreen\":\"view_details\",\"eventSourceData\":{\"packageId\":64420,\"city\":\"city_bangalore_v2\",\"category\":\"insta_maids\"}}"
+  },
+  {
+    "url": "https://www.urbanclap.com/api/v2/growth/customerJourney/getRatingsAndReviews",
+    "method": "OPTIONS"
+  },
+  {
+    "url": "https://analytics.tiktok.com/api/v2/pixel/inter",
+    "method": "POST",
+    "postData": "{\"event_id\":\"\",\"message_id\":\"messageId-1771358316757-8871022532765\",\"is_onsite\":false,\"timestamp\":\"2026-02-17T19:58:36.757Z\",\"context\":{\"ad\":{\"sdk_env\":\"external\",\"jsb_status\":2},\"device\":{\"platform\":\"pc\"},\"user\":{\"anonymous_id\":\"01KHPJWJZDM1MFQP1HKRV89J9N_.tt.1\"},\"pixel\":{\"code\":\"CMT0RVJC77U72P15M690\",\"runtime\":\"1\",\"codes\":\"CMT0RVJC77U72P15M690\"},\"page\":{\"url\":\"https://www.urbancompany.com/cart?city=city_bangalore_v2&category=insta_maids&screen=tam_tamctj\",\"referrer\":\"https://www.urbancompany.com/cart?city=city_bangalore_v2&category=insta_maids\",\"load_progress\":\"2\"},\"library\":{\"name\":\"pixel.js\",\"version\":\"2.2.1\"},\"session_id\":\"f3b8366a-0c3a-11f1-969a-02001701eb89::vpp9oQYZ4T35ZFh5Ag_M\",\"pageview_id\":\"f3b8366a-0c3a-11f1-969a-02001701eb89-6Lm9K.0.2::f3b825eb-0c3a-11f1-969a-02001701eb89\",\"va"
+  },
+  {
+    "url": "https://analytics.tiktok.com/api/v2/pixel/act",
+    "method": "POST",
+    "postData": "{\"event_id\":\"\",\"message_id\":\"messageId-1771358318542-8749062808128\",\"is_onsite\":false,\"timestamp\":\"2026-02-17T19:58:38.542Z\",\"context\":{\"ad\":{\"sdk_env\":\"external\",\"jsb_status\":2},\"device\":{\"platform\":\"pc\"},\"user\":{\"anonymous_id\":\"01KHPJWJZDM1MFQP1HKRV89J9N_.tt.1\"},\"pixel\":{\"code\":\"CMT0RVJC77U72P15M690\",\"runtime\":\"1\",\"codes\":\"CMT0RVJC77U72P15M690\"},\"page\":{\"url\":\"https://www.urbancompany.com/cart?city=city_bangalore_v2&category=insta_maids&screen=tam_tamctj\",\"referrer\":\"https://www.urbancompany.com/cart?city=city_bangalore_v2&category=insta_maids\",\"load_progress\":\"2\"},\"library\":{\"name\":\"pixel.js\",\"version\":\"2.2.1\"},\"session_id\":\"f3b8366a-0c3a-11f1-969a-02001701eb89::vpp9oQYZ4T35ZFh5Ag_M\",\"pageview_id\":\"f3b8366a-0c3a-11f1-969a-02001701eb89-6Lm9K.0.2::f3b825eb-0c3a-11f1-969a-02001701eb89\",\"va"
+  },
+  {
+    "url": "https://analytics.tiktok.com/api/v2/pixel",
+    "method": "POST",
+    "postData": "{\"event\":\"Pageview\",\"event_id\":\"\",\"message_id\":\"messageId-1771358319534-2579556870997-CMT0RVJC77U72P15M690\",\"is_onsite\":false,\"timestamp\":\"2026-02-17T19:58:39.534Z\",\"context\":{\"ad\":{\"sdk_env\":\"external\",\"jsb_status\":2},\"device\":{\"platform\":\"pc\"},\"user\":{\"anonymous_id\":\"01KHPJWJZDM1MFQP1HKRV89J9N_.tt.1\"},\"pixel\":{\"code\":\"CMT0RVJC77U72P15M690\",\"runtime\":\"1\"},\"page\":{\"url\":\"https://www.urbancompany.com/cart?city=city_bangalore_v2&category=insta_maids\",\"referrer\":\"https://www.urbancompany.com/cart?city=city_bangalore_v2&category=insta_maids&screen=tam_tamctj\",\"load_progress\":\"2\"},\"library\":{\"name\":\"pixel.js\",\"version\":\"2.2.1\"},\"session_id\":\"f3b8366a-0c3a-11f1-969a-02001701eb89::vpp9oQYZ4T35ZFh5Ag_M-CMT0RVJC77U72P15M690\",\"pageview_id\":\"f3b8366a-0c3a-11f1-969a-02001701eb89-6Lm9K.0.3::f3b825eb-0c"
+  },
+  {
+    "url": "https://www.urbanclap.com/api/v2/growth/customerJourney/getNextGroup",
+    "method": "POST",
+    "postData": "{\"city_key\":null,\"draftOrderId\":\"6994240ff29d5b0027e0e1dc\",\"currentGroupId\":\"698c39828a325300256f4fd8\",\"subscription\":{\"planId\":null},\"recommendedPackagesFlow\":{\"isFacialRecommendationsEnabled\":false},\"source\":\"customerApplications\",\"useCase\":\"fluidDesktop\",\"isFjEnabled\":true,\"navigationStack\":[\"categoryPage\"],\"cityKey\":\"city_bangalore_v2\"}"
+  },
+  {
+    "url": "https://www.urbanclap.com/api/v2/growth/customerJourney/getNextGroup",
+    "method": "OPTIONS"
+  },
+  {
+    "url": "https://analytics.tiktok.com/api/v2/pixel",
+    "method": "POST",
+    "postData": "{\"event\":\"Pageview\",\"event_id\":\"\",\"message_id\":\"messageId-1771358324432-1359687038328-CMT0RVJC77U72P15M690\",\"is_onsite\":false,\"timestamp\":\"2026-02-17T19:58:44.432Z\",\"context\":{\"ad\":{\"sdk_env\":\"external\",\"jsb_status\":2},\"device\":{\"platform\":\"pc\"},\"user\":{\"anonymous_id\":\"01KHPJWJZDM1MFQP1HKRV89J9N_.tt.1\"},\"pixel\":{\"code\":\"CMT0RVJC77U72P15M690\",\"runtime\":\"1\"},\"page\":{\"url\":\"https://www.urbancompany.com/journey/checkout?city=city_bangalore_v2&category=insta_maids&draftOrderId=6994240ff29d5b0027e0e1dc\",\"referrer\":\"https://www.urbancompany.com/cart?city=city_bangalore_v2&category=insta_maids\",\"load_progress\":\"2\"},\"library\":{\"name\":\"pixel.js\",\"version\":\"2.2.1\"},\"session_id\":\"f3b8366a-0c3a-11f1-969a-02001701eb89::vpp9oQYZ4T35ZFh5Ag_M-CMT0RVJC77U72P15M690\",\"pageview_id\":\"f3b8366a-0c3a-11f1-969a-020"
+  },
+  {
+    "url": "https://www.urbanclap.com/api/v2/growth/customerJourney/loadGroup",
+    "method": "OPTIONS"
+  },
+  {
+    "url": "https://www.urbanclap.com/api/v2/growth/customerJourney/loadGroup",
+    "method": "POST",
+    "postData": "{\"city_key\":null,\"draftOrderId\":\"6994240ff29d5b0027e0e1dc\",\"currentGroupId\":\"698c39828a325300256f4fdc\",\"subscription\":{\"planId\":null},\"source\":\"customerApplications\",\"useCase\":\"fluidDesktop\",\"navigationStack\":[\"categoryPage\",\"checkoutPage\"],\"cityKey\":\"city_bangalore_v2\"}"
+  },
+  {
+    "url": "https://analytics.tiktok.com/api/v2/pixel/inter",
+    "method": "POST",
+    "postData": "{\"event_id\":\"\",\"message_id\":\"messageId-1771358326801-9489646330822\",\"is_onsite\":false,\"timestamp\":\"2026-02-17T19:58:46.801Z\",\"context\":{\"ad\":{\"sdk_env\":\"external\",\"jsb_status\":2},\"device\":{\"platform\":\"pc\"},\"user\":{\"anonymous_id\":\"01KHPJWJZDM1MFQP1HKRV89J9N_.tt.1\"},\"pixel\":{\"code\":\"CMT0RVJC77U72P15M690\",\"runtime\":\"1\",\"codes\":\"CMT0RVJC77U72P15M690\"},\"page\":{\"url\":\"https://www.urbancompany.com/journey/checkout?city=city_bangalore_v2&category=insta_maids&draftOrderId=6994240ff29d5b0027e0e1dc\",\"referrer\":\"https://www.urbancompany.com/cart?city=city_bangalore_v2&category=insta_maids\",\"load_progress\":\"2\"},\"library\":{\"name\":\"pixel.js\",\"version\":\"2.2.1\"},\"session_id\":\"f3b8366a-0c3a-11f1-969a-02001701eb89::vpp9oQYZ4T35ZFh5Ag_M\",\"pageview_id\":\"f3b8366a-0c3a-11f1-969a-02001701eb89-6Lm9K.0.4::f3b825eb-"
+  },
+  {
+    "url": "https://analytics.tiktok.com/api/v2/pixel/act",
+    "method": "POST",
+    "postData": "{\"event_id\":\"\",\"message_id\":\"messageId-1771358343297-8454236187641\",\"is_onsite\":false,\"timestamp\":\"2026-02-17T19:59:03.297Z\",\"context\":{\"ad\":{\"sdk_env\":\"external\",\"jsb_status\":2},\"device\":{\"platform\":\"pc\"},\"user\":{\"anonymous_id\":\"01KHPJWJZDM1MFQP1HKRV89J9N_.tt.1\"},\"pixel\":{\"code\":\"CMT0RVJC77U72P15M690\",\"runtime\":\"1\",\"codes\":\"CMT0RVJC77U72P15M690\"},\"page\":{\"url\":\"https://www.urbancompany.com/journey/checkout?city=city_bangalore_v2&category=insta_maids&draftOrderId=6994240ff29d5b0027e0e1dc\",\"referrer\":\"https://www.urbancompany.com/cart?city=city_bangalore_v2&category=insta_maids\",\"load_progress\":\"2\"},\"library\":{\"name\":\"pixel.js\",\"version\":\"2.2.1\"},\"session_id\":\"f3b8366a-0c3a-11f1-969a-02001701eb89::vpp9oQYZ4T35ZFh5Ag_M\",\"pageview_id\":\"f3b8366a-0c3a-11f1-969a-02001701eb89-6Lm9K.0.4::f3b825eb-"
+  },
+  {
+    "url": "https://analytics.tiktok.com/api/v2/pixel",
+    "method": "POST",
+    "postData": "{\"event\":\"Pageview\",\"event_id\":\"\",\"message_id\":\"messageId-1771358343792-3520438080663-CMT0RVJC77U72P15M690\",\"is_onsite\":false,\"timestamp\":\"2026-02-17T19:59:03.792Z\",\"context\":{\"ad\":{\"sdk_env\":\"external\",\"jsb_status\":2},\"device\":{\"platform\":\"pc\"},\"user\":{\"anonymous_id\":\"01KHPJWJZDM1MFQP1HKRV89J9N_.tt.1\"},\"pixel\":{\"code\":\"CMT0RVJC77U72P15M690\",\"runtime\":\"1\"},\"page\":{\"url\":\"https://www.urbancompany.com/journey/checkout?city=city_bangalore_v2&category=insta_maids&draftOrderId=6994240ff29d5b0027e0e1dc&screen=tam_tamcuf\",\"referrer\":\"https://www.urbancompany.com/journey/checkout?city=city_bangalore_v2&category=insta_maids&draftOrderId=6994240ff29d5b0027e0e1dc\",\"load_progress\":\"2\"},\"library\":{\"name\":\"pixel.js\",\"version\":\"2.2.1\"},\"session_id\":\"f3b8366a-0c3a-11f1-969a-02001701eb89::vpp9oQYZ4T35ZFh5A"
+  },
+  {
+    "url": "https://www.urbanclap.com/api/v2/marketplace/capacityOrionPL/customerFacing/getCheckoutJourneySlotPage",
+    "method": "POST",
+    "postData": "{\"city_key\":null,\"city\":\"city_bangalore_v2\",\"customerCategoryKey\":\"insta_maids\",\"groupId\":\"698c39828a325300256f4fdc\",\"draftOrderId\":\"6994240ff29d5b0027e0e1dc\",\"action\":\"createNewRequest\",\"lineItems\":{\"created\":{\"commonData\":{\"initialPostSellingPreferences\":{\"deliveryPreferences\":{\"dnd\":\"enabled\"},\"location\":{\"address\":{\"addressCustomerName\":\"Ashar Rai Mujeeb\",\"where\":\"13/1 Shree Nilaya, Third Floor, 13th H Main Rd, HAL 2nd Stage, Doopanahalli, Indiranagar, Bengaluru, Karnataka 560008, India\",\"google_location\":{\"place_id\":\"ChIJ57Ni7BwUrjsRA2Lchct3nYk\",\"description\":\"13th H Main Rd, HAL 2nd Stage, Doopanahalli, Indiranagar, Bengaluru, Karnataka 560008, India\",\"landmark\":\"\",\"accuracy\":0,\"isAutoDetected\":false,\"landmarkType\":\"\",\"pinCode\":\"560008\",\"addressId\":\"65f685434938760026ac1aa6\",\"locatio"
+  },
+  {
+    "url": "https://www.urbanclap.com/api/v2/marketplace/capacityOrionPL/customerFacing/getCheckoutJourneySlotPage",
+    "method": "OPTIONS"
+  },
+  {
+    "url": "https://www.urbanclap.com/api/v2/marketplace/capacityOrionPL/logSlotPageOpenedDetails",
+    "method": "OPTIONS"
+  },
+  {
+    "url": "https://www.urbanclap.com/api/v2/marketplace/capacityOrionPL/logSlotPageOpenedDetails",
+    "method": "POST",
+    "postData": "{\"city_key\":null,\"applicableTransactionIds\":[\"87d47875-ba2d-4c7f-afb3-431eacf36bbd\",\"108892e6-e762-47e1-9df7-3a1423bd0e73\",\"340bb605-e369-4863-a7d1-58c4a087d058\"],\"pageSessionId\":\"9cf7dcf2caf6c766-BOM\"}"
+  },
+  {
+    "url": "https://analytics.tiktok.com/api/v2/pixel/inter",
+    "method": "POST",
+    "postData": "{\"event_id\":\"\",\"message_id\":\"messageId-1771358346699-5908167608711\",\"is_onsite\":false,\"timestamp\":\"2026-02-17T19:59:06.699Z\",\"context\":{\"ad\":{\"sdk_env\":\"external\",\"jsb_status\":2},\"device\":{\"platform\":\"pc\"},\"user\":{\"anonymous_id\":\"01KHPJWJZDM1MFQP1HKRV89J9N_.tt.1\"},\"pixel\":{\"code\":\"CMT0RVJC77U72P15M690\",\"runtime\":\"1\",\"codes\":\"CMT0RVJC77U72P15M690\"},\"page\":{\"url\":\"https://www.urbancompany.com/journey/checkout?city=city_bangalore_v2&category=insta_maids&draftOrderId=6994240ff29d5b0027e0e1dc&screen=tam_tamcuf\",\"referrer\":\"https://www.urbancompany.com/journey/checkout?city=city_bangalore_v2&category=insta_maids&draftOrderId=6994240ff29d5b0027e0e1dc\",\"load_progress\":\"2\"},\"library\":{\"name\":\"pixel.js\",\"version\":\"2.2.1\"},\"session_id\":\"f3b8366a-0c3a-11f1-969a-02001701eb89::vpp9oQYZ4T35ZFh5Ag_M\",\"pag"
+  },
+  {
+    "url": "https://analytics.tiktok.com/api/v2/pixel/act",
+    "method": "POST",
+    "postData": "{\"event_id\":\"\",\"message_id\":\"messageId-1771358355124-3755668512061\",\"is_onsite\":false,\"timestamp\":\"2026-02-17T19:59:15.124Z\",\"context\":{\"ad\":{\"sdk_env\":\"external\",\"jsb_status\":2},\"device\":{\"platform\":\"pc\"},\"user\":{\"anonymous_id\":\"01KHPJWJZDM1MFQP1HKRV89J9N_.tt.1\"},\"pixel\":{\"code\":\"CMT0RVJC77U72P15M690\",\"runtime\":\"1\",\"codes\":\"CMT0RVJC77U72P15M690\"},\"page\":{\"url\":\"https://www.urbancompany.com/journey/checkout?city=city_bangalore_v2&category=insta_maids&draftOrderId=6994240ff29d5b0027e0e1dc&screen=tam_tamcuf\",\"referrer\":\"https://www.urbancompany.com/journey/checkout?city=city_bangalore_v2&category=insta_maids&draftOrderId=6994240ff29d5b0027e0e1dc\",\"load_progress\":\"2\"},\"library\":{\"name\":\"pixel.js\",\"version\":\"2.2.1\"},\"session_id\":\"f3b8366a-0c3a-11f1-969a-02001701eb89::vpp9oQYZ4T35ZFh5Ag_M\",\"pag"
+  },
+  {
+    "url": "https://www.urbanclap.com/api/v2/marketplace/capacityOrionPL/customerFacing/getCheckoutJourneySlotPage",
+    "method": "OPTIONS"
+  },
+  {
+    "url": "https://www.urbanclap.com/api/v2/marketplace/capacityOrionPL/customerFacing/getCheckoutJourneySlotPage",
+    "method": "POST",
+    "postData": "{\"city_key\":null,\"city\":\"city_bangalore_v2\",\"customerCategoryKey\":\"insta_maids\",\"groupId\":\"698c39828a325300256f4fdc\",\"draftOrderId\":\"6994240ff29d5b0027e0e1dc\",\"action\":\"createNewRequest\",\"lineItems\":{\"created\":{\"commonData\":{\"initialPostSellingPreferences\":{\"deliveryPreferences\":{\"dnd\":\"enabled\"},\"location\":{\"address\":{\"addressCustomerName\":\"Ashar Rai Mujeeb\",\"where\":\"13/1 Shree Nilaya, Third Floor, 13th H Main Rd, HAL 2nd Stage, Doopanahalli, Indiranagar, Bengaluru, Karnataka 560008, India\",\"google_location\":{\"place_id\":\"ChIJ57Ni7BwUrjsRA2Lchct3nYk\",\"description\":\"13th H Main Rd, HAL 2nd Stage, Doopanahalli, Indiranagar, Bengaluru, Karnataka 560008, India\",\"landmark\":\"\",\"accuracy\":0,\"isAutoDetected\":false,\"landmarkType\":\"\",\"pinCode\":\"560008\",\"addressId\":\"65f685434938760026ac1aa6\",\"locatio"
+  },
+  {
+    "url": "https://www.urbanclap.com/api/v2/marketplace/capacityOrionPL/logSlotPageOpenedDetails",
+    "method": "OPTIONS"
+  },
+  {
+    "url": "https://www.urbanclap.com/api/v2/marketplace/capacityOrionPL/logSlotPageOpenedDetails",
+    "method": "POST",
+    "postData": "{\"city_key\":null,\"applicableTransactionIds\":[\"785942ed-0d50-409d-bbab-61d1727b9556\",\"9450d182-37df-4028-9136-3ac11ee9bfd9\",\"71860b10-01d7-4882-8659-604b1f9c0e93\"],\"pageSessionId\":\"9cf7dd3a4d50c766-BOM\"}"
+  },
+  {
+    "url": "https://analytics.tiktok.com/api/v2/pixel/inter",
+    "method": "POST",
+    "postData": "{\"event_id\":\"\",\"message_id\":\"messageId-1771358356604-8695266367704\",\"is_onsite\":false,\"timestamp\":\"2026-02-17T19:59:16.604Z\",\"context\":{\"ad\":{\"sdk_env\":\"external\",\"jsb_status\":2},\"device\":{\"platform\":\"pc\"},\"user\":{\"anonymous_id\":\"01KHPJWJZDM1MFQP1HKRV89J9N_.tt.1\"},\"pixel\":{\"code\":\"CMT0RVJC77U72P15M690\",\"runtime\":\"1\",\"codes\":\"CMT0RVJC77U72P15M690\"},\"page\":{\"url\":\"https://www.urbancompany.com/journey/checkout?city=city_bangalore_v2&category=insta_maids&draftOrderId=6994240ff29d5b0027e0e1dc&screen=tam_tamcuf\",\"referrer\":\"https://www.urbancompany.com/journey/checkout?city=city_bangalore_v2&category=insta_maids&draftOrderId=6994240ff29d5b0027e0e1dc\",\"load_progress\":\"2\"},\"library\":{\"name\":\"pixel.js\",\"version\":\"2.2.1\"},\"session_id\":\"f3b8366a-0c3a-11f1-969a-02001701eb89::vpp9oQYZ4T35ZFh5Ag_M\",\"pag"
+  },
+  {
+    "url": "https://analytics.tiktok.com/api/v2/pixel/inter",
+    "method": "POST",
+    "postData": "{\"event_id\":\"\",\"message_id\":\"messageId-1771358366625-1016943614836\",\"is_onsite\":false,\"timestamp\":\"2026-02-17T19:59:26.627Z\",\"context\":{\"ad\":{\"sdk_env\":\"external\",\"jsb_status\":2},\"device\":{\"platform\":\"pc\"},\"user\":{\"anonymous_id\":\"01KHPJWJZDM1MFQP1HKRV89J9N_.tt.1\"},\"pixel\":{\"code\":\"CMT0RVJC77U72P15M690\",\"runtime\":\"1\",\"codes\":\"CMT0RVJC77U72P15M690\"},\"page\":{\"url\":\"https://www.urbancompany.com/journey/checkout?city=city_bangalore_v2&category=insta_maids&draftOrderId=6994240ff29d5b0027e0e1dc&screen=tam_tamcuf\",\"referrer\":\"https://www.urbancompany.com/journey/checkout?city=city_bangalore_v2&category=insta_maids&draftOrderId=6994240ff29d5b0027e0e1dc\",\"load_progress\":\"2\"},\"library\":{\"name\":\"pixel.js\",\"version\":\"2.2.1\"},\"session_id\":\"f3b8366a-0c3a-11f1-969a-02001701eb89::vpp9oQYZ4T35ZFh5Ag_M\",\"pag"
+  },
+  {
+    "url": "https://analytics.tiktok.com/api/v2/pixel/act",
+    "method": "POST",
+    "postData": "{\"event_id\":\"\",\"message_id\":\"messageId-1771358384254-7664317496731\",\"is_onsite\":false,\"timestamp\":\"2026-02-17T19:59:44.254Z\",\"context\":{\"ad\":{\"sdk_env\":\"external\",\"jsb_status\":2},\"device\":{\"platform\":\"pc\"},\"user\":{\"anonymous_id\":\"01KHPJWJZDM1MFQP1HKRV89J9N_.tt.1\"},\"pixel\":{\"code\":\"CMT0RVJC77U72P15M690\",\"runtime\":\"1\",\"codes\":\"CMT0RVJC77U72P15M690\"},\"page\":{\"url\":\"https://www.urbancompany.com/journey/checkout?city=city_bangalore_v2&category=insta_maids&draftOrderId=6994240ff29d5b0027e0e1dc&screen=tam_tamcuf\",\"referrer\":\"https://www.urbancompany.com/journey/checkout?city=city_bangalore_v2&category=insta_maids&draftOrderId=6994240ff29d5b0027e0e1dc\",\"load_progress\":\"2\"},\"library\":{\"name\":\"pixel.js\",\"version\":\"2.2.1\"},\"session_id\":\"f3b8366a-0c3a-11f1-969a-02001701eb89::vpp9oQYZ4T35ZFh5Ag_M\",\"pag"
+  },
+  {
+    "url": "https://www.urbanclap.com/api/v2/growth/customerJourney/updateSlot",
+    "method": "POST",
+    "postData": "{\"city_key\":null,\"draftOrderId\":\"6994240ff29d5b0027e0e1dc\",\"groupId\":\"698c39828a325300256f4fdc\",\"categoryWiseBookingDetails\":[{\"slotDetails\":{\"bookingStartTime\":\"2026-02-19T02:30:00.000Z\",\"bookingEndTime\":\"2026-02-19T02:30:00.000Z\",\"bookingTimeStrategy\":\"fixed\",\"hubId\":\"6913529376f3e40026038954\",\"preferredProvider\":{\"id\":\"uc_assist\",\"name\":\"Urban Company Auto-Assign\",\"profilePhoto\":{\"s3_path\":\"/images/marketplace/customer-app-marketplace/1632473980683-9ea0c5.png\",\"base_url\":\"https://res.cloudinary.com/urbanclap/image/upload\",\"low_res\":\"/t_low_res_category\",\"medium_res\":\"/t_medium_res_category\",\"high_res\":\"/t_high_res_category\"}},\"filterStrategy\":\"general\"},\"categoryKey\":\"insta_maids\"}]}"
+  },
+  {
+    "url": "https://analytics.tiktok.com/api/v2/pixel",
+    "method": "POST",
+    "postData": "{\"event\":\"Pageview\",\"event_id\":\"\",\"message_id\":\"messageId-1771358385745-5005758332915-CMT0RVJC77U72P15M690\",\"is_onsite\":false,\"timestamp\":\"2026-02-17T19:59:45.745Z\",\"context\":{\"ad\":{\"sdk_env\":\"external\",\"jsb_status\":2},\"device\":{\"platform\":\"pc\"},\"user\":{\"anonymous_id\":\"01KHPJWJZDM1MFQP1HKRV89J9N_.tt.1\"},\"pixel\":{\"code\":\"CMT0RVJC77U72P15M690\",\"runtime\":\"1\"},\"page\":{\"url\":\"https://www.urbancompany.com/journey/checkout?city=city_bangalore_v2&category=insta_maids&draftOrderId=6994240ff29d5b0027e0e1dc\",\"referrer\":\"https://www.urbancompany.com/journey/checkout?city=city_bangalore_v2&category=insta_maids&draftOrderId=6994240ff29d5b0027e0e1dc&screen=tam_tamcuf\",\"load_progress\":\"2\"},\"library\":{\"name\":\"pixel.js\",\"version\":\"2.2.1\"},\"session_id\":\"f3b8366a-0c3a-11f1-969a-02001701eb89::vpp9oQYZ4T35ZFh5A"
+  },
+  {
+    "url": "https://www.urbanclap.com/api/v2/growth/customerJourney/updateSlot",
+    "method": "OPTIONS"
+  },
+  {
+    "url": "https://analytics.tiktok.com/api/v2/pixel/inter",
+    "method": "POST",
+    "postData": "{\"event_id\":\"\",\"message_id\":\"messageId-1771358386600-2543799012508\",\"is_onsite\":false,\"timestamp\":\"2026-02-17T19:59:46.600Z\",\"context\":{\"ad\":{\"sdk_env\":\"external\",\"jsb_status\":2},\"device\":{\"platform\":\"pc\"},\"user\":{\"anonymous_id\":\"01KHPJWJZDM1MFQP1HKRV89J9N_.tt.1\"},\"pixel\":{\"code\":\"CMT0RVJC77U72P15M690\",\"runtime\":\"1\",\"codes\":\"CMT0RVJC77U72P15M690\"},\"page\":{\"url\":\"https://www.urbancompany.com/journey/checkout?city=city_bangalore_v2&category=insta_maids&draftOrderId=6994240ff29d5b0027e0e1dc\",\"referrer\":\"https://www.urbancompany.com/journey/checkout?city=city_bangalore_v2&category=insta_maids&draftOrderId=6994240ff29d5b0027e0e1dc&screen=tam_tamcuf\",\"load_progress\":\"2\"},\"library\":{\"name\":\"pixel.js\",\"version\":\"2.2.1\"},\"session_id\":\"f3b8366a-0c3a-11f1-969a-02001701eb89::vpp9oQYZ4T35ZFh5Ag_M\",\"pag"
+  },
+  {
+    "url": "https://analytics.tiktok.com/api/v2/pixel/inter",
+    "method": "POST",
+    "postData": "{\"event_id\":\"\",\"message_id\":\"messageId-1771358436880-8153250922909\",\"is_onsite\":false,\"timestamp\":\"2026-02-17T20:00:36.880Z\",\"context\":{\"ad\":{\"sdk_env\":\"external\",\"jsb_status\":2},\"device\":{\"platform\":\"pc\"},\"user\":{\"anonymous_id\":\"01KHPJWJZDM1MFQP1HKRV89J9N_.tt.1\"},\"pixel\":{\"code\":\"CMT0RVJC77U72P15M690\",\"runtime\":\"1\",\"codes\":\"CMT0RVJC77U72P15M690\"},\"page\":{\"url\":\"https://www.urbancompany.com/journey/checkout?city=city_bangalore_v2&category=insta_maids&draftOrderId=6994240ff29d5b0027e0e1dc\",\"referrer\":\"https://www.urbancompany.com/journey/checkout?city=city_bangalore_v2&category=insta_maids&draftOrderId=6994240ff29d5b0027e0e1dc&screen=tam_tamcuf\",\"load_progress\":\"2\"},\"library\":{\"name\":\"pixel.js\",\"version\":\"2.2.1\"},\"session_id\":\"f3b8366a-0c3a-11f1-969a-02001701eb89::vpp9oQYZ4T35ZFh5Ag_M\",\"pag"
+  },
+  {
+    "url": "https://analytics.tiktok.com/api/v2/pixel/act",
+    "method": "POST",
+    "postData": "{\"event_id\":\"\",\"message_id\":\"messageId-1771358439230-2702931295787\",\"is_onsite\":false,\"timestamp\":\"2026-02-17T20:00:39.230Z\",\"context\":{\"ad\":{\"sdk_env\":\"external\",\"jsb_status\":2},\"device\":{\"platform\":\"pc\"},\"user\":{\"anonymous_id\":\"01KHPJWJZDM1MFQP1HKRV89J9N_.tt.1\"},\"pixel\":{\"code\":\"CMT0RVJC77U72P15M690\",\"runtime\":\"1\",\"codes\":\"CMT0RVJC77U72P15M690\"},\"page\":{\"url\":\"https://www.urbancompany.com/journey/checkout?city=city_bangalore_v2&category=insta_maids&draftOrderId=6994240ff29d5b0027e0e1dc\",\"referrer\":\"https://www.urbancompany.com/journey/checkout?city=city_bangalore_v2&category=insta_maids&draftOrderId=6994240ff29d5b0027e0e1dc&screen=tam_tamcuf\",\"load_progress\":\"2\"},\"library\":{\"name\":\"pixel.js\",\"version\":\"2.2.1\"},\"session_id\":\"f3b8366a-0c3a-11f1-969a-02001701eb89::vpp9oQYZ4T35ZFh5Ag_M\",\"pag"
+  },
+  {
+    "url": "https://www.urbanclap.com/api/v2/marketplace/capacityOrionPL/customerFacing/isSlotAvailableAtCheckout",
+    "method": "POST",
+    "postData": "{\"city_key\":null,\"city\":\"city_bangalore_v2\",\"customerCategoryKey\":\"insta_maids\",\"draftOrderId\":\"6994240ff29d5b0027e0e1dc\",\"groupId\":\"698c39828a325300256f4fdc\",\"screenSource\":\"checkout\",\"isSlotValidationRequired\":false}"
+  },
+  {
+    "url": "https://www.urbanclap.com/api/v2/marketplace/capacityOrionPL/customerFacing/isSlotAvailableAtCheckout",
+    "method": "OPTIONS"
+  },
+  {
+    "url": "https://analytics.tiktok.com/api/v2/pixel",
+    "method": "POST",
+    "postData": "{\"event\":\"Pageview\",\"event_id\":\"\",\"message_id\":\"messageId-1771358440990-4076175571385-CMT0RVJC77U72P15M690\",\"is_onsite\":false,\"timestamp\":\"2026-02-17T20:00:40.990Z\",\"context\":{\"ad\":{\"sdk_env\":\"external\",\"jsb_status\":2},\"device\":{\"platform\":\"pc\"},\"user\":{\"anonymous_id\":\"01KHPJWJZDM1MFQP1HKRV89J9N_.tt.1\"},\"pixel\":{\"code\":\"CMT0RVJC77U72P15M690\",\"runtime\":\"1\"},\"page\":{\"url\":\"https://www.urbancompany.com/journey/checkout?city=city_bangalore_v2&category=insta_maids&draftOrderId=6994240ff29d5b0027e0e1dc&screen=paymentoptions_tamcx4\",\"referrer\":\"https://www.urbancompany.com/journey/checkout?city=city_bangalore_v2&category=insta_maids&draftOrderId=6994240ff29d5b0027e0e1dc\",\"load_progress\":\"2\"},\"library\":{\"name\":\"pixel.js\",\"version\":\"2.2.1\"},\"session_id\":\"f3b8366a-0c3a-11f1-969a-02001701eb89::vpp9oQ"
+  },
+  {
+    "url": "https://www.urbanclap.com/api/v2/monet/customers/getPaymentOptionsScreen",
+    "method": "POST",
+    "postData": "{\"city_key\":null,\"customer\":{\"id\":\"\",\"eligibilityDetails\":{}},\"location\":{\"city\":\"city_bangalore_v2\"},\"payment\":{\"flow\":\"CUSTOMER_SELLING_JOURNEY\",\"flowId\":\"6994240ff29d5b0027e0e1dc\",\"amount\":111},\"emiDetails\":{\"isApplicable\":false},\"areUCCreditsApplied\":false,\"categoryKey\":\"insta_maids\",\"categoryKeys\":[\"insta_maids\"],\"thirdPartyDetails\":{},\"journeyDetails\":{\"id\":\"6994240ff29d5b0027e0e1dc\",\"type\":\"REGULAR\"},\"couponDetails\":{\"appliedCouponDetails\":{}},\"payLaterDetails\":{\"isDisabled\":false,\"isHidden\":true,\"disableReasons\":[],\"allowedPaymentMediumsForPayLater\":[]},\"amountToRedeemUcCreditsOn\":111,\"skipCache\":false,\"sourceFlow\":\"preRequest\",\"ucCreditsToBeApplied\":0}"
+  },
+  {
+    "url": "https://www.urbanclap.com/api/v2/monet/customers/getPaymentOptionsScreen",
+    "method": "OPTIONS"
+  },
+  {
+    "url": "https://www.urbanclap.com/api/v2/monet/customers/juspayLoggerV2",
+    "method": "OPTIONS"
+  },
+  {
+    "url": "https://www.urbanclap.com/api/v2/monet/customers/juspayLoggerV2",
+    "method": "OPTIONS"
+  },
+  {
+    "url": "https://www.urbanclap.com/api/v2/monet/customers/juspayLoggerV2",
+    "method": "OPTIONS"
+  },
+  {
+    "url": "https://www.urbanclap.com/api/v2/monet/customers/juspayLoggerV2",
+    "method": "OPTIONS"
+  },
+  {
+    "url": "https://www.urbanclap.com/api/v2/monet/customers/juspayLoggerV2",
+    "method": "POST",
+    "postData": "{\"city_key\":null,\"methodName\":\"initiateSDKRequest\",\"requestData\":{\"userId\":\"\",\"cityKey\":\"city_bangalore_v2\",\"countryKey\":\"IND\",\"userType\":\"customer\",\"amount\":111,\"areUCCreditsApplied\":false,\"categoryKey\":\"insta_maids\",\"categoryKeys\":[\"insta_maids\"],\"thirdPartyDetails\":{},\"journeyDetails\":{\"id\":\"6994240ff29d5b0027e0e1dc\",\"type\":\"REGULAR\"},\"couponDetails\":{\"appliedCouponDetails\":{}},\"emiDetails\":{\"isApplicable\":false},\"payLaterDetails\":{\"isDisabled\":false,\"isHidden\":true,\"disableReasons\":[],\"allowedPaymentMediumsForPayLater\":[]},\"amountToRedeemUcCreditsOn\":111,\"ucCreditsToBeApplied\":0,\"sourceFlow\":\"preRequest\",\"params\":{\"amount\":111},\"flow\":\"CUSTOMER_SELLING_JOURNEY\",\"eligibilityDetails\":{}},\"payload\":{\"gateway\":\"Juspay\",\"data\":{\"service\":\"in.juspay.ec\",\"requestId\":\"b5f3bb97-d42d-4490-ae71-d"
+  },
+  {
+    "url": "https://www.urbanclap.com/api/v2/monet/customers/juspayLoggerV2",
+    "method": "POST",
+    "postData": "{\"city_key\":null,\"methodName\":\"initiateSDKResponse\",\"payload\":false,\"requestData\":{\"userId\":\"\",\"cityKey\":\"city_bangalore_v2\",\"countryKey\":\"IND\",\"userType\":\"customer\",\"amount\":111,\"areUCCreditsApplied\":false,\"categoryKey\":\"insta_maids\",\"categoryKeys\":[\"insta_maids\"],\"thirdPartyDetails\":{},\"journeyDetails\":{\"id\":\"6994240ff29d5b0027e0e1dc\",\"type\":\"REGULAR\"},\"couponDetails\":{\"appliedCouponDetails\":{}},\"emiDetails\":{\"isApplicable\":false},\"payLaterDetails\":{\"isDisabled\":false,\"isHidden\":true,\"disableReasons\":[],\"allowedPaymentMediumsForPayLater\":[]},\"amountToRedeemUcCreditsOn\":111,\"ucCreditsToBeApplied\":0,\"sourceFlow\":\"preRequest\",\"params\":{\"amount\":111},\"flow\":\"CUSTOMER_SELLING_JOURNEY\",\"eligibilityDetails\":{}}}"
+  },
+  {
+    "url": "https://www.urbanclap.com/api/v2/monet/customers/juspayLoggerV2",
+    "method": "POST",
+    "postData": "{\"city_key\":null,\"methodName\":\"getAvailableUPIAppsRequest\",\"payload\":{\"allIntentApps\":[{\"code\":\"PHONE_PE\",\"androidPackageId\":\"com.phonepe.app\",\"iosPackageId\":\"phonepe://pay\",\"title\":\"PhonePe UPI\",\"image\":{\"base_url\":\"https://res.cloudinary.com/urbanclap/image/upload\",\"low_res\":\"/t_low_res_category,q_auto:low,f_auto\",\"medium_res\":\"/t_medium_res_category,q_auto:low,f_auto\",\"high_res\":\"/t_high_res_category,q_auto:low,f_auto\",\"s3_path\":\"/images/monet/customer-app-monet/1622035139526-3a4135.png\"},\"previouslyUsed\":false,\"paymentMethod\":\"PHONEPE\",\"minifiedTitle\":\"PhonePe UPI\",\"isEligibleForMandateSetup\":false,\"isEligibileForPay\":false},{\"code\":\"GOOGLE_PAY\",\"androidPackageId\":\"com.google.android.apps.nbu.paisa.user\",\"iosPackageId\":\"tez://upi/pay\",\"title\":\"Google Pay UPI\",\"image\":{\"base_url\":\"https"
+  },
+  {
+    "url": "https://www.urbanclap.com/api/v2/monet/customers/juspayLoggerV2",
+    "method": "POST",
+    "postData": "{\"city_key\":null,\"methodName\":\"getAvailableUPIAppsResponse\",\"payload\":\"{}\"}"
+  },
+  {
+    "url": "https://www.urbanclap.com/api/v2/frontend-platform-gateway/monitor/media/log",
+    "method": "OPTIONS"
+  },
+  {
+    "url": "https://www.urbanclap.com/api/v2/frontend-platform-gateway/monitor/media/log",
+    "method": "POST",
+    "postData": "{\"logs\":[{\"dpr\":2,\"type\":\"image\",\"url\":\"https://res.cloudinary.com/urbanclap/image/upload/t_high_res_template/w_394,dpr_2,fl_progressive:steep,q_auto:low,f_auto,c_limit/images/growth/home-screen/1764944093162-109227.jpeg\",\"width\":394,\"bucketWidth\":394,\"widgetId\":\"img\",\"height\":222,\"metaData\":{\"route\":\"\",\"routeId\":\"homescreen\",\"isModal\":false}},{\"dpr\":2,\"type\":\"image\",\"url\":\"https://res.cloudinary.com/urbanclap/image/upload/t_high_res_template/w_394,dpr_2,fl_progressive:steep,q_auto:low,f_auto,c_limit/images/supply/customer-app-supply/1763463810678-7a7d86.jpeg\",\"width\":394,\"bucketWidth\":394,\"widgetId\":\"img\",\"height\":222,\"metaData\":{\"route\":\"\",\"routeId\":\"homescreen\",\"isModal\":false}},{\"dpr\":2,\"type\":\"image\",\"url\":\"https://res.cloudinary.com/urbanclap/image/upload/t_high_res_template/w_394,dp"
+  },
+  {
+    "url": "https://www.urbanclap.com/api/v2/monet/customers/juspayLoggerV2",
+    "method": "POST",
+    "postData": "{\"city_key\":null,\"methodName\":\"checkEligibilityRequest\",\"payload\":{\"gateway\":\"Juspay\",\"data\":{\"service\":\"in.juspay.ec\",\"requestId\":\"a62c380e-154a-4ade-b92f-b9bcfe421f02\",\"isNativeDebuggingEnabled\":false,\"handleProcessEnhancements\":false,\"payload\":{\"action\":\"eligibility\",\"amount\":\"111\",\"clientAuthToken\":\"tkn_b1e35522c3414114b6594f7f9358d5c9\",\"data\":{\"apps\":[],\"cards\":[{\"cardAlias\":\"75yqf7o2uopc5t4286812kkuh\",\"cardBin\":\"466730\",\"checkType\":[\"otp\"]}],\"wallets\":[]}}}},\"requestData\":{\"userId\":\"59252dedd8bcf00c55a36891\",\"cityKey\":\"city_bangalore_v2\",\"countryKey\":\"IND\",\"userType\":\"customer\",\"amount\":111,\"areUCCreditsApplied\":false,\"categoryKey\":\"insta_maids\",\"categoryKeys\":[\"insta_maids\"],\"thirdPartyDetails\":{},\"journeyDetails\":{\"id\":\"6994240ff29d5b0027e0e1dc\",\"type\":\"REGULAR\"},\"couponDetails\":{\""
+  },
+  {
+    "url": "https://www.urbanclap.com/api/v2/monet/customers/juspayLoggerV2",
+    "method": "POST",
+    "postData": "{\"city_key\":null,\"methodName\":\"checkEligibilityResponse\",\"payload\":{\"sdkResponse\":\"{}\",\"parsedResponse\":{\"card\":[],\"payWithApp\":{},\"wallet\":{}}},\"requestData\":{\"userId\":\"59252dedd8bcf00c55a36891\",\"cityKey\":\"city_bangalore_v2\",\"countryKey\":\"IND\",\"userType\":\"customer\",\"amount\":111,\"areUCCreditsApplied\":false,\"categoryKey\":\"insta_maids\",\"categoryKeys\":[\"insta_maids\"],\"thirdPartyDetails\":{},\"journeyDetails\":{\"id\":\"6994240ff29d5b0027e0e1dc\",\"type\":\"REGULAR\"},\"couponDetails\":{\"applicableCoupons\":{\"coupons\":[],\"paymentOffers\":[{\"couponCode\":\"amazonpayuc\",\"couponType\":\"bank_offer\",\"userSegment\":\"all_users\",\"minPayableAmount\":399,\"couponApplicationDetails\":{\"is_auto_applicable\":false,\"coupon_application_type\":\"payment_vendor_cashback\",\"calculation_method\":\"fixed\",\"fixed_value\":20},\"couponPresentati"
+  },
+  {
+    "url": "https://res.cloudinary.com/urbanclap/image/upload/t_high_res_category,q_auto:low,f_auto/w_36,dpr_2,fl_progressive:steep,q_auto:low,f_auto,c_limit/images/monet/customer-app-monet/1622015765971-83140f.png",
+    "method": "GET"
+  },
+  {
+    "url": "https://res.cloudinary.com/urbanclap/image/upload/t_high_res_category,q_auto:low,f_auto/w_36,dpr_2,fl_progressive:steep,q_auto:low,f_auto,c_limit/images/monet/customer-app-monet/1622035138755-c9ea9d.png",
+    "method": "GET"
+  },
+  {
+    "url": "https://res.cloudinary.com/urbanclap/image/upload/t_high_res_category,q_auto:low,f_auto/w_36,dpr_2,fl_progressive:steep,q_auto:low,f_auto,c_limit/images/monet/customer-app-monet/1622015769641-3fc187.png",
+    "method": "GET"
+  },
+  {
+    "url": "https://res.cloudinary.com/urbanclap/image/upload/t_high_res_category,q_auto:low,f_auto/w_36,dpr_2,fl_progressive:steep,q_auto:low,f_auto,c_limit/images/monet/customer-app-monet/1622015760056-139840.png",
+    "method": "GET"
+  },
+  {
+    "url": "https://www.urbanclap.com/api/v2/monet/customers/juspayLoggerV2",
+    "method": "POST",
+    "postData": "{\"city_key\":null,\"methodName\":\"checkEligibilityRequest\",\"payload\":{\"gateway\":\"Juspay\",\"data\":{\"service\":\"in.juspay.ec\",\"requestId\":\"7956b3a1-d330-49a3-8762-b4976f7ebf1d\",\"isNativeDebuggingEnabled\":false,\"handleProcessEnhancements\":false,\"payload\":{\"action\":\"eligibility\",\"amount\":\"111\",\"clientAuthToken\":\"tkn_b1e35522c3414114b6594f7f9358d5c9\",\"data\":{\"apps\":[{\"mobile\":\"7378666101\",\"checkType\":[\"cred\"]}],\"cards\":[],\"wallets\":[]}}}},\"requestData\":{\"userId\":\"59252dedd8bcf00c55a36891\",\"cityKey\":\"city_bangalore_v2\",\"countryKey\":\"IND\",\"userType\":\"customer\",\"amount\":111,\"areUCCreditsApplied\":false,\"categoryKey\":\"insta_maids\",\"categoryKeys\":[\"insta_maids\"],\"thirdPartyDetails\":{},\"journeyDetails\":{\"id\":\"6994240ff29d5b0027e0e1dc\",\"type\":\"REGULAR\"},\"couponDetails\":{\"applicableCoupons\":{\"coupons\":[],\"pa"
+  },
+  {
+    "url": "https://www.urbanclap.com/api/v2/monet/customers/juspayLoggerV2",
+    "method": "POST",
+    "postData": "{\"city_key\":null,\"methodName\":\"checkEligibilityResponse\",\"payload\":{\"sdkResponse\":\"{}\",\"parsedResponse\":{\"card\":[],\"payWithApp\":{},\"wallet\":{}}},\"requestData\":{\"userId\":\"59252dedd8bcf00c55a36891\",\"cityKey\":\"city_bangalore_v2\",\"countryKey\":\"IND\",\"userType\":\"customer\",\"amount\":111,\"areUCCreditsApplied\":false,\"categoryKey\":\"insta_maids\",\"categoryKeys\":[\"insta_maids\"],\"thirdPartyDetails\":{},\"journeyDetails\":{\"id\":\"6994240ff29d5b0027e0e1dc\",\"type\":\"REGULAR\"},\"couponDetails\":{\"applicableCoupons\":{\"coupons\":[],\"paymentOffers\":[{\"couponCode\":\"amazonpayuc\",\"couponType\":\"bank_offer\",\"userSegment\":\"all_users\",\"minPayableAmount\":399,\"couponApplicationDetails\":{\"is_auto_applicable\":false,\"coupon_application_type\":\"payment_vendor_cashback\",\"calculation_method\":\"fixed\",\"fixed_value\":20},\"couponPresentati"
+  },
+  {
+    "url": "https://analytics.tiktok.com/api/v2/pixel/inter",
+    "method": "POST",
+    "postData": "{\"event_id\":\"\",\"message_id\":\"messageId-1771358446605-8873219824274\",\"is_onsite\":false,\"timestamp\":\"2026-02-17T20:00:46.606Z\",\"context\":{\"ad\":{\"sdk_env\":\"external\",\"jsb_status\":2},\"device\":{\"platform\":\"pc\"},\"user\":{\"anonymous_id\":\"01KHPJWJZDM1MFQP1HKRV89J9N_.tt.1\"},\"pixel\":{\"code\":\"CMT0RVJC77U72P15M690\",\"runtime\":\"1\",\"codes\":\"CMT0RVJC77U72P15M690\"},\"page\":{\"url\":\"https://www.urbancompany.com/journey/checkout?city=city_bangalore_v2&category=insta_maids&draftOrderId=6994240ff29d5b0027e0e1dc&screen=paymentoptions_tamcx4\",\"referrer\":\"https://www.urbancompany.com/journey/checkout?city=city_bangalore_v2&category=insta_maids&draftOrderId=6994240ff29d5b0027e0e1dc\",\"load_progress\":\"2\"},\"library\":{\"name\":\"pixel.js\",\"version\":\"2.2.1\"},\"session_id\":\"f3b8366a-0c3a-11f1-969a-02001701eb89::vpp9oQYZ4T35ZFh"
+  },
+  {
+    "url": "https://analytics.tiktok.com/api/v2/pixel",
+    "method": "POST",
+    "postData": "{\"event\":\"Pageview\",\"event_id\":\"\",\"message_id\":\"messageId-1771358451480-5492262940276-CMT0RVJC77U72P15M690\",\"is_onsite\":false,\"timestamp\":\"2026-02-17T20:00:51.480Z\",\"context\":{\"ad\":{\"sdk_env\":\"external\",\"jsb_status\":2},\"device\":{\"platform\":\"pc\"},\"user\":{\"anonymous_id\":\"01KHPJWJZDM1MFQP1HKRV89J9N_.tt.1\"},\"pixel\":{\"code\":\"CMT0RVJC77U72P15M690\",\"runtime\":\"1\"},\"page\":{\"url\":\"https://www.urbancompany.com/journey/checkout?city=city_bangalore_v2&category=insta_maids&draftOrderId=6994240ff29d5b0027e0e1dc&screen=tam_tamcxf\",\"referrer\":\"https://www.urbancompany.com/journey/checkout?city=city_bangalore_v2&category=insta_maids&draftOrderId=6994240ff29d5b0027e0e1dc&screen=paymentoptions_tamcx4\",\"load_progress\":\"2\"},\"library\":{\"name\":\"pixel.js\",\"version\":\"2.2.1\"},\"session_id\":\"f3b8366a-0c3a-11f1-969a-02"
+  },
+  {
+    "url": "https://analytics.tiktok.com/api/v2/pixel/inter",
+    "method": "POST",
+    "postData": "{\"event_id\":\"\",\"message_id\":\"messageId-1771358456602-3730203676863\",\"is_onsite\":false,\"timestamp\":\"2026-02-17T20:00:56.602Z\",\"context\":{\"ad\":{\"sdk_env\":\"external\",\"jsb_status\":2},\"device\":{\"platform\":\"pc\"},\"user\":{\"anonymous_id\":\"01KHPJWJZDM1MFQP1HKRV89J9N_.tt.1\"},\"pixel\":{\"code\":\"CMT0RVJC77U72P15M690\",\"runtime\":\"1\",\"codes\":\"CMT0RVJC77U72P15M690\"},\"page\":{\"url\":\"https://www.urbancompany.com/journey/checkout?city=city_bangalore_v2&category=insta_maids&draftOrderId=6994240ff29d5b0027e0e1dc&screen=tam_tamcxf\",\"referrer\":\"https://www.urbancompany.com/journey/checkout?city=city_bangalore_v2&category=insta_maids&draftOrderId=6994240ff29d5b0027e0e1dc&screen=paymentoptions_tamcx4\",\"load_progress\":\"2\"},\"library\":{\"name\":\"pixel.js\",\"version\":\"2.2.1\"},\"session_id\":\"f3b8366a-0c3a-11f1-969a-02001701eb8"
+  },
+  {
+    "url": "https://analytics.tiktok.com/api/v2/pixel/inter",
+    "method": "POST",
+    "postData": "{\"event_id\":\"\",\"message_id\":\"messageId-1771358466643-3154770472852\",\"is_onsite\":false,\"timestamp\":\"2026-02-17T20:01:06.643Z\",\"context\":{\"ad\":{\"sdk_env\":\"external\",\"jsb_status\":2},\"device\":{\"platform\":\"pc\"},\"user\":{\"anonymous_id\":\"01KHPJWJZDM1MFQP1HKRV89J9N_.tt.1\"},\"pixel\":{\"code\":\"CMT0RVJC77U72P15M690\",\"runtime\":\"1\",\"codes\":\"CMT0RVJC77U72P15M690\"},\"page\":{\"url\":\"https://www.urbancompany.com/journey/checkout?city=city_bangalore_v2&category=insta_maids&draftOrderId=6994240ff29d5b0027e0e1dc&screen=tam_tamcxf\",\"referrer\":\"https://www.urbancompany.com/journey/checkout?city=city_bangalore_v2&category=insta_maids&draftOrderId=6994240ff29d5b0027e0e1dc&screen=paymentoptions_tamcx4\",\"load_progress\":\"2\"},\"library\":{\"name\":\"pixel.js\",\"version\":\"2.2.1\"},\"session_id\":\"f3b8366a-0c3a-11f1-969a-02001701eb8"
+  },
+  {
+    "url": "https://analytics.tiktok.com/api/v2/pixel/act",
+    "method": "POST",
+    "postData": "{\"event_id\":\"\",\"message_id\":\"messageId-1771358469115-6993666017189\",\"is_onsite\":false,\"timestamp\":\"2026-02-17T20:01:09.115Z\",\"context\":{\"ad\":{\"sdk_env\":\"external\",\"jsb_status\":2},\"device\":{\"platform\":\"pc\"},\"user\":{\"anonymous_id\":\"01KHPJWJZDM1MFQP1HKRV89J9N_.tt.1\"},\"pixel\":{\"code\":\"CMT0RVJC77U72P15M690\",\"runtime\":\"1\",\"codes\":\"CMT0RVJC77U72P15M690\"},\"page\":{\"url\":\"https://www.urbancompany.com/journey/checkout?city=city_bangalore_v2&category=insta_maids&draftOrderId=6994240ff29d5b0027e0e1dc&screen=tam_tamcxf\",\"referrer\":\"https://www.urbancompany.com/journey/checkout?city=city_bangalore_v2&category=insta_maids&draftOrderId=6994240ff29d5b0027e0e1dc&screen=paymentoptions_tamcx4\",\"load_progress\":\"2\"},\"library\":{\"name\":\"pixel.js\",\"version\":\"2.2.1\"},\"session_id\":\"f3b8366a-0c3a-11f1-969a-02001701eb8"
+  },
+  {
+    "url": "https://www.urbanclap.com/api/v2/monet/customers/verifyVPA",
+    "method": "POST",
+    "postData": "{\"city_key\":null,\"vpa\":\"7378666101@ptaxis\"}"
+  },
+  {
+    "url": "https://www.urbanclap.com/api/v2/monet/customers/verifyVPA",
+    "method": "OPTIONS"
+  },
+  {
+    "url": "https://www.urbanclap.com/api/v2/monet/customers/juspayLoggerV2",
+    "method": "POST",
+    "postData": "{\"city_key\":null,\"methodName\":\"initiatePaymentJourneyData\",\"payload\":{\"gatewayId\":22,\"gatewayName\":\"Juspay\",\"paymentMode\":\"upi\",\"isMandateSetupOrder\":false,\"minifiedTitle\":\"7378666101@ptaxis\",\"mandateSetupTitle\":\"UPI Autopay\",\"upi\":{\"initiatePayment\":true,\"isIntentFlow\":false,\"gatewayId\":22,\"gatewayName\":\"Juspay\",\"paymentMode\":\"upi\",\"mandateSetupTitle\":\"UPI Autopay\",\"upiDowntimeValidationFailure\":\"This method is experiencing high failure rates. Please try another UPI\",\"mandateSetupUPIValidationFailure\":\"This UPI ID is ineligible for Autopay. Please try another one\",\"isMandateSetup\":false,\"isMandateSetupOrder\":false,\"vpa\":\"7378666101@ptaxis\",\"userChoiceForSavingVPA\":true,\"minifiedTitle\":\"7378666101@ptaxis\"}},\"requestData\":{\"userId\":\"59252dedd8bcf00c55a36891\",\"cityKey\":\"city_bangalore_v2\",\"c"
+  },
+  {
+    "url": "https://analytics.tiktok.com/api/v2/pixel",
+    "method": "POST",
+    "postData": "{\"event\":\"Pageview\",\"event_id\":\"\",\"message_id\":\"messageId-1771358471539-3566877494413-CMT0RVJC77U72P15M690\",\"is_onsite\":false,\"timestamp\":\"2026-02-17T20:01:11.539Z\",\"context\":{\"ad\":{\"sdk_env\":\"external\",\"jsb_status\":2},\"device\":{\"platform\":\"pc\"},\"user\":{\"anonymous_id\":\"01KHPJWJZDM1MFQP1HKRV89J9N_.tt.1\"},\"pixel\":{\"code\":\"CMT0RVJC77U72P15M690\",\"runtime\":\"1\"},\"page\":{\"url\":\"https://www.urbancompany.com/journey/checkout?city=city_bangalore_v2&category=insta_maids&draftOrderId=6994240ff29d5b0027e0e1dc&screen=paymentoptions_tamcx4\",\"referrer\":\"https://www.urbancompany.com/journey/checkout?city=city_bangalore_v2&category=insta_maids&draftOrderId=6994240ff29d5b0027e0e1dc&screen=tam_tamcxf\",\"load_progress\":\"2\"},\"library\":{\"name\":\"pixel.js\",\"version\":\"2.2.1\"},\"session_id\":\"f3b8366a-0c3a-11f1-969a-02"
+  },
+  {
+    "url": "https://www.urbanclap.com/api/v2/growth/customerJourney/initiateCheckoutOrder",
+    "method": "POST",
+    "postData": "{\"city_key\":null,\"journeyDetails\":{\"id\":\"6994240ff29d5b0027e0e1dc\",\"type\":\"REGULAR\"},\"initiatePaymentPayload\":{\"isSystemInitiated\":false,\"isPayLaterSelected\":false,\"sourceBreakup\":[{\"mode\":\"ONLINE\",\"amount\":111}],\"onlinePaymentInfo\":{\"gatewayId\":22,\"paymentMethodType\":\"UPI_COLLECT\",\"paymentMethod\":\"ptaxis\",\"saveInstrument\":true,\"isSavedInstrument\":false}}}"
+  },
+  {
+    "url": "https://www.urbanclap.com/api/v2/monet/customers/juspayLoggerV2",
+    "method": "OPTIONS"
+  },
+  {
+    "url": "https://www.urbanclap.com/api/v2/growth/customerJourney/initiateCheckoutOrder",
+    "method": "OPTIONS"
+  },
+  {
+    "url": "https://www.urbanclap.com/api/v2/monet/customers/cachePaymentJourneyData",
+    "method": "OPTIONS"
+  },
+  {
+    "url": "https://www.urbanclap.com/api/v2/monet/customers/cachePaymentJourneyData",
+    "method": "POST",
+    "postData": "{\"city_key\":null,\"paymentData\":{\"initiateResponseStatus\":\"IN_PROGRESS\",\"redirectUrl\":\"https:\\\\/\\\\/www.urbanclap.com\\\\/api\\\\/v2\\\\/monet\\\\/customers\\\\/jusPayReturnUrlV2.*\",\"skipProcessCallForOrder\":false,\"amount\":111,\"paymentRequirementId\":\"6994c90840873d0026dd21e0\",\"sourceContext\":{\"type\":\"purchase_new\",\"id\":\"DUMMY_SOURCE_CONTEXT_ID\"},\"lineItems\":{\"created\":[\"6994c908150b38002867523d\",\"6994c908150b38002867523e\"],\"updated\":[],\"existing\":[]},\"isMandateSetupOrder\":false,\"returnUrl\":\"https://www.urbanclap.com/api/v2/monet/customers/jusPayReturnUrlV2\",\"orderId\":\"f3382d7404e54f9f8face\",\"clientAuthToken\":\"tkn_ff2e58c4b8c649308baa16bb301ef33b\",\"checkoutOrderId\":\"6994c908150b380028675281\",\"vendorCode\":\"JUSPAY\",\"pollingSource\":\"project_fulfillment_service\",\"checkoutTransactionId\":\"6994c908f9b95700d86"
+  },
+  {
+    "url": "https://api.juspay.in/txns",
+    "method": "POST",
+    "postData": "order_id=f3382d7404e54f9f8face&merchant_id=urbanclap&redirect_after_payment=true&format=json&offers=[]&payment_method=UPI&payment_method_type=UPI&txn_type=UPI_COLLECT&upi_vpa=7378666101@ptaxis"
+  },
+  {
+    "url": "https://www.urbanclap.com/api/v2/monet/customers/juspayLoggerV2",
+    "method": "POST",
+    "postData": "{\"city_key\":null,\"methodName\":\"processPaymentRequest\",\"payload\":{\"gateway\":\"Juspay\",\"data\":{\"order_id\":\"f3382d7404e54f9f8face\",\"merchant_id\":\"urbanclap\",\"redirect_after_payment\":true,\"format\":\"json\",\"offers\":\"[]\",\"payment_method\":\"UPI\",\"payment_method_type\":\"UPI\",\"txn_type\":\"UPI_COLLECT\"}},\"requestData\":{\"userId\":\"59252dedd8bcf00c55a36891\",\"cityKey\":\"city_bangalore_v2\",\"countryKey\":\"IND\",\"userType\":\"customer\",\"amount\":111,\"areUCCreditsApplied\":false,\"categoryKey\":\"insta_maids\",\"categoryKeys\":[\"insta_maids\"],\"thirdPartyDetails\":{},\"journeyDetails\":{\"id\":\"6994240ff29d5b0027e0e1dc\",\"type\":\"REGULAR\"},\"couponDetails\":{\"applicableCoupons\":{\"coupons\":[],\"paymentOffers\":[{\"couponCode\":\"amazonpayuc\",\"couponType\":\"bank_offer\",\"userSegment\":\"all_users\",\"minPayableAmount\":399,\"couponApplicationDetails"
+  },
+  {
+    "url": "https://api.juspay.in/v2/pay/start/urbanclap/moz343gwwA2AyndR4f2?cardIssuerBankName%3DUPI%26cardType%3DUPI%26paymentMethod%3DUPI%26paymentMethodType%3DUPI",
+    "method": "GET"
+  },
+  {
+    "url": "https://api.juspay.in/v2/pay/status/urbanclap/moz343gwwA2AyndR4f2/f3382d7404e54f9f8face?",
+    "method": "GET"
+  },
+  {
+    "url": "https://api.juspay.in/favicon.ico",
+    "method": "GET"
+  }
+]
